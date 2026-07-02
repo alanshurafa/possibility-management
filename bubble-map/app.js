@@ -48,6 +48,12 @@
   var tmpVec = new THREE.Vector3();
   var tmpVec2 = new THREE.Vector3();
   var tmpDir = new THREE.Vector3();
+  var tmpProjA = new THREE.Vector3();
+  var tmpProjB = new THREE.Vector3();
+  var camRight = new THREE.Vector3();
+  var labelProjections = [];
+  var labelFitResult = { fontSize: 0, fits: false };
+  var tensionInputEl = null;
   var radicalOrbitAxis = new THREE.Vector3(0.24, 0.91, 0.34).normalize();
   var radicalOrbitTime = 0;
 
@@ -60,8 +66,10 @@
     hubSlugs: new Set(),
     activeCuratedEdges: [],
     activeOrganicEdges: [],
+    activePhysicsEdges: [],
     activeRadicalOrbitEdges: [],
     activeHighlightEdges: [],
+    positionsDirty: true,
     curatedLines: null,
     organicLines: null,
     radicalOrbitLines: null,
@@ -375,6 +383,11 @@
       var linkRadius = 4.8 + 32 * Math.pow(degreeRatio, 0.62);
       var uniformRadius = 20;
       var baseHome = new THREE.Vector3((pos[0] - centerX) * scale, (centerY - pos[1]) * scale, z);
+      var titleText = site.title || site.slug;
+      var labelWords = (titleText || "").trim().split(/\s+/).filter(Boolean);
+      var labelLongestWord = labelWords.reduce(function (max, word) {
+        return Math.max(max, word.length);
+      }, 1);
       var node = {
         slug: site.slug,
         title: site.title || site.slug,
@@ -403,7 +416,21 @@
         mesh: null,
         glow: null,
         innerGlow: null,
-        labelEl: null
+        labelEl: null,
+        labelWordCount: labelWords.length,
+        labelLongestWord: labelLongestWord,
+        labelTitleLength: (titleText || "").length,
+        projX: 0,
+        projY: 0,
+        projR: 0,
+        projDepth: 0,
+        projFull: false,
+        lastLabelOpacity: "",
+        lastLabelWidth: "",
+        lastLabelHeight: "",
+        lastLabelFontSize: "",
+        lastLabelTransform: "",
+        lastLabelFocus: false
       };
       graph.nodes.push(node);
       graph.nodeBySlug.set(node.slug, node);
@@ -525,16 +552,21 @@
       graph.pickables.push(mesh);
       scene.add(mesh);
 
-      loader.load(node.image, function (texture) {
-        texture.encoding = THREE.sRGBEncoding;
-        texture.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
-        texture.minFilter = THREE.LinearMipmapLinearFilter;
-        texture.magFilter = THREE.LinearFilter;
-        material.map = texture;
-        material.needsUpdate = true;
-      }, undefined, function () {
-        material.needsUpdate = true;
-      });
+      // SVG images have no intrinsic raster size, so texImage2D rejects them
+      // (they only ever produced console warnings and a flat-color bubble).
+      // The preview card still shows them via a normal <img>.
+      if (!/\.svg$/i.test(node.image)) {
+        loader.load(node.image, function (texture) {
+          texture.encoding = THREE.sRGBEncoding;
+          texture.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+          texture.minFilter = THREE.LinearMipmapLinearFilter;
+          texture.magFilter = THREE.LinearFilter;
+          material.map = texture;
+          material.needsUpdate = true;
+        }, undefined, function () {
+          material.needsUpdate = true;
+        });
+      }
 
       var label = document.createElement("div");
       label.className = "label";
@@ -901,6 +933,7 @@
     graph.edges.forEach(function (edge) {
       edge.rest = Math.max(45, edge.baseRest * nextScale);
     });
+    graph.positionsDirty = true;
   }
 
   function rebuildEdgeBuffers() {
@@ -936,10 +969,13 @@
       });
     }
 
+    graph.activePhysicsEdges = graph.activeCuratedEdges.concat(graph.activeOrganicEdges);
+
     resetLineGeometry(graph.curatedLines, graph.activeCuratedEdges);
     resetLineGeometry(graph.organicLines, graph.activeOrganicEdges);
     resetLineGeometry(graph.radicalOrbitLines, graph.activeRadicalOrbitEdges);
     resetLineGeometry(graph.highlightLines, graph.activeHighlightEdges);
+    graph.positionsDirty = true;
   }
 
   function resetLineGeometry(lines, edges) {
@@ -1296,12 +1332,13 @@
 
   function stepPhysics(delta) {
     var frame = Math.min(delta * 60, 2.2);
-    var tensionInput = $("tension");
-    var tension = tensionInput ? tensionFromSlider(tensionInput.value) : 0.68;
+    if (!tensionInputEl) tensionInputEl = $("tension");
+    var tension = tensionInputEl ? tensionFromSlider(tensionInputEl.value) : 0.68;
     var homeStrength = 0.0026 * tension * frame;
     var springStrength = 0.00082 * tension * frame;
     var damping = Math.pow(0.84, frame);
-    var physicsEdges = graph.activeCuratedEdges.concat(graph.activeOrganicEdges);
+    var physicsEdges = graph.activePhysicsEdges;
+    var moved = !!state.drag;
 
     graph.nodes.forEach(function (node) {
       if (!node.mesh.visible || (state.drag && state.drag.node === node)) return;
@@ -1329,11 +1366,19 @@
       if (!node.mesh.visible) return;
       if (!state.drag || state.drag.node !== node) {
         node.velocity.multiplyScalar(damping);
-        node.pos.addScaledVector(node.velocity, frame);
-        clampVectorLength(node.pos, MAX_SCENE_RADIUS * Math.max(1, state.spreadScale));
+        // below ~0.0007 world units/frame motion is invisible; zero it so settled
+        // scenes stop dirtying line buffers and labels
+        if (node.velocity.lengthSq() > 0.0000005) {
+          node.pos.addScaledVector(node.velocity, frame);
+          clampVectorLength(node.pos, MAX_SCENE_RADIUS * Math.max(1, state.spreadScale));
+          moved = true;
+        } else if (node.velocity.lengthSq() > 0) {
+          node.velocity.set(0, 0, 0);
+        }
       }
       node.mesh.position.copy(node.pos);
     });
+    return moved;
   }
 
   function applyRadicalOrbit(frame) {
@@ -1427,7 +1472,11 @@
 
   function easeSphereScales() {
     graph.nodes.forEach(function (node) {
-      node.renderRadius += (node.targetRadius - node.renderRadius) * 0.18;
+      var remaining = node.targetRadius - node.renderRadius;
+      if (remaining === 0) return;
+      // snap the last hundredth of a unit so eased scales actually settle
+      if (Math.abs(remaining) < 0.01) node.renderRadius = node.targetRadius;
+      else node.renderRadius += remaining * 0.18;
       node.mesh.scale.setScalar(node.renderRadius);
     });
   }
@@ -1435,123 +1484,132 @@
   function updateLabels() {
     var width = window.innerWidth;
     var height = window.innerHeight;
-    var projections = [];
+    var projections = labelProjections;
+    projections.length = 0;
+
+    // camera-space right vector is identical for every node; hoist it out of projectedRadius
+    camera.getWorldDirection(tmpDir);
+    camRight.crossVectors(camera.up, tmpDir);
+    if (camRight.lengthSq() < 0.000001) camRight.set(1, 0, 0);
+    camRight.normalize();
 
     graph.nodes.forEach(function (node) {
       tmpVec.copy(node.pos).project(camera);
       if (tmpVec.z < -1 || tmpVec.z > 1 || !node.mesh.visible) {
-        node.labelEl.style.opacity = "0";
+        hideLabel(node);
         return;
       }
 
       var x = (tmpVec.x * 0.5 + 0.5) * width;
       var y = (-tmpVec.y * 0.5 + 0.5) * height;
       var screenRadius = projectedRadius(node);
-      projections.push({
-        node: node,
-        x: x,
-        y: y,
-        screenRadius: screenRadius,
-        depth: camera.position.distanceToSquared(node.pos),
-        fullOnScreen:
-          screenRadius >= 12 &&
-          x - screenRadius * 0.85 >= 0 &&
-          x + screenRadius * 0.85 <= width &&
-          y - screenRadius * 0.85 >= 0 &&
-          y + screenRadius * 0.85 <= height
-      });
+      node.projX = x;
+      node.projY = y;
+      node.projR = screenRadius;
+      node.projDepth = camera.position.distanceToSquared(node.pos);
+      node.projFull =
+        screenRadius >= 12 &&
+        x - screenRadius * 0.85 >= 0 &&
+        x + screenRadius * 0.85 <= width &&
+        y - screenRadius * 0.85 >= 0 &&
+        y + screenRadius * 0.85 <= height;
+      projections.push(node);
     });
 
-    projections.forEach(function (projection) {
-      var node = projection.node;
-      var show = shouldShowLabel(projection, projections);
-      if (!show) {
-        node.labelEl.style.opacity = "0";
-        return;
+    for (var i = 0; i < projections.length; i++) {
+      var node = projections[i];
+      if (!shouldShowLabel(node, projections)) {
+        hideLabel(node);
+        continue;
       }
 
-      var labelBox = labelBoxForProjection(projection);
-      var labelWidth = labelBox.width;
-      var labelHeight = labelBox.height;
-      var baseFontSize = THREE.MathUtils.clamp(projection.screenRadius / 3.08, 11.25, 18.75);
-      var fontSize = labelFitForBox(node.title, labelWidth, labelHeight, baseFontSize).fontSize;
-      node.labelEl.classList.toggle("focus", node.slug === state.hovered || node.slug === state.pinned);
-      node.labelEl.style.width = labelWidth.toFixed(1) + "px";
-      node.labelEl.style.height = labelHeight.toFixed(1) + "px";
-      node.labelEl.style.fontSize = fontSize.toFixed(1) + "px";
-      node.labelEl.style.transform = "translate(-50%, -50%) translate(" + projection.x.toFixed(1) + "px," + projection.y.toFixed(1) + "px)";
-      node.labelEl.style.opacity = node.slug === state.hovered || node.slug === state.pinned ? "1" : "0.78";
-    });
+      var labelWidth = Math.max(58, node.projR * 2.35);
+      var labelHeight = Math.max(46, node.projR * 1.72);
+      var baseFontSize = THREE.MathUtils.clamp(node.projR / 3.08, 11.25, 18.75);
+      var fontSize = labelFitForBox(node, labelWidth, labelHeight, baseFontSize).fontSize;
+      var focused = node.slug === state.hovered || node.slug === state.pinned;
+      if (node.lastLabelFocus !== focused) {
+        node.labelEl.classList.toggle("focus", focused);
+        node.lastLabelFocus = focused;
+      }
+      setLabelStyle(node, "lastLabelWidth", "width", labelWidth.toFixed(1) + "px");
+      setLabelStyle(node, "lastLabelHeight", "height", labelHeight.toFixed(1) + "px");
+      setLabelStyle(node, "lastLabelFontSize", "fontSize", fontSize.toFixed(1) + "px");
+      setLabelStyle(node, "lastLabelTransform", "transform",
+        "translate(-50%, -50%) translate(" + node.projX.toFixed(1) + "px," + node.projY.toFixed(1) + "px)");
+      setLabelStyle(node, "lastLabelOpacity", "opacity", focused ? "1" : "0.78");
+    }
   }
 
-  function labelBoxForProjection(projection) {
-    return {
-      width: Math.max(58, projection.screenRadius * 2.35),
-      height: Math.max(46, projection.screenRadius * 1.72)
-    };
+  function hideLabel(node) {
+    if (node.lastLabelOpacity !== "0") {
+      node.labelEl.style.opacity = "0";
+      node.lastLabelOpacity = "0";
+    }
   }
 
-  function labelFitForBox(title, width, height, baseFontSize) {
-    var words = (title || "").trim().split(/\s+/).filter(Boolean);
-    var longestWord = words.reduce(function (max, word) {
-      return Math.max(max, word.length);
-    }, 1);
+  function setLabelStyle(node, cacheKey, styleKey, value) {
+    if (node[cacheKey] === value) return;
+    node[cacheKey] = value;
+    node.labelEl.style[styleKey] = value;
+  }
+
+  function labelFitForBox(node, width, height, baseFontSize) {
     var contentWidth = Math.max(1, width - 8);
     var contentHeight = Math.max(1, height - 4);
     var characterWidth = baseFontSize * 0.68;
     var lineHeight = baseFontSize * 0.98;
-    var horizontalFit = contentWidth / Math.max(characterWidth * longestWord, 1);
+    var horizontalFit = contentWidth / Math.max(characterWidth * node.labelLongestWord, 1);
     var averageLineCapacity = Math.max(4, Math.floor(contentWidth / Math.max(characterWidth, 1)));
-    var neededLines = Math.max(words.length > 1 ? 2 : 1, Math.ceil((title || "").length / averageLineCapacity));
+    var neededLines = Math.max(node.labelWordCount > 1 ? 2 : 1, Math.ceil(node.labelTitleLength / averageLineCapacity));
     var verticalFit = contentHeight / Math.max(lineHeight * neededLines, 1);
     var fit = Math.min(1, horizontalFit, verticalFit);
     var minimumFontSize = 7.2;
-    return {
-      fontSize: THREE.MathUtils.clamp(baseFontSize * fit, minimumFontSize, baseFontSize),
-      fits: baseFontSize * fit >= minimumFontSize
-    };
+    labelFitResult.fontSize = THREE.MathUtils.clamp(baseFontSize * fit, minimumFontSize, baseFontSize);
+    labelFitResult.fits = baseFontSize * fit >= minimumFontSize;
+    return labelFitResult;
   }
 
-  function labelCanFit(projection) {
-    var labelBox = labelBoxForProjection(projection);
-    var baseFontSize = THREE.MathUtils.clamp(projection.screenRadius / 3.08, 11.25, 18.75);
-    return labelFitForBox(projection.node.title, labelBox.width, labelBox.height, baseFontSize).fits;
+  function labelCanFit(node) {
+    var labelWidth = Math.max(58, node.projR * 2.35);
+    var labelHeight = Math.max(46, node.projR * 1.72);
+    var baseFontSize = THREE.MathUtils.clamp(node.projR / 3.08, 11.25, 18.75);
+    return labelFitForBox(node, labelWidth, labelHeight, baseFontSize).fits;
   }
 
   function projectedRadius(node) {
-    camera.getWorldDirection(tmpDir);
-    tmpVec2.crossVectors(camera.up, tmpDir).normalize();
-    if (tmpVec2.lengthSq() < 0.001) tmpVec2.set(1, 0, 0);
-
-    var center = node.pos.clone().project(camera);
-    var edge = node.pos.clone().addScaledVector(tmpVec2, node.renderRadius).project(camera);
-    var cx = (center.x * 0.5 + 0.5) * window.innerWidth;
-    var cy = (-center.y * 0.5 + 0.5) * window.innerHeight;
-    var ex = (edge.x * 0.5 + 0.5) * window.innerWidth;
-    var ey = (-edge.y * 0.5 + 0.5) * window.innerHeight;
+    tmpProjA.copy(node.pos).project(camera);
+    tmpProjB.copy(node.pos).addScaledVector(camRight, node.renderRadius).project(camera);
+    var cx = (tmpProjA.x * 0.5 + 0.5) * window.innerWidth;
+    var cy = (-tmpProjA.y * 0.5 + 0.5) * window.innerHeight;
+    var ex = (tmpProjB.x * 0.5 + 0.5) * window.innerWidth;
+    var ey = (-tmpProjB.y * 0.5 + 0.5) * window.innerHeight;
     return Math.hypot(ex - cx, ey - cy);
   }
 
-  function shouldShowLabel(projection, projections) {
-    var node = projection.node;
+  function shouldShowLabel(node, projections) {
     if (!node.mesh.visible) return false;
     if (state.radicalOrbit && node.slug === RADICAL_RESPONSIBILITY_SLUG) return true;
     if (node.slug === state.hovered || node.slug === state.pinned) return true;
-    if (!projection.fullOnScreen) return false;
-    if (isScreenOccluded(projection, projections)) return false;
-    if (!labelCanFit(projection)) return false;
-    if (state.filterSet && state.filterSet.size <= 45) return true;
-    return projection.screenRadius >= 14;
+    if (!node.projFull) return false;
+    // cheap predicates first; the O(n^2) occlusion scan runs only for surviving candidates
+    if (!labelCanFit(node)) return false;
+    if (!(state.filterSet && state.filterSet.size <= 45) && node.projR < 14) return false;
+    return !isScreenOccluded(node, projections);
   }
 
-  function isScreenOccluded(projection, projections) {
+  function isScreenOccluded(node, projections) {
+    var depthCutoff = node.projDepth - 1;
+    var px = node.projX;
+    var py = node.projY;
+    var pr = node.projR * 0.86;
     for (var i = 0; i < projections.length; i++) {
       var other = projections[i];
-      if (other === projection) continue;
-      if (other.depth >= projection.depth - 1) continue;
-      var dx = projection.x - other.x;
-      var dy = projection.y - other.y;
-      var minDistance = projection.screenRadius * 0.86 + other.screenRadius * 0.72;
+      if (other === node) continue;
+      if (other.projDepth >= depthCutoff) continue;
+      var dx = px - other.projX;
+      var dy = py - other.projY;
+      var minDistance = pr + other.projR * 0.72;
       if ((dx * dx + dy * dy) < (minDistance * minDistance)) return true;
     }
     return false;
@@ -1562,12 +1620,15 @@
     var delta = clock.getDelta();
     controls.update();
     updateFogDensity();
-    stepPhysics(delta);
+    var positionsMoved = stepPhysics(delta) || graph.positionsDirty;
+    graph.positionsDirty = false;
     easeSphereScales();
-    syncLinePositions(graph.curatedLines, graph.activeCuratedEdges);
-    syncLinePositions(graph.organicLines, graph.activeOrganicEdges);
-    syncLinePositions(graph.radicalOrbitLines, graph.activeRadicalOrbitEdges);
-    syncLinePositions(graph.highlightLines, graph.activeHighlightEdges);
+    if (positionsMoved) {
+      syncLinePositions(graph.curatedLines, graph.activeCuratedEdges);
+      syncLinePositions(graph.organicLines, graph.activeOrganicEdges);
+      syncLinePositions(graph.radicalOrbitLines, graph.activeRadicalOrbitEdges);
+      syncLinePositions(graph.highlightLines, graph.activeHighlightEdges);
+    }
     updateLabels();
     renderer.render(scene, camera);
   }

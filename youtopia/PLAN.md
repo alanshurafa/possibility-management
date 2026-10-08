@@ -252,3 +252,10 @@ Rejected, with reason:
 - 2026-10-08: brief agreed with Alan (page first, applicants and newcomers, invitation
   only). Plan and first draft written, then co-evolved with Astra and revised to a second
   draft. Waiting on Alan: the voice decision (open decision 1) and edits to the words.
+- 2026-10-08: Alan accepted the second draft as the starting version. Facilitation guide
+  (`facilitation-guide.md`) and video script (`video-script.md`) written. All three put in
+  one editable Google Doc, "Radical Responsibility at Youtopia (working draft)," in Alan's
+  My Drive (private). The Google Doc is now the working copy of the words; the repo files
+  are the October 8 snapshot. Next: Alan edits the doc, then the web page gets built from it.
+  Video recording needs Alan on camera.
+

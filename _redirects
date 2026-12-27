@@ -1207,6 +1207,8 @@ https://everythingness.possibilitymanagement.xyz/_assets/* /bubble-map/_assets/:
 http://everythingness.possibilitymanagement.xyz/_assets/* /bubble-map/_assets/:splat 200!
 https://everythingness.possibilitymanagement.xyz/* /bubble-map/everythingness/:splat 200!
 http://everythingness.possibilitymanagement.xyz/* /bubble-map/everythingness/:splat 200!
+https://evolution-of-the-ai-etb.possibilitymanagement.xyz/* /bubble-map/courses/evolution-of-the-ai-etb/:splat 200!
+http://evolution-of-the-ai-etb.possibilitymanagement.xyz/* /bubble-map/courses/evolution-of-the-ai-etb/:splat 200!
 https://evolutionaries.possibilitymanagement.xyz/_assets/* /bubble-map/_assets/:splat 200!
 http://evolutionaries.possibilitymanagement.xyz/_assets/* /bubble-map/_assets/:splat 200!
 https://evolutionaries.possibilitymanagement.xyz/* /bubble-map/evolutionaries/:splat 200!

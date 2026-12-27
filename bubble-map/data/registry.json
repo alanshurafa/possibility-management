@@ -13296,5 +13296,26 @@
       "The Online Pod"
     ],
     "path_label": "bubble-map/courses/online-pod-from-expand-the-box/"
+  },
+  {
+    "slug": "evolution-of-the-ai-etb",
+    "title": "Evolution of the AI ETB Experience",
+    "tagline": "The AI-made versions of Expand the Box since December 2025, with dates, links and what changed each time.",
+    "url": "https://possibilitymanagement.xyz/bubble-map/courses/evolution-of-the-ai-etb/",
+    "live_url": "https://possibilitymanagement.xyz/bubble-map/courses/evolution-of-the-ai-etb/",
+    "archive_url": "https://possibilitymanagement.xyz/bubble-map/courses/evolution-of-the-ai-etb/",
+    "image_url": "",
+    "also_see": [
+      "online-pod-from-expand-the-box",
+      "maps-and-processes-from-expand-the-box",
+      "expandthebox"
+    ],
+    "bubble_image": "courses/maps-and-processes-from-expand-the-box/Maps/M19.webp",
+    "breadcrumb": [
+      "Courses",
+      "Expand the Box",
+      "Evolution of the AI ETB"
+    ],
+    "path_label": "bubble-map/courses/evolution-of-the-ai-etb/"
   }
 ]

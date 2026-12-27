@@ -63,4 +63,4 @@ After changing custom entries, run from the repository root:
 python scripts/update_map_data.py
 ```
 
-The current expected count is 925 archived site folders plus 2 custom entries.
+The current expected count is 925 archived site folders plus 3 custom entries.

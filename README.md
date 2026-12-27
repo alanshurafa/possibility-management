@@ -76,7 +76,7 @@ and appears as a bubble on the map.
   metadata change, run it and expect:
 
   ```text
-  Map data synced for 925 site folders and 2 custom entries.
+  Map data synced for 925 site folders and 3 custom entries.
   ```
 
 - `bubble-map/courses/`, `bubble-map/infographics/`, and
@@ -89,6 +89,9 @@ and appears as a bubble on the map.
 - The Online Pod, ten live video calls with the same maps, is the custom entry
   `online-pod-from-expand-the-box`; it points to
   `bubble-map/courses/online-pod-from-expand-the-box/index.html`.
+- The history of the AI-made versions is the custom entry
+  `evolution-of-the-ai-etb`; it points to
+  `bubble-map/courses/evolution-of-the-ai-etb/index.html`. Add each new release there.
 
 ## About the content
 

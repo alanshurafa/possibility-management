@@ -82,6 +82,28 @@ CUSTOM_SITES = {
         "archive_path": "courses/online-pod-from-expand-the-box/index.html",
         "layout": [468, 622],
     },
+    "evolution-of-the-ai-etb": {
+        "title": "Evolution of the AI ETB Experience",
+        "tagline": "The AI-made versions of Expand the Box since December 2025, with dates, links and what changed each time.",
+        "url": "https://possibilitymanagement.xyz/bubble-map/courses/evolution-of-the-ai-etb/",
+        "live_url": "https://possibilitymanagement.xyz/bubble-map/courses/evolution-of-the-ai-etb/",
+        "archive_url": "https://possibilitymanagement.xyz/bubble-map/courses/evolution-of-the-ai-etb/",
+        "image_url": "",
+        "bubble_image": "courses/maps-and-processes-from-expand-the-box/Maps/M19.webp",
+        "also_see": [
+            "online-pod-from-expand-the-box",
+            "maps-and-processes-from-expand-the-box",
+            "expandthebox",
+        ],
+        "breadcrumb": [
+            "Courses",
+            "Expand the Box",
+            "Evolution of the AI ETB",
+        ],
+        "path_label": "bubble-map/courses/evolution-of-the-ai-etb/",
+        "archive_path": "courses/evolution-of-the-ai-etb/index.html",
+        "layout": [516, 633],
+    },
 }
 CUSTOM_EDGES = [
     {
@@ -153,6 +175,24 @@ CUSTOM_EDGES = [
     {
         "src": "online-pod-from-expand-the-box",
         "tgt": "studygroup",
+        "count": 0,
+        "type": "curated",
+    },
+    {
+        "src": "evolution-of-the-ai-etb",
+        "tgt": "online-pod-from-expand-the-box",
+        "count": 0,
+        "type": "curated",
+    },
+    {
+        "src": "evolution-of-the-ai-etb",
+        "tgt": "maps-and-processes-from-expand-the-box",
+        "count": 0,
+        "type": "curated",
+    },
+    {
+        "src": "evolution-of-the-ai-etb",
+        "tgt": "expandthebox",
         "count": 0,
         "type": "curated",
     },

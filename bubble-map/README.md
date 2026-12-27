@@ -54,8 +54,8 @@ http://localhost:8013/bubble-map/
 
 The map normally scans archived site folders directly under `bubble-map/`.
 Non-archive resources that should appear as bubbles, such as the Expand the Box
-self-study course, belong in `CUSTOM_SITES` and `CUSTOM_EDGES` in
-`scripts/update_map_data.py`.
+self-study course and the Online Pod, belong in `CUSTOM_SITES` and
+`CUSTOM_EDGES` in `scripts/update_map_data.py`.
 
 After changing custom entries, run from the repository root:
 
@@ -63,4 +63,4 @@ After changing custom entries, run from the repository root:
 python scripts/update_map_data.py
 ```
 
-The current expected count is 925 archived site folders plus 1 custom entry.
+The current expected count is 925 archived site folders plus 2 custom entries.

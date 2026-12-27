@@ -56,7 +56,32 @@ CUSTOM_SITES = {
         "path_label": "bubble-map/courses/maps-and-processes-from-expand-the-box/",
         "archive_path": "courses/maps-and-processes-from-expand-the-box/index.html",
         "layout": [484.8, 559.6],
-    }
+    },
+    "online-pod-from-expand-the-box": {
+        "title": "The Online Pod",
+        "tagline": "Ten live video calls for four to six people, with maps and exercises from Expand the Box. How to gather a pod, run sheets with a clock, and practice partners for the weeks when you are still alone.",
+        "url": "https://possibilitymanagement.xyz/bubble-map/courses/online-pod-from-expand-the-box/",
+        "live_url": "https://possibilitymanagement.xyz/bubble-map/courses/online-pod-from-expand-the-box/",
+        "archive_url": "https://possibilitymanagement.xyz/bubble-map/courses/online-pod-from-expand-the-box/",
+        "image_url": "",
+        "bubble_image": "courses/maps-and-processes-from-expand-the-box/Maps/M24.webp",
+        "also_see": [
+            "maps-and-processes-from-expand-the-box",
+            "expandthebox",
+            "possibilityteam",
+            "yourteams",
+            "3cells",
+            "studygroup",
+        ],
+        "breadcrumb": [
+            "Courses",
+            "Expand the Box",
+            "The Online Pod",
+        ],
+        "path_label": "bubble-map/courses/online-pod-from-expand-the-box/",
+        "archive_path": "courses/online-pod-from-expand-the-box/index.html",
+        "layout": [468, 622],
+    },
 }
 CUSTOM_EDGES = [
     {
@@ -92,6 +117,42 @@ CUSTOM_EDGES = [
     {
         "src": "maps-and-processes-from-expand-the-box",
         "tgt": "radicalresponsibility",
+        "count": 0,
+        "type": "curated",
+    },
+    {
+        "src": "online-pod-from-expand-the-box",
+        "tgt": "maps-and-processes-from-expand-the-box",
+        "count": 0,
+        "type": "curated",
+    },
+    {
+        "src": "online-pod-from-expand-the-box",
+        "tgt": "expandthebox",
+        "count": 0,
+        "type": "curated",
+    },
+    {
+        "src": "online-pod-from-expand-the-box",
+        "tgt": "possibilityteam",
+        "count": 0,
+        "type": "curated",
+    },
+    {
+        "src": "online-pod-from-expand-the-box",
+        "tgt": "yourteams",
+        "count": 0,
+        "type": "curated",
+    },
+    {
+        "src": "online-pod-from-expand-the-box",
+        "tgt": "3cells",
+        "count": 0,
+        "type": "curated",
+    },
+    {
+        "src": "online-pod-from-expand-the-box",
+        "tgt": "studygroup",
         "count": 0,
         "type": "curated",
     },

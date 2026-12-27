@@ -13272,5 +13272,29 @@
       "Maps & Processes"
     ],
     "path_label": "bubble-map/courses/maps-and-processes-from-expand-the-box/"
+  },
+  {
+    "slug": "online-pod-from-expand-the-box",
+    "title": "The Online Pod",
+    "tagline": "Ten live video calls for four to six people, with maps and exercises from Expand the Box. How to gather a pod, run sheets with a clock, and practice partners for the weeks when you are still alone.",
+    "url": "https://possibilitymanagement.xyz/bubble-map/courses/online-pod-from-expand-the-box/",
+    "live_url": "https://possibilitymanagement.xyz/bubble-map/courses/online-pod-from-expand-the-box/",
+    "archive_url": "https://possibilitymanagement.xyz/bubble-map/courses/online-pod-from-expand-the-box/",
+    "image_url": "",
+    "also_see": [
+      "maps-and-processes-from-expand-the-box",
+      "expandthebox",
+      "possibilityteam",
+      "yourteams",
+      "3cells",
+      "studygroup"
+    ],
+    "bubble_image": "courses/maps-and-processes-from-expand-the-box/Maps/M24.webp",
+    "breadcrumb": [
+      "Courses",
+      "Expand the Box",
+      "The Online Pod"
+    ],
+    "path_label": "bubble-map/courses/online-pod-from-expand-the-box/"
   }
 ]

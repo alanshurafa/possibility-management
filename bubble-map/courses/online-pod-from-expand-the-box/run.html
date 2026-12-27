@@ -353,6 +353,7 @@
       msg.push(nx.name ? 'Whoever raised a hand: the 90-day call is on [day and time].' : 'Next: Call ' + nx.n + ', ' + nx.title + '. [day and time]',
         nx.before + (nx.module ? ' ' + U.absolute(U.moduleUrl(nx.module)) : ''));
       if (nx.page) msg.push(nx.page[1] + ': ' + U.absolute(nx.page[0]));
+      if (nx.segs.some(function (x) { return x.t === 'The Mirror'; })) msg.push('Whoever is the Mirror, read this first: ' + U.absolute('hold.html#mirror'));
       msg.push('Bring: ' + nx.bring);
       if (nx.name) msg.push('Everybody: tonight, delete your buddy\'s address and contact person, the numbers of the people who didn\'t raise a hand, and any notes about somebody else. Keep your own two pages.');
       else if (c.n) msg.push('And your experiment. Two lines about it at the start of the next call.');

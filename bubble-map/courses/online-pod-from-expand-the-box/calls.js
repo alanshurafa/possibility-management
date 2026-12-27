@@ -112,15 +112,16 @@
     };
   }
 
-  function close(more) {
+  function close(more, mirror) {      /* mirror: the next call has one */
     return {
       k: 'round', t: 'Close', each: 0.5, plus: 3, who: 'Host',
       say: ['Last round. One thing you are taking with you, one sentence each.',
             'Then a Go! and a Beep! for me as host: one thing that worked, one thing to try differently.']
         .concat(more ? [].concat(more) : []),
-      steps: [[0, 'Name who does what next time: Host, Timekeeper, Map reader, Ground-keeper, and a Mirror if the next call has one.'],
+      steps: [[0, 'Name who does what next time: Host, Timekeeper, Map reader, Ground-keeper.'],
+              mirror ? [0, 'One more for next time: the Mirror, who stops people once if they ask for it. Whoever takes it reads "How to be the Mirror" on the Holding it page before the call.'] : null,
               [0, 'Say the date and time of the next call out loud.'],
-              [0, 'End on time. Leave the room open ten minutes for whoever wants to talk.']]
+              [0, 'End on time. Leave the room open ten minutes for whoever wants to talk.']].filter(Boolean)
     };
   }
 
@@ -203,7 +204,7 @@
         say: ['Are you in for all ten? Answer yes, or no, or "I\'ll tell you by six tomorrow". Whatever the answer is, the rest of us say thank you.'],
         note: 'Don\'t fill the silence after a no, and don\'t ask for reasons. The people who say yes are watching how you treat the ones who don\'t.' },
       { k: 'main', t: 'Close', m: 3, who: 'Host',
-        say: ['For those who are in: the first call is on the date in your invitation. Before it, read Module 1, about half an hour, and fill in the page called Before, about ten minutes. It is for you alone, and in three months it will tell you whether any of this did anything. Who will host, who keeps time, who reads the map, who keeps the ground?',
+        say: ['For those who are in: the first call is on the date in your invitation. Before it, read Module 1, about half an hour, and fill in the page called What changed, about ten minutes. It is for you alone, and in three months it will tell you whether any of this did anything. Who will host, who keeps time, who reads the map, who keeps the ground?',
               'If you said no, thank you for spending this evening with us. You owe us nothing.'] }
     ]
   },
@@ -260,7 +261,7 @@
         'Hold the word "author" silently through one conversation that usually goes a certain way. Notice when the old way grabs the wheel.',
         'Once, give your real answer to a small question. "I\'d rather not." "I don\'t know yet." "Yes, I want that."',
         'Say the author\'s version of tonight\'s sentence to the person it was about. If it isn\'t a good moment, ask them when would be.'),
-      close()
+      close(null, true)
     ]
   },
 
@@ -315,8 +316,8 @@
       sizes(
         'Once in the next two days, catch your Box in the act and say silently: this is my Box, I am not my Box. Change nothing.',
         'Tell somebody you trust one small thing from tonight, in the new grammar: "I have a habit of saying I\'m fine." Then stop talking.',
-        'Ask someone who knows you well: "What do I always do that I don\'t notice?" Say thank you, and nothing else.'),
-      close()
+        'Tell somebody you see often one rule you run on: "I have a rule that I never ask for help." Ask whether they had noticed. Say thank you, and don\'t explain.'),
+      close(null, true)
     ]
   },
 
@@ -374,7 +375,7 @@
         'Three times in two days, stop for thirty seconds and number the five bodies.',
         'Set center, cord and bubble before one ordinary conversation, and say one thing in it that you would normally swallow.',
         'Ask somebody for one small thing you really want and could be refused. Stay in your center until they have answered. If it is a no, say "thank you for telling me".'),
-      close()
+      close(null, true)
     ]
   },
 
@@ -433,7 +434,7 @@
       sizes(
         'For three days, write down every Beep! within ten minutes, with one Shift! under it. Don\'t act on any of them yet.',
         'Pick a conversation that usually goes a certain way. Plan one sentence that is short and true. Say it, and notice what happens in the room.',
-        'Ask somebody outside this group: "What is one thing I do that gets in the way between us?" Listen to the end. Say thank you, and don\'t explain.'),
+        'Go back to somebody you trust about one small thing that went badly between you. "That didn\'t come out the way I wanted. Can I try it again?" Then do it over, with one change.'),
       close()
     ]
   },
@@ -585,7 +586,7 @@
         ['Catch one', 'In the next two days, catch yourself in one costume. Name it silently, with the food. Don\'t fix it.'],
         ['Under the costume', 'Catch one, and say silently which feelings were mixed together underneath.'],
         ['Only in your head', 'If where you live isn\'t safe for this, do it silently and write nothing down at home. It counts the same.']]),
-      close(['Don\'t use these words on the people you live with this week. They haven\'t agreed to it, and it will land as an attack.', BUDDY])
+      close(['Don\'t use these words on the people you live with this week. They haven\'t agreed to it, and it will land as an attack.', BUDDY], true)
     ]
   },
 

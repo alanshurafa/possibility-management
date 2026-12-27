@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The ten calls · The Online Pod</title>
+<meta name="description" content="Run sheets for a trial call and ten two-hour video calls with the maps and exercises of Expand the Box, timed for the number of people you have.">
+<meta property="og:title" content="The ten calls · The Online Pod">
+<meta property="og:description" content="Run sheets for a trial call and ten two-hour video calls with the maps and exercises of Expand the Box, timed for the number of people you have.">
+<link href="../maps-and-processes-from-expand-the-box/_assets/fonts/fonts.css" rel="stylesheet">
+<link href="pod.css" rel="stylesheet">
+<style>
+.settings{padding:22px 0 26px;}
+.sheet-head{display:grid;grid-template-columns:1.5fr 1fr;gap:24px 60px;align-items:end;margin:44px 0 30px;}
+.sheet-head h1{font-size:clamp(42px,6.2vw,82px);}
+.sheet-head .lead{font-size:21px;line-height:1.45;color:var(--ink-soft);margin-top:18px;max-width:640px;}
+.prep{font-size:17.5px;border-left:3px solid var(--vermillion);padding-left:22px;}
+.prep dt{font-family:var(--mono);font-size:13px;color:var(--ink-mute);}
+.prep dd{margin:0 0 12px;}
+.seg{display:grid;grid-template-columns:128px minmax(0,1fr);gap:4px 34px;padding:30px 0;border-top:1px solid var(--rule);}
+.seg .when{font-family:var(--mono);font-size:19px;font-weight:600;line-height:1.3;}
+.seg .when small{display:block;font-size:13px;font-weight:400;color:var(--ink-mute);margin-top:3px;}
+.seg .when i{display:block;width:44px;height:8px;margin-top:10px;background:var(--sky);}
+.seg .when i.round{background:var(--mustard);}
+.seg .when i.rooms{background:var(--vermillion);}
+.seg .when i.break{background:transparent;border:1px dashed var(--rule);}
+.seg h2{font-size:27px;letter-spacing:-0.004em;margin-bottom:4px;}
+.seg .who{font-size:16px;color:var(--ink-mute);margin-bottom:14px;}
+.late{margin-top:26px;}
+.sheet+.sheet{margin-top:90px;}
+.pager{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:40px;}
+@media (max-width:900px){.sheet-head{grid-template-columns:1fr;}}
+@media (max-width:640px){.seg{grid-template-columns:1fr;}.seg .when{display:flex;gap:14px;align-items:baseline;}.seg .when small{margin:0;}.seg .when i{margin:0;align-self:center;}}
+@media print{
+  .sheet-head{margin:0 0 14px;} .sheet-head h1{font-size:30pt;}
+  .seg{padding:12px 0;grid-template-columns:90px 1fr;gap:0 20px;}
+  .sheet+.sheet{break-before:page;margin:0;}
+  .card{grid-template-columns:80px 1fr;} .card .thumb span{display:none;}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to the page</a>
+<div class="wrap">
+  <header class="top">
+    <a class="home" href="index.html">The Online Pod</a>
+    <nav aria-label="Pages"><a href="gather.html">Gather your pod</a> <a href="calls.html" aria-current="page">The ten calls</a> <a href="run.html">Run a call</a> <a href="hold.html">Holding it</a> <a href="solo.html">Alone, with AI</a></nav>
+  </header>
+  <main id="main">
+    <div id="top">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">A trial call, then ten</p>
+          <h1>The ten <em>calls.</em></h1>
+        </div>
+        <div class="aside">
+          <p>Each call goes with one module. You read the module before, and you use the call to practice, because reading is the part you can do without each other.</p>
+        </div>
+      </section>
+    </div>
+      <section class="settings noprint" aria-label="Your evening">
+        <div class="fields">
+          <div class="field"><label for="n">People on the call</label><select id="n"></select></div>
+          <div class="field"><label for="start">You start at</label><input id="start" type="time" value="19:00"></div>
+          <p class="small" style="flex:1;min-width:240px">Every time in the run sheets follows from these two.</p>
+        </div>
+      </section>
+    <div id="list">
+      <ul class="calls" id="calls"></ul>
+      <p class="key"><span><i style="background:var(--sky)"></i>everyone together</span><span><i style="background:var(--mustard)"></i>one after another</span><span><i style="background:var(--vermillion)"></i>twos and threes</span><span><i style="border:1px dashed var(--rule)"></i>break</span></p>
+      <p class="noprint" style="margin-top:26px"><a href="#all">Show all eleven run sheets on one page</a>, for printing.</p>
+      <noscript><p class="callout">The run sheets are put together in your browser from one data file, <a href="calls.js">calls.js</a>. With scripts switched off you can still read them there.</p></noscript>
+    </div>
+    <div id="sheets" hidden></div>
+  </main>
+  <footer class="bottom">
+    <p>World Copyleft 2026. The Online Pod is part of Expand the Box (Digital), licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. It re-presents Possibility Management thoughtware originated by Clinton Callahan and the Possibility Management community. This is an independent re-presentation. It is not a Possibility Management Training, not a substitute for one, and not therapy. Please share, and share alike. Powered by Possibility Management, <a href="https://possibilitymanagement.org" target="_blank" rel="noopener">possibilitymanagement.org</a>. <a href="LICENSE.md">Full terms</a>.</p>
+    <p><a href="../maps-and-processes-from-expand-the-box/index.html">The twelve modules this pod reads</a> &middot; <a href="../../index.html">The Bubble Map</a></p>
+  </footer>
+</div>
+<script src="calls.js"></script>
+<script src="pod.js"></script>
+<script>
+(function () {
+  'use strict';
+  var P = window.POD, U = window.PodUI, el = U.el;
+  var list = document.getElementById('list'), hero = document.getElementById('top'), sheets = document.getElementById('sheets');
+  var nSel = document.getElementById('n'), start = document.getElementById('start');
+  for (var i = 2; i <= 8; i++) nSel.appendChild(el('option', { value: i, text: i }));
+  var saved = U.store.get('pod_evening', {});
+  nSel.value = saved.n || 6;
+  if (saved.start) start.value = saved.start;
+
+  function n() { return +nSel.value; }
+  function t0() {
+    var p = (start.value || '19:00').split(':'), d = new Date();
+    d.setHours(+p[0], +p[1], 0, 0);
+    return d.getTime();
+  }
+  function name(c) { return c.n ? 'Call ' + c.n : 'Trial call'; }
+
+  function drawList() {
+    var ul = document.getElementById('calls');
+    ul.textContent = '';
+    P.CALLS.forEach(function (c) {
+      ul.appendChild(el('li', {}, el('a', { href: '#call-' + c.n }, [
+        el('span', { cls: 'n', text: c.n || '\u2013', 'aria-label': name(c) }),
+        el('span', {}, [el('span', { cls: 'name', text: c.title }), el('span', { cls: 'lead', text: c.lead })]),
+        U.strip(c, n()),
+        el('span', { cls: 'level ' + c.level, text: c.level })
+      ])));
+    });
+  }
+
+  function sheet(c, alone) {
+    var t = t0(), total = P.total(c, n()), node = el('article', { cls: 'sheet', id: 'sheet-' + c.n });
+    node.appendChild(el('div', { cls: 'sheet-head' }, [
+      el('div', {}, [
+        el('p', { cls: 'eyebrow', text: (c.n ? 'Call ' + c.n + ' of ten' : 'Before the ten') + ', ' + c.level.toLowerCase() + ' intensity' }),
+        el('h1', { text: c.title }), el('p', { cls: 'lead', text: c.lead })
+      ]),
+      el('dl', { cls: 'prep' }, [
+        el('dt', { text: 'Before' }), el('dd', {}, [c.before + ' ', c.n ? el('a', { href: U.moduleUrl(c.module), text: 'Open Module ' + c.module }) : null]),
+        el('dt', { text: 'Bring' }), el('dd', { text: c.bring }),
+        el('dt', { text: 'How long' }), el('dd', { text: 'About ' + Math.round(total) + ' minutes with ' + n() + ' people. Book ' + (c.book ? c.book + ' minutes.' : 'two hours.') }),
+        c.alone ? el('dt', { text: 'To practice alone' }) : null,
+        c.alone ? el('dd', {}, el('a', { href: c.alone[0], text: c.alone[1] })) : null
+      ])
+    ]));
+    if (c.aside) node.appendChild(el('div', { cls: 'callout', style: 'margin:0 0 30px' }, [el('h3', { text: c.aside[0] })].concat(c.aside.slice(1).map(function (x) { return el('p', { text: x }); }))));
+    node.appendChild(U.strip(c, n()));
+    node.appendChild(el('div', { cls: 'row noprint', style: 'margin:22px 0 34px' }, [
+      el('a', { cls: 'btn primary', href: 'run.html#call-' + c.n, text: 'Run this call' }),
+      alone ? el('button', { type: 'button', text: 'Print it', on: { click: function () { window.print(); } } }) : null,
+      alone ? el('a', { cls: 'btn quiet', href: '#', text: 'All calls' }) : null
+    ]));
+    c.segs.forEach(function (s) {
+      var m = P.minutes(s, n());
+      node.appendChild(el('section', { cls: 'seg' }, [
+        el('div', { cls: 'when' }, [U.clock(t), el('small', { text: U.short(m) }), el('i', { cls: s.k })]),
+        el('div', {}, [el('h2', { text: s.t }), el('p', { cls: 'who', text: s.who || (s.k === 'rooms' ? 'In small rooms' : '') })].concat(U.segBody(s, n())))
+      ]));
+      t += m * 60000;
+    });
+    node.appendChild(el('p', { cls: 'callout plain late' }, [el('strong', { text: 'If you are running late. ' }), c.late]));
+    if (alone) node.appendChild(el('div', { cls: 'pager noprint' }, [
+      c.n ? el('a', { href: '#call-' + (c.n - 1), text: '\u2190 ' + name(P.CALLS[c.n - 1]) + ', ' + P.CALLS[c.n - 1].title }) : el('span'),
+      c.n < 10 ? el('a', { href: '#call-' + (c.n + 1), text: 'Call ' + (c.n + 1) + ', ' + P.CALLS[c.n + 1].title + ' \u2192' }) : el('a', { href: 'gather.html#after', text: 'What comes after' })
+    ]));
+    return node;
+  }
+
+  function route(first) {
+    var h = location.hash, m = /^#call-(\d+)$/.exec(h), c = m && P.CALLS[+m[1]];
+    sheets.textContent = '';
+    var open = !!c || h === '#all';
+    list.hidden = hero.hidden = open; sheets.hidden = !open;
+    if (c) sheets.appendChild(sheet(c, true));
+    else if (h === '#all') {
+      sheets.appendChild(el('div', { cls: 'row noprint', style: 'margin:34px 0 0' }, [
+        el('button', { type: 'button', cls: 'primary', text: 'Print all eleven', on: { click: function () { window.print(); } } }), el('a', { cls: 'btn quiet', href: '#', text: 'All calls' })]));
+      P.CALLS.forEach(function (x) { sheets.appendChild(sheet(x, false)); });
+    } else drawList();
+    document.title = (c ? name(c) + ': ' + c.title : 'The ten calls') + ' \u00b7 The Online Pod';
+    if (!first || open) window.scrollTo(0, 0);
+  }
+  function changed() { U.store.set('pod_evening', { n: n(), start: start.value }); route(true); }
+  nSel.addEventListener('change', changed);
+  start.addEventListener('change', changed);
+  window.addEventListener('hashchange', function () { route(false); });
+  route(true);
+})();
+</script>
+</body>
+</html>

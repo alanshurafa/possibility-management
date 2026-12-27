@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gather your pod · The Online Pod</title>
+<meta name="description" content="How to get from nobody to a pod of about six: the order to do things in, where the people are, what to say, a planner that writes your invitation and calendar file, and how to keep the group alive for ten calls.">
+<meta property="og:title" content="Gather your pod · The Online Pod">
+<meta property="og:description" content="How to get from nobody to a pod of about six: the order to do things in, where the people are, what to say, a planner that writes your invitation and calendar file, and how to keep the group alive for ten calls.">
+<link href="../maps-and-processes-from-expand-the-box/_assets/fonts/fonts.css" rel="stylesheet">
+<link href="pod.css" rel="stylesheet">
+<style>
+.funnel{max-width:760px;border-top:1px solid var(--rule);}
+.funnel div{display:grid;grid-template-columns:1fr 330px;gap:6px 30px;align-items:center;padding:13px 0;border-bottom:1px solid var(--rule);}
+.funnel p{font-size:20px;}
+.funnel p b{font-family:var(--display);font-weight:400;font-size:27px;}
+.funnel span{display:flex;gap:6px;flex-wrap:wrap;}
+.funnel i{width:16px;height:16px;border-radius:50%;background:var(--vermillion);}
+.funnel i.half{background:linear-gradient(90deg,var(--vermillion) 50%,var(--ivory-deep) 50%);}
+.order{list-style:none;counter-reset:o;max-width:900px;}
+.order>li{counter-increment:o;display:grid;grid-template-columns:76px 1fr;gap:0 20px;padding:24px 0;border-top:1px solid var(--rule);}
+.order>li::before{content:counter(o);font-family:var(--display);font-weight:350;font-size:52px;line-height:.95;color:var(--vermillion);}
+.order h3{margin:0 0 8px;}
+.order p{color:var(--ink-soft);}
+.order p+p{margin-top:10px;}
+.places{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;}
+.places>div{border-top:1px solid var(--rule);padding:18px 0 26px;}
+.places h3{margin:0 0 6px;}
+.places p{color:var(--ink-soft);}
+.places p+p{margin-top:9px;}
+.beats{list-style:none;max-width:760px;margin:16px 0;}
+.beats li{padding:11px 0 11px 20px;border-left:2px solid var(--mustard);}
+.beats li.hush{border-left-color:var(--rule);color:var(--ink-mute);font-style:italic;}
+#plan .panel{background:var(--ivory-shade);border:1px solid var(--rule);border-top:4px solid var(--vermillion);padding:30px 34px 34px;}
+#plan .cols{display:grid;grid-template-columns:1.12fr 1fr;gap:26px 46px;margin-top:28px;}
+#plan .cols>*{min-width:0;}
+.dates{list-style:none;font-size:17.5px;}
+.dates li{display:grid;grid-template-columns:34px 1fr auto;gap:4px 12px;align-items:start;border-top:1px dashed var(--rule);padding:8px 0;}
+.dates .n{font-family:var(--display);font-size:21px;line-height:1.2;color:var(--vermillion-deep);}
+.dates small{display:block;font-size:15.5px;color:var(--ink-mute);}
+.dates button{min-height:32px;padding:4px 9px;font-size:12px;}
+.warn{border-left:3px solid var(--vermillion);padding-left:14px;margin:14px 0;font-size:17.5px;}
+.asks{width:100%;font-size:17px;}
+.asks td{padding:7px 10px 7px 0;vertical-align:middle;}
+.asks select,.asks input{min-height:38px;padding:6px 9px;font-size:16px;}
+.asks input{width:100%;}
+.asks button{min-height:34px;padding:4px 10px;font-size:13px;}
+@media (max-width:900px){#plan .cols{grid-template-columns:1fr;}.places{grid-template-columns:1fr;}}
+@media (max-width:640px){
+  .funnel div{grid-template-columns:1fr;}
+  .order>li{grid-template-columns:44px 1fr;gap:0 10px;}
+  .order>li::before{font-size:36px;}
+  #plan .panel{padding:22px 16px;margin:0 -8px;}
+  .dates li{grid-template-columns:28px 1fr;}
+  .dates button{grid-column:2;justify-self:start;}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to the page</a>
+<div class="wrap">
+  <header class="top">
+    <a class="home" href="index.html">The Online Pod</a>
+    <nav aria-label="Pages"><a href="gather.html" aria-current="page">Gather your pod</a> <a href="calls.html">The ten calls</a> <a href="run.html">Run a call</a> <a href="hold.html">Holding it</a> <a href="solo.html">Alone, with AI</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">From nobody to about six</p>
+        <h1>Start with <em>two.</em></h1>
+      </div>
+      <div class="aside">
+        <p>Most pods begin as one person who has put ten dates in a calendar and rung two others. Here is the order to do it in, and the words.</p>
+        <p class="small">Three kinds of claim on this page. <span class="from pm">PM practice</span> comes from the community that made this work, and links to its own pages. <span class="from study">Research</span> links to the study. <span class="from">Our estimate</span> is a guess, and says so.</p>
+      </div>
+    </section>
+
+    <section class="block" style="margin-top:20px">
+      <h2>How many to ask</h2>
+      <p class="prose" style="margin-bottom:22px">Four to six is a good size. One person can be ill without sinking the evening, and everybody still gets to speak. To end with five, you ask about fifteen.</p>
+      <div class="funnel">
+        <div><p><b>Fifteen</b> asked, by voice</p><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+        <div><p><b>Eight</b> on the trial call</p><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+        <div><p><b>Six or seven</b> say yes</p><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i class="half"></i></span></div>
+        <div><p><b>Five</b> still there at Call 10</p><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
+      </div>
+      <p class="prose small" style="margin-top:16px"><span class="from">Our estimate</span> Nobody has counted this for pods. The nearest solid number is from therapy, where <a href="https://pubmed.ncbi.nlm.nih.gov/22506792/" target="_blank" rel="noopener">about one adult in five stops early</a>, across 669 studies. Your own numbers will be better than ours after one round, so keep the list.</p>
+    </section>
+
+    <section class="block" id="order">
+      <h2>In this order</h2>
+      <ol class="order" style="margin-top:26px">
+        <li><div>
+          <h3>Put ten dates in your calendar, and tell nobody yet</h3>
+          <p>Pick one evening a week for ten weeks, and a trial call the week before. Until there is a date it's a wish, and people can't say yes to a wish. <a href="../../createanexpandthebox/index.html"><span class="from pm">PM practice</span></a></p>
+          <p>Leave the date poll alone. A poll asks twelve people when they might be free, and none of them has said yes to anything. The <a href="#plan">planner below</a> does the dates.</p>
+        </div></li>
+        <li><div>
+          <h3>Ring two people you wouldn't mind being clumsy in front of</h3>
+          <p>Fix the evening with them. From then on there are three of you, and the pod exists whatever the others say. Start before you feel ready. <a href="../../yourteams/index.html"><span class="from pm">PM practice</span></a></p>
+        </div></li>
+        <li><div>
+          <h3>Ask a dozen more, one at a time, out loud</h3>
+          <p>A message to everyone you know gets you a mixture of the curious and the polite. A voice asking one person gets you an answer. In a set of experiments on asking friends for small favors, <a href="https://news.cornell.edu/index.php/node/323137" target="_blank" rel="noopener">asking face to face worked best, and phone or video beat text and email</a>. <span class="from study">Research</span></p>
+          <p>You will expect too little. People who had to ask strangers for help <a href="https://doi.org/10.1177/0963721415628011" target="_blank" rel="noopener">underestimated how often they would hear yes</a>, over and over, in studies with more than 14,000 people asked. <span class="from study">Research</span></p>
+          <p>Do it together. The three of you meet on a video call, mute yourselves, ring people for an hour, and unmute to tell each other what happened. <a href="../../createanexpandthebox/index.html"><span class="from pm">PM practice</span></a></p>
+        </div></li>
+        <li><div>
+          <h3>Have a ten-minute talk with everyone who is interested</h3>
+          <p>The questions are <a href="#fit">further down</a>. It saves you from finding out on Call 5.</p>
+        </div></li>
+        <li><div>
+          <h3>Send the invitation, then hold the trial call</h3>
+          <p>In writing: the dates, the cost in hours, the agreement, and the five private questions. The <a href="calls.html#call-0">trial call</a> takes a little over an hour and ends with one question. Someone who says no there has done you a favor.</p>
+        </div></li>
+        <li><div>
+          <h3>Ask each yes how they'll make it happen</h3>
+          <p>"When it's quarter to seven on Tuesday, I'll put the phone in the kitchen and tell the others I'm out until nine." Plans in that shape, a when and a then, <a href="https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions" target="_blank" rel="noopener">helped people do what they meant to do in 94 studies</a>, and by a fair amount. <span class="from study">Research</span> Collect them at the end of the trial call. It takes four minutes.</p>
+        </div></li>
+      </ol>
+      <div class="callout" style="margin-top:14px">
+        <h3>If nobody says yes</h3>
+        <p>Do the calls as two. Every run sheet here works for a pair, and the clock adjusts. Keep the evening, keep asking, and when you meet another pair, start again at Call 1 as four. If there isn't even one, look at <a href="solo.html">practicing alone with an AI</a>, which is mostly a way to get good at making that first phone call.</p>
+      </div>
+    </section>
+
+    <section class="block" id="plan">
+      <h2>The planner</h2>
+      <p class="prose" style="margin-bottom:22px">Give it a first evening. It lays out the calls, writes the invitation, and makes a file for everyone's calendar. What you type stays in this browser and goes nowhere.</p>
+      <div class="panel">
+        <div class="fields">
+          <div class="field"><label for="p-first">First call</label><input type="date" id="p-first"></div>
+          <div class="field"><label for="p-time">Time, where you are</label><input type="time" id="p-time" value="19:00"></div>
+          <div class="field"><label for="p-rhythm">How often</label><select id="p-rhythm"><option value="1">Once a week</option><option value="2">Twice a week</option></select></div>
+          <div class="field" id="p-second-f" hidden><label for="p-second">And also on</label><select id="p-second"></select></div>
+          <div class="field"><label for="p-trial">Trial call</label><input type="date" id="p-trial"></div>
+        </div>
+        <div class="fields" style="margin-top:18px">
+          <div class="field"><label for="p-z1">Someone lives in</label><select id="p-z1"></select></div>
+          <div class="field"><label for="p-z2">And someone in</label><select id="p-z2"></select></div>
+          <div class="field"><label for="p-name">Your first name</label><input id="p-name" autocomplete="off" style="width:180px"></div>
+          <div class="field" style="flex:1;min-width:220px"><label for="p-link">Link to the video call, if you have one</label><input id="p-link" inputmode="url" autocomplete="off"></div>
+        </div>
+        <div id="p-warn"></div>
+        <div class="cols">
+          <div>
+            <h3 style="margin-top:0">Your calls</h3>
+            <ul class="dates" id="p-dates"></ul>
+            <p class="row" style="margin-top:20px"><button type="button" class="primary" id="p-ics">Save the calendar file</button><button type="button" class="quiet" id="p-clear">Clear everything</button></p>
+            <p class="small" style="margin-top:10px">One file with every call in it. It opens in Google, Apple and Outlook calendars, and shows each person their own local time.</p>
+          </div>
+          <div>
+            <h3 style="margin-top:0">The invitation</h3>
+            <div class="script" style="margin-top:0"><div class="bar"><span>Send it after they've said yes on the phone</span><button type="button" class="copy" data-copy="p-invite">Copy</button></div>
+              <textarea id="p-invite" rows="24" style="border:none;background:transparent" aria-label="The invitation"></textarea></div>
+          </div>
+        </div>
+        <h3>Who you're asking</h3>
+        <p class="small" id="p-count" style="margin-bottom:8px"></p>
+        <table class="asks"><thead class="offscreen" style="position:absolute;left:-9999px"><tr><th>First name</th><th>Where it stands</th><th>Take off the list</th></tr></thead><tbody id="p-asks"></tbody></table>
+        <p style="margin-top:12px"><button type="button" class="copy" id="p-add">Add a name</button></p>
+        <p class="small" style="margin-top:10px">First names only. Don't write down why someone said no, or anything they told you.</p>
+      </div>
+    </section>
+
+    <section class="block" id="places">
+      <h2>Where the people are</h2>
+      <p class="prose" style="margin-bottom:26px">Start at the top. These are roughly in order of how likely a yes is.</p>
+      <div class="places">
+        <div><h3>People you already tell the truth to</h3><p>Go through your phone from A to Z with a pen. Write down everyone you have had one honest conversation with in the past two years. That list is usually longer than you think, and it's where your first two are.</p></div>
+        <div><h3>People who have been to something like this</h3><p>Someone who came home from an Expand the Box, a Possibility Lab or a Rage Club and has had nobody to talk to since. Ask a <a href="../../pmtrainers/index.html">trainer</a> to pass your invitation on. The community's <a href="https://teamup.com/ksv2xq34sxiagcuei1" target="_blank" rel="noopener">shared calendar</a> lists online evenings where you can meet them yourself.</p></div>
+        <div><h3>Circles next door</h3><p>Practice groups for Nonviolent Communication, co-counseling, men's and women's circles, Transition Towns, reading groups. Go twice as a guest before you mention yours. Then ring the host and offer something, an evening with one map for their people, for instance. <a href="../../yourcircle/index.html"><span class="from pm">PM practice</span></a></p></div>
+        <div><h3>The friends of your first two</h3><p>Each of them asks two people you have never met. A pod where everyone is your friend turns into a party with you as the host.</p></div>
+        <div><h3>A taste evening</h3><p>One hour, one map, one exercise, and anyone can come. Use the first half of <a href="calls.html#call-1">Call 1</a>. People who have said one sentence from four places in themselves don't need the work explained to them. At the end, say the ten dates out loud and ask who wants to talk to you about it this week.</p></div>
+        <div><h3>A study group first</h3><p>If ten calls are too much to ask, start smaller: one <a href="../maps-and-processes-from-expand-the-box/index.html">module</a> a week, read beforehand, an hour of talk. Meet every week even if nobody comes, and start on the minute. After a month you'll know who to ask. <a href="../../studygroup/index.html"><span class="from pm">PM practice</span></a></p></div>
+        <div><h3>One honest post</h3><p>In a group you already belong to, with the moderator's permission. Expect little: clicks rarely become people. <a href="../../yourcircle/index.html"><span class="from pm">PM practice</span></a> Everyone who answers gets a phone call before they get a link.</p></div>
+        <div><h3>Across time zones</h3><p>Online you can have someone in Lisbon and someone in Toronto. Stay within about four hours of each other, or one of you will be doing Call 5 at midnight. <span class="from">Our estimate</span> The planner shows what time it is for the others.</p></div>
+      </div>
+    </section>
+
+    <section class="block" id="words">
+      <h2>What to say</h2>
+      <h3 style="margin-top:22px">On the phone</h3>
+      <p class="prose">Five beats, under two minutes. Learn them and put them in your own words.</p>
+      <ol class="beats">
+        <li>"I'm starting something and I thought of you. Have you got two minutes?"</li>
+        <li>"Ten evenings on video, Tuesdays at seven, from the nineteenth. Five or six of us. We practice saying what we feel, listening without fixing each other, and doing the thing we said we'd do. It uses the maps from a training called Expand the Box. There's no trainer, and it isn't therapy."</li>
+        <li>"I thought of you because ___." <span class="small">(Something you have seen them do. If you can't finish this sentence, ring someone else.)</span></li>
+        <li>"It takes about four hours a week. There's a trial call first, and you decide after that."</li>
+        <li>"You're free to say no. What do you think?"</li>
+        <li class="hush">Then be quiet. Count to ten if you have to.</li>
+      </ol>
+      <p class="prose small">Say the line about being free to refuse because it is true. Whether it also gets you more yeses is <a href="https://open.lnu.se/index.php/metapsychology/article/view/2640" target="_blank" rel="noopener">less clear than people claim</a>: the average effect across 52 experiments looked decent, and the seven most careful ones found next to nothing. <span class="from study">Research</span></p>
+      <p style="margin-top:12px"><a href="solo.html#pod-caller">Rehearse this call with an AI first</a></p>
+
+      <h3>By message</h3>
+      <div class="script"><div class="bar"><span>To get them on the phone</span><button type="button" class="copy" data-copy="w1">Copy</button></div><div class="text" id="w1">Hi ___, I'm starting a small practice group and I thought of you. It's easier to explain out loud. Can I ring you for five minutes tonight or tomorrow?</div></div>
+      <div class="script"><div class="bar"><span>To someone who said maybe</span><button type="button" class="copy" data-copy="w2">Copy</button></div><div class="text" id="w2">Thanks for thinking about it. The trial call is on ___ at ___. Come and see what it's like, and decide afterwards. If I haven't heard from you by ___ I'll take it as a no, and that's completely fine.</div></div>
+      <div class="script"><div class="bar"><span>A post, with the moderator's OK</span><button type="button" class="copy" data-copy="w3">Copy</button></div><div class="text" id="w3">I'm looking for two or three people for a practice group on video. Ten ___ evenings, starting ___, two hours each, the same five or six people every time.
+
+We practice telling the difference between a feeling and a story, listening without giving advice, and trying small things in our own lives and reporting back. The material comes from Expand the Box, a training by Possibility Management. We are not trainers, this isn't the Training, and it isn't therapy. It costs nothing except about four hours a week.
+
+If that sounds like something you've been missing, write to me and I'll ring you. There's a trial call on ___.</div></div>
+      <div class="script"><div class="bar"><span>To the host of a circle next door</span><button type="button" class="copy" data-copy="w4">Copy</button></div><div class="text" id="w4">Hi ___, I've been to your group twice now, and I like how you hold it. I'm starting a pod of six on video, ten weeks, with maps and exercises from Possibility Management.
+
+I'd like to offer your people an evening: one map, one exercise, an hour. If nobody comes over to my pod because of it, it was still a good evening. Can I ring you?</div></div>
+      <div class="script"><div class="bar"><span>To a trainer or coach</span><button type="button" class="copy" data-copy="w5">Copy</button></div><div class="text" id="w5">Hi ___, six of us are doing ten calls with the maps from Expand the Box, without a trainer. We leave out the Emotional Healing Process, because none of us is trained to hold it.
+
+Would you join us for one evening and lead that part, by your own rules? Our sixth call is on ___. Tell us what you charge. And if you know anyone who is looking for a pod like this, please pass our dates on.</div></div>
+    </section>
+
+    <section class="block" id="questions">
+      <h2>What they'll ask you</h2>
+      <div style="margin-top:20px">
+        <details><summary>Is this a cult?</summary><div><p>It's a fair thing to ask about any group with its own vocabulary. Nobody leads this one, nobody earns from it, there's nothing to join afterwards, and you can leave in the middle of a call.</p><p>It does have a lot of special words. If we start using them to feel cleverer than other people, say so out loud. That would be useful.</p></div></details>
+        <details><summary>Is it therapy?</summary><div><p>No. Nobody treats anybody, and nobody is qualified to. If you're in therapy, tell your therapist about it and ask what they think. If you need therapy, this isn't a cheaper version.</p></div></details>
+        <details><summary>Can I come to some of them?</summary><div><p>No, and it's worth holding that line. The small rooms only work if people know who will be there. "Come to the trial call. If these ten weeks don't suit you, I'll tell you when the next round starts."</p></div></details>
+        <details><summary>Can my partner come too?</summary><div><p>Better in a different pod. People leave things out when the person they live with is listening, and so does the partner. If you both want this one, you stay out of each other's small rooms.</p></div></details>
+        <details><summary>I've already done a lot of this work</summary><div><p>"Good. Then you'll sit in the same row as the rest of us, and I'd ask you not to teach." See how they take it. That is the answer you were looking for.</p></div></details>
+        <details><summary>I never know what I feel</summary><div><p>Then the first four calls are for you. You can pass on anything, and by Call 5 the question gets quite small: two percent of one feeling, in one place in your body.</p></div></details>
+        <details><summary>What do you get out of it?</summary><div><p>Have an answer to this before you ring anyone. If it's "I'd like some company in this", say that. People can hear it when you're selling.</p></div></details>
+      </div>
+    </section>
+
+    <section class="block" id="fit">
+      <h2>The talk before the yes</h2>
+      <div class="prose">
+        <p>Ten minutes, on the phone, with each person who is interested. You are both finding out whether this is a fit.</p>
+        <ul>
+          <li>What do you want from ten evenings like this?</li>
+          <li>What else is going on in your life during those ten weeks?</li>
+          <li>Can you be alone in a room with a closed door, for two hours, every week?</li>
+          <li>Is there anyone in the group you'd have to be careful around?</li>
+          <li>Here are <a href="hold.html#gate">five private questions</a>. Read them when we hang up, and don't tell me your answers. Tell me by tomorrow whether you're a yes.</li>
+        </ul>
+        <p>Say no to someone who mostly wants to help the others, someone who is in the middle of a crisis, and anyone <em>you</em> would be careful around for ten weeks. Say it on the phone, and soon:</p>
+      </div>
+      <div class="quote" style="margin-top:16px"><p>"I've thought about it, and I don't think this group is right for you at the moment. I'd rather tell you now than halfway through. I'm glad we talked."</p></div>
+    </section>
+
+    <section class="block" id="alive">
+      <h2>Keeping it alive</h2>
+      <div class="prose">
+        <p>Most groups don't blow up. They go quiet. Of nearly half a million new Facebook groups, <a href="https://research.facebook.com/file/355964216267932/the-role-of-founders-in-building-online-groups.pdf" target="_blank" rel="noopener">more than half had stopped within three months</a>. <span class="from study">Research</span> These are the things that go wrong, in the order they usually turn up.</p>
+      </div>
+      <div style="margin-top:22px">
+        <details open><summary>Before Call 1: decide what a promise is worth</summary><div><p>Agree out loud what happens if someone misses two calls. In a <a href="../../rageclub/index.html">Rage Club</a>, the door closes when the series starts, nobody new comes in, and after two misses you're out. <span class="from pm">PM practice</span> Your rule can be softer. It has to be the same for everyone, and decided before anybody needs it.</p><p>In a small three-week experiment with online groups, <a href="https://arxiv.org/abs/2410.23267" target="_blank" rel="noopener">87 percent of the people who had to keep committing in order to stay in stayed active, against 19 percent of those who only got reminders</a>. <span class="from study">Research</span> It was 57 people, so take the direction and leave the decimals.</p></div></details>
+        <details><summary>Someone misses a call</summary><div><p>The Anchor rings within a day. By voice, and with no question in it that needs an excuse: "We missed you last night. You don't have to explain. Are you there on Tuesday?" After the second time: "I'd like to know whether you still want this. Either answer is good."</p></div></details>
+        <details><summary>People arrive late</summary><div><p>Start on the minute with whoever is there, every time, from the first call. <a href="../../studygroup/index.html"><span class="from pm">PM practice</span></a> Whoever comes in later gets a nod and no summary.</p></div></details>
+        <details><summary>Everyone is nice and nothing happens</summary><div><p>Usually around Call 3. Talk less and get to the exercise sooner. If it's still flat, the Ground-keeper asks the whole room: "What are we not saying?" Then wait longer than is comfortable.</p></div></details>
+        <details><summary>The advice creeps back in</summary><div><p>Choose one word, "advice" will do, and anyone may say it, with a smile, the moment they hear some. The person stops, laughs if they can, and starts again with "I heard".</p></div></details>
+        <details><summary>One person is doing everything</summary><div><p>Rotate the four jobs every call, even when someone is better at them than the rest. On Call 4 there's a moment to ask what the group needs to do better. Use it for this.</p></div></details>
+        <details><summary>Two people clash</summary><div><p>Take it out of the chat. The moment there is tension in the typing, stop typing and ring. <a href="../../studygroup/index.html"><span class="from pm">PM practice</span></a> Then use the <a href="calls.html#call-8">completion loop</a>, with a third person listening. If it hasn't moved after two tries, ring someone trained.</p></div></details>
+        <details><summary>Two people leave</summary><div><p>Let them say goodbye on a call if they will. Then ask the rest: do we go on? With four or three you do. With two you can finish as a pair, or find another small pod and join it at Call 1.</p></div></details>
+        <details><summary>It has turned into a club</summary><div><p>You meet, you like each other, and nobody has done an experiment in three weeks. Meeting less often makes this worse. <a href="../../yourteams/index.html"><span class="from pm">PM practice</span></a> Go back to one experiment each, written down, reported in two lines at the start of the next call.</p></div></details>
+      </div>
+    </section>
+
+    <section class="block" id="after">
+      <h2>After Call 10</h2>
+      <div class="prose">
+        <p>Decide on the call itself, while everyone is there. A group that says "let's stay in touch" has ended without noticing. These are the ways on that we know of.</p>
+        <ul>
+          <li>Become a <a href="../../possibilityteam/index.html">Possibility Team</a>: the same evening every week, a couple of hours, experiments in threes, for as long as it feeds you. <span class="from pm">PM practice</span></li>
+          <li>Make a <a href="../../3cells/index.html">3Cell</a>: three people who ask each other about three experiments. Small enough to survive a busy year. <span class="from pm">PM practice</span></li>
+          <li>Each of you rings two people. Six people who have done this can start six pods.</li>
+          <li>Go to an <a href="../../expandthebox/index.html">Expand the Box</a> Training, live, with a trainer. You'll know some of the maps, and you will not have done it yet. What a trainer can hold in a room is of a different order from anything on these pages.</li>
+          <li>Stop. Say what you're taking with you, thank each other, delete the phone numbers.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="bottom">
+    <p>World Copyleft 2026. The Online Pod is part of Expand the Box (Digital), licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. It re-presents Possibility Management thoughtware originated by Clinton Callahan and the Possibility Management community. This is an independent re-presentation. It is not a Possibility Management Training, not a substitute for one, and not therapy. Please share, and share alike. Powered by Possibility Management, <a href="https://possibilitymanagement.org" target="_blank" rel="noopener">possibilitymanagement.org</a>. <a href="LICENSE.md">Full terms</a>.</p>
+    <p><a href="../maps-and-processes-from-expand-the-box/index.html">The twelve modules this pod reads</a> &middot; <a href="../../index.html">The Bubble Map</a></p>
+  </footer>
+</div>
+<script src="calls.js"></script>
+<script src="pod.js"></script>
+<script>
+(function () {
+  'use strict';
+  var P = window.POD, U = window.PodUI, el = U.el, KEY = 'pod_plan', DAY = 86400000;
+  var $ = function (id) { return document.getElementById(id); };
+  var WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var ZONES = [['', 'the same place as me'], ['America/Los_Angeles', 'Los Angeles'], ['America/Denver', 'Denver'], ['America/Chicago', 'Chicago'], ['America/New_York', 'New York'],
+    ['America/Halifax', 'Halifax'], ['America/Sao_Paulo', 'S\u00e3o Paulo'], ['Europe/London', 'London'], ['Europe/Lisbon', 'Lisbon'], ['Europe/Berlin', 'Berlin'], ['Europe/Paris', 'Paris'],
+    ['Europe/Warsaw', 'Warsaw'], ['Europe/Athens', 'Athens'], ['Africa/Johannesburg', 'Johannesburg'], ['Asia/Kolkata', 'Delhi'], ['Asia/Singapore', 'Singapore'], ['Asia/Tokyo', 'Tokyo'],
+    ['Australia/Perth', 'Perth'], ['Australia/Sydney', 'Sydney'], ['Pacific/Auckland', 'Auckland']];
+  var STATES = ['still to ask', 'asked', 'on the trial call', 'yes', 'no'];
+  var here = Intl.DateTimeFormat().resolvedOptions().timeZone;
+
+  /* ---------- dates are kept as local calendar days, never as UTC strings ---------- */
+  function iso(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function day(s) { var p = s.split('-'); return new Date(+p[0], p[1] - 1, +p[2]); }
+  function plus(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
+  function between(a, b) { return Math.round((Date.UTC(b.getFullYear(), b.getMonth(), b.getDate()) - Date.UTC(a.getFullYear(), a.getMonth(), a.getDate())) / DAY); }
+  function at(d) { var t = (s.time || '19:00').split(':'); return new Date(d.getFullYear(), d.getMonth(), d.getDate(), +t[0], +t[1]); }
+
+  function fresh() {
+    var d = plus(new Date(), 21);
+    d = plus(d, (2 - d.getDay() + 7) % 7);        /* a Tuesday, at least three weeks away */
+    return { first: iso(d), time: '19:00', rhythm: 1, second: 4, trial: '', z1: '', z2: '', name: '', link: '', moved: {}, asks: ['', '', ''].map(function () { return { n: '', s: 0 }; }) };
+  }
+  var s = U.store.get(KEY, null) || fresh();
+  if (between(new Date(), day(s.first)) < -120) s = fresh();
+
+  /* ---------- the ten evenings ---------- */
+  function plan() {
+    var d = day(s.first), days = [d.getDay()], out = [];
+    if (+s.rhythm === 2 && +s.second !== days[0]) days.push(+s.second);
+    for (var n = 1; n <= 10; n++) {
+      if (n > 1) {
+        var gap = n === 7 ? 4 : n === 9 ? 2 : 1;      /* rest after Call 6, and a clear day before Call 9 */
+        d = plus(d, gap);
+        for (var k = 0; k < 7 && days.indexOf(d.getDay()) < 0; k++) d = plus(d, 1);
+      }
+      d = plus(d, 7 * (s.moved[n] || 0));
+      out.push({ n: n, d: d, t: at(d) });
+    }
+    return out;
+  }
+  function trialDay() { return s.trial ? day(s.trial) : plus(day(s.first), -7); }
+
+  /* ---------- how it reads ---------- */
+  function longDate(t, zone) { return t.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: zone }); }
+  function time(t, zone) { return t.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: zone }).replace(/\u202f/g, ' '); }
+  function city(z) { for (var i = 0; i < ZONES.length; i++) if (ZONES[i][0] === z) return ZONES[i][1]; return z; }
+  function zoneName(t) { return t.toLocaleTimeString('en-US', { timeZoneName: 'short' }).replace(/^.*[AP]M\s*/, ''); }
+  function others(t) {
+    return [s.z1, s.z2].filter(function (z, i, a) { return z && z !== here && a.indexOf(z) === i; }).map(function (z) {
+      var shift = t.toLocaleDateString('en-CA', { timeZone: z }) !== iso(t);
+      return time(t, z) + (shift ? ' on ' + t.toLocaleDateString('en-US', { weekday: 'long', timeZone: z }) : '') + ' in ' + city(z);
+    });
+  }
+  function hourIn(t, z) { var p = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: z }).format(t).split(':'); return +p[0] + p[1] / 60; }
+
+  function invitation(list) {
+    var tr = at(trialDay()), oth = others(tr), same = list.every(function (x) { return others(x.t).join() === others(list[0].t).join(); });
+    var weekly = +s.rhythm !== 2, a = ['Hi ___,', '', 'I\'m glad you want to look at this. Here is everything in one place.', ''];
+    a.push('We would meet ten times on video, two hours each, to practice with maps and exercises from Expand the Box, the foundation training of Possibility Management. Four to six people, the same ones every time. None of us is the trainer. It isn\'t the Training, and it isn\'t therapy.', '');
+    a.push('First a trial call: ' + longDate(tr) + ' at ' + time(tr) + ' ' + zoneName(tr) + (oth.length ? ' (' + oth.join(', ') + ')' : '') + '. It takes an hour and a quarter. At the end I\'ll ask you one question, and no is a good answer.', '');
+    var steady = list.every(function (x) { return zoneName(x.t) === zoneName(list[0].t); });      /* no clock change along the way */
+    a.push('Then the ten calls' + (same ? ', all at ' + time(list[0].t) + ' ' + (steady ? zoneName(list[0].t) : here.split('/').pop().replace(/_/g, ' ') + ' time') + (others(list[0].t).length ? ' (' + others(list[0].t).join(', ') + ')' : '') : '') + ':');
+    list.forEach(function (x) {
+      a.push(x.n + '. ' + longDate(x.t) + (same ? '' : ', ' + [time(x.t) + ' ' + zoneName(x.t)].concat(others(x.t)).join(', ')) + ': ' + P.CALLS[x.n].title);
+    });
+    a.push('', 'It costs no money. It costs about ' + (weekly ? 'four hours a week for ten weeks' : 'eight hours a week for five or six weeks') + ': the ' + (weekly ? 'call' : 'calls') + ', half an hour or more of reading for each one, a few minutes a day, and one small experiment in your own life.', '');
+    a.push('Two things to read before the trial call.', 'What we would promise each other: ' + U.absolute('hold.html#agreement'), 'Five private questions, to see whether this is a good time for you. Nobody will ask what you answered: ' + U.absolute('hold.html#gate'), '');
+    if (s.link) a.push('The link for all of them: ' + s.link, '');
+    a.push('If you already know you\'ll miss more than one of those dates, tell me now, and I\'ll let you know when there\'s another round.', '', s.name || '[your name]');
+    return a.join('\n');
+  }
+
+  /* ---------- a calendar file: one event per call, in UTC, so daylight saving can't move them ---------- */
+  function ics(list) {
+    function z(t) { return t.toISOString().replace(/[-:]|\.\d+/g, ''); }
+    function esc(x) { return x.replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n'); }
+    function fold(l) {                                /* 75 bytes a line, counted as UTF-8 */
+      var out = '', n = 0;
+      Array.from(l).forEach(function (ch) { var b = unescape(encodeURIComponent(ch)).length; if (n + b > 73) { out += '\r\n '; n = 1; } out += ch; n += b; });
+      return out;
+    }
+    var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//The Online Pod//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH'], stamp = z(new Date());
+    function ev(n, t, m) {
+      var c = P.CALLS[n];
+      L.push('BEGIN:VEVENT', 'UID:' + z(t) + '-call' + n + '@online-pod', 'DTSTAMP:' + stamp, 'DTSTART:' + z(t), 'DTEND:' + z(new Date(t.getTime() + m * 60000)),
+        'SUMMARY:' + esc('Pod, ' + (n ? 'Call ' + n + ': ' : '') + c.title), 'DESCRIPTION:' + esc((n ? c.before + '\nBring: ' + c.bring : 'Read the agreement and the five private questions first: ' + U.absolute('hold.html')) + '\n' + U.absolute('calls.html#call-' + n) + (s.link ? '\nVideo call: ' + s.link : '')));
+      if (/^https?:\/\/\S+$/.test(s.link)) L.push('URL:' + s.link);
+      if (n) L.push('BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc('Pod tomorrow. ' + c.before), 'TRIGGER:-P1D', 'END:VALARM');
+      L.push('END:VEVENT');
+    }
+    ev(0, at(trialDay()), P.CALLS[0].book);
+    list.forEach(function (x) { ev(x.n, x.t, 120); });
+    L.push('END:VCALENDAR');
+    return L.map(fold).join('\r\n') + '\r\n';
+  }
+
+  /* ---------- drawing ---------- */
+  var written = '';                                   /* the invitation as last generated; a hand-edited one is left alone */
+  function draw() {
+    var list = plan(), ul = $('p-dates'), w = $('p-warn'), warn = [], tr = trialDay(), trT = at(tr);
+    $('p-second-f').hidden = +s.rhythm !== 2;
+    ul.textContent = '';
+    ul.appendChild(el('li', {}, [el('span', { cls: 'n', text: '\u2013' }), el('span', {}, [longDate(trT) + ', ' + time(trT), el('small', { text: ['Trial call'].concat(others(trT)).join(' \u00b7 ') })])]));
+    list.forEach(function (x) {
+      var c = P.CALLS[x.n];
+      ul.appendChild(el('li', {}, [el('span', { cls: 'n', text: x.n }),
+        el('span', {}, [longDate(x.t) + ', ' + time(x.t), el('small', { text: [c.title].concat(c.level === 'High' ? ['heavier'] : [], others(x.t)).join(' \u00b7 ') })]),
+        el('button', { type: 'button', cls: 'quiet', text: 'A week later', 'aria-label': 'Move Call ' + x.n + ' and everything after it a week later', on: { click: function () { s.moved[x.n] = (s.moved[x.n] || 0) + 1; save(); } } })]));
+    });
+    if (Object.keys(s.moved).length) ul.appendChild(el('li', {}, [el('span'), el('button', { type: 'button', cls: 'quiet', style: 'justify-self:start', text: 'Undo the moves', on: { click: function () { s.moved = {}; save(); } } })]));
+
+    if (between(new Date(), tr) < 0) warn.push('The trial call is in the past. Move it, or move the first call.');
+    else if (between(new Date(), tr) < 7) warn.push('The trial call is ' + (between(new Date(), tr) === 0 ? 'today' : 'in ' + between(new Date(), tr) + (between(new Date(), tr) === 1 ? ' day' : ' days')) + '. That is short notice for ringing fifteen people. Two weeks is easier.');
+    if (between(tr, day(s.first)) < 1) warn.push('The trial call has to come before the first call.');
+    if (+s.rhythm === 2 && +s.second === day(s.first).getDay()) warn.push('Pick a second day that isn\'t the same as the first.');
+    if (+s.rhythm === 2 && between(list[5].d, list[6].d) >= 7) warn.push('There is a longer gap after Call 6, on purpose. It needs at least three days of rest behind it.');
+    [s.z1, s.z2].forEach(function (z, i) {
+      if (!z || z === here || (i && z === s.z1)) return;
+      var h = hourIn(list[0].t, z), off = list.some(function (x) { return Math.abs(hourIn(x.t, z) - h) > 0.01; });
+      if (h < 7 || h > 21) warn.push('For ' + city(z) + ' that is ' + time(list[0].t, z) + '. Nobody does Call 5 well at that hour. Try another time.');
+      if (off) warn.push('The clocks change in one of your countries during these weeks, so the time in ' + city(z) + ' moves. The list and the calendar file already allow for it.');
+    });
+    var last = list[9].t, dec = list.filter(function (x) { return (x.d.getMonth() === 11 && x.d.getDate() > 21) || (x.d.getMonth() === 0 && x.d.getDate() < 3); });
+    if (dec.length) warn.push(dec.map(function (x) { return 'Call ' + x.n; }).join(' and ') + ' would land in the holidays. Use "A week later" to jump over them.');
+    w.textContent = '';
+    warn.forEach(function (t) { w.appendChild(el('p', { cls: 'warn', text: t })); });
+
+    var box = $('p-invite'), next = invitation(list);
+    if (!box.value || box.value === written) { box.value = next; written = next; }
+    else if (next !== written) { w.appendChild(el('p', { cls: 'warn' }, ['You changed the invitation by hand, so it was left as it is. ', el('button', { type: 'button', cls: 'copy', text: 'Write it again', on: { click: function () { box.value = ''; draw(); } } })])); }
+    count();
+  }
+  function count() {
+    var a = s.asks.filter(function (x) { return x.n.trim(); }), asked = a.filter(function (x) { return x.s > 0; }).length, yes = a.filter(function (x) { return x.s === 3; }).length, trial = a.filter(function (x) { return x.s === 2; }).length;
+    var line = a.length + (a.length === 1 ? ' name' : ' names') + ', ' + asked + ' asked, ' + trial + ' coming to the trial call, ' + yes + ' yes. ';
+    if (!a.length) line = 'Write down fifteen first names. It takes about ten minutes.';
+    else if (yes >= 6) line += 'That\'s a pod. Close the door.';
+    else if (yes >= 2) line += 'You have a pod already. Keep asking until there are six.';
+    else if (asked < 15) line += 'About ' + (15 - asked) + ' more to ask.';
+    $('p-count').textContent = line;
+  }
+  function drawAsks() {
+    var b = $('p-asks');
+    b.textContent = '';
+    s.asks.forEach(function (x, i) {
+      var inp = el('input', { 'aria-label': 'First name', autocomplete: 'off', maxlength: 40, on: { input: function () { x.n = this.value; U.store.set(KEY, s); count(); } } });
+      inp.value = x.n;
+      var sel = el('select', { 'aria-label': 'Where it stands', on: { change: function () { x.s = +this.value; U.store.set(KEY, s); count(); } } }, STATES.map(function (t, k) { return el('option', { value: k, text: t, selected: k === x.s }); }));
+      b.appendChild(el('tr', {}, [el('td', {}, inp), el('td', {}, sel), el('td', {}, el('button', { type: 'button', cls: 'quiet', text: 'Remove', on: { click: function () { s.asks.splice(i, 1); U.store.set(KEY, s); drawAsks(); count(); } } }))]));
+    });
+  }
+  function save() { U.store.set(KEY, s); draw(); }
+
+  function fill() {
+    $('p-first').value = s.first; $('p-time').value = s.time; $('p-rhythm').value = s.rhythm; $('p-second').value = s.second;
+    $('p-trial').value = iso(trialDay()); $('p-z1').value = s.z1; $('p-z2').value = s.z2; $('p-name').value = s.name; $('p-link').value = s.link;
+  }
+  WD.forEach(function (d, i) { $('p-second').appendChild(el('option', { value: i, text: d })); });
+  ZONES.forEach(function (z) { $('p-z1').appendChild(el('option', { value: z[0], text: z[1] })); $('p-z2').appendChild(el('option', { value: z[0], text: z[1] })); });
+  $('p-first').addEventListener('change', function () { if (!this.value) return; s.first = this.value; s.trial = ''; s.moved = {}; $('p-trial').value = iso(trialDay()); save(); });
+  $('p-trial').addEventListener('change', function () { s.trial = this.value; save(); });
+  [['p-time', 'time'], ['p-rhythm', 'rhythm'], ['p-second', 'second'], ['p-z1', 'z1'], ['p-z2', 'z2']].forEach(function (x) { $(x[0]).addEventListener('change', function () { s[x[1]] = this.value || s[x[1]]; if (/z/.test(x[1])) s[x[1]] = this.value; save(); }); });
+  [['p-name', 'name'], ['p-link', 'link']].forEach(function (x) { $(x[0]).addEventListener('input', function () { s[x[1]] = this.value.trim(); save(); }); });
+  $('p-add').addEventListener('click', function () { s.asks.push({ n: '', s: 0 }); U.store.set(KEY, s); drawAsks(); var i = $('p-asks').querySelectorAll('input'); i[i.length - 1].focus(); });
+  $('p-clear').addEventListener('click', function () { U.store.del(KEY); s = fresh(); $('p-invite').value = ''; written = ''; fill(); drawAsks(); draw(); });
+  $('p-ics').addEventListener('click', function () {
+    var u = URL.createObjectURL(new Blob([ics(plan())], { type: 'text/calendar;charset=utf-8' })), a = el('a', { href: u, download: 'online-pod.ics' });
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 5000);
+  });
+  window.PodPlan = { plan: plan, ics: function () { return ics(plan()); } };
+  fill(); drawAsks(); draw();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holding it · The Online Pod</title>
+<meta name="description" content="How a pod with no trainer keeps itself honest and safe on a video call: the agreement, four rotating jobs, how to witness, how to stop, who shouldn&#x27;t do this now, and which video tool will do.">
+<meta property="og:title" content="Holding it · The Online Pod">
+<meta property="og:description" content="How a pod with no trainer keeps itself honest and safe on a video call: the agreement, four rotating jobs, how to witness, how to stop, who shouldn&#x27;t do this now, and which video tool will do.">
+<link href="../maps-and-processes-from-expand-the-box/_assets/fonts/fonts.css" rel="stylesheet">
+<link href="pod.css" rel="stylesheet">
+<style>
+.agree{list-style:none;counter-reset:a;max-width:820px;border-top:1px solid var(--rule);font-size:21px;line-height:1.45;}
+.agree li{counter-increment:a;display:grid;grid-template-columns:52px 1fr;padding:13px 0;border-bottom:1px solid var(--rule);}
+.agree li::before{content:counter(a);font-family:var(--display);font-size:25px;line-height:1.2;color:var(--vermillion);}
+.jobs{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;}
+.jobs div{border-top:1px solid var(--rule);padding:18px 0 24px;}
+.jobs h3{margin:0 0 6px;}
+.jobs p{color:var(--ink-soft);}
+.three{counter-reset:w;list-style:none;max-width:820px;}
+.three li{padding:16px 0;border-top:1px dashed var(--rule);display:grid;grid-template-columns:230px 1fr;gap:6px 28px;}
+.three b{font-family:var(--display);font-weight:500;font-size:22px;line-height:1.2;}
+.gate{max-width:860px;padding-left:34px;}
+ul.prose{padding-left:24px;}
+.gate li{margin:0 0 26px 0;padding-left:8px;}
+.gate li::marker{font-family:var(--display);color:var(--vermillion);font-size:24px;}
+.gate .q{font-size:21px;color:var(--ink);line-height:1.42;}
+.gate .then{margin-top:6px;}
+@media (max-width:760px){.jobs{grid-template-columns:1fr;}.three li{grid-template-columns:1fr;}.agree li{grid-template-columns:38px 1fr;}}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to the page</a>
+<div class="wrap">
+  <header class="top">
+    <a class="home" href="index.html">The Online Pod</a>
+    <nav aria-label="Pages"><a href="gather.html">Gather your pod</a> <a href="calls.html">The ten calls</a> <a href="run.html">Run a call</a> <a href="hold.html" aria-current="page">Holding it</a> <a href="solo.html">Alone, with AI</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div>
+        <h1>Nobody here is the <em>trainer.</em></h1>
+      </div>
+      <div class="aside">
+        <p>So the group carries what a trainer would carry: the clock, the ground, the promises, and the right to stop.</p>
+        <p>Read this page before the trial call. The two safety sheets at the bottom of the running clock are the same ones you find here.</p>
+      </div>
+    </section>
+
+    <section class="block" id="agreement" style="margin-top:20px">
+      <h2>The agreement</h2>
+      <p class="prose">Read it aloud on the trial call, one line each, going round. If a line doesn't suit you, change it together before Call 1. After that it holds until all of you change it.</p>
+      <ol class="agree" id="agree-text" style="margin-top:26px">
+        <li>What I hear here stays here. I can tell anyone what I learned. I don't tell anyone who said what.</li>
+        <li>We don't record. No note-taking app joins the call, and no AI listens in unless everyone has said yes to it that evening.</li>
+        <li>I can say no to any exercise on any evening, and I don't owe anybody a reason.</li>
+        <li>When someone speaks, I listen to the end. I say what I heard, what moved in me, and one open question. I keep my advice until I'm asked for it.</li>
+        <li>I speak about myself, and about what is going on now.</li>
+        <li>I come to all ten calls, on time, alone in a room with the door closed. When I can't, I say so before the call.</li>
+        <li>If I want to leave the pod, I come and say so. I don't vanish.</li>
+        <li>We don't run the Emotional Healing Process or go looking for anybody's Demon. Those need someone trained, in the room and in the lead.</li>
+        <li>I come sober. If I'm not all right, my buddy hears it from me.</li>
+        <li>If somebody's life is in danger, getting help comes before keeping a secret.</li>
+        <li>While the pod runs I don't start a love affair, a business or a loan with anyone in it. If two of us already share a home, a bed or a boss, we say so on the first call and stay out of each other's small rooms.</li>
+        <li>After Call 10 I delete everyone's phone number and address, unless they want me to keep it.</li>
+      </ol>
+      <p class="row" style="margin-top:20px"><button type="button" id="copy-agree">Copy the agreement</button></p>
+      <div class="callout plain" style="margin-top:26px">
+        <p>If you know the <a href="../maps-and-processes-from-expand-the-box/index.html">self-study course</a>, you may have seen its Pod Charter. It allows two partners to witness an Emotional Healing Process for each other. This agreement doesn't, and on these calls this one counts.</p>
+      </div>
+    </section>
+
+    <section class="block" id="jobs">
+      <h2>Four jobs, and they move round</h2>
+      <p class="prose" style="margin-bottom:24px">Swap them every call, and name the next four before you say goodnight. With three people the Host keeps time as well. The point of rotating is that by Call 5 everyone knows what it takes to hold the room, and nobody has turned into the teacher.</p>
+      <div class="jobs">
+        <div><h3>Host</h3><p>Goes through the run sheet and speaks the words in it. Answers first in every round, briefly, because the others will copy whatever length you choose. Asks for a Go! and a Beep! at the end.</p></div>
+        <div><h3>Timekeeper</h3><p>Has <a href="run.html">the clock</a> open. Opens and closes the small rooms, puts the instructions in the chat before people leave, and calls the swaps. Interrupts politely and without apology.</p></div>
+        <div><h3>Map reader</h3><p>Puts the map on screen, keeps a minute of silence, then reads the card aloud. Has read the module twice. Says "I don't know" when that is the truth.</p></div>
+        <div><h3>Ground-keeper</h3><p>Opens the call, leads the grounding, and watches faces while the others watch the exercise. Can stop anything at any moment, and nobody argues.</p></div>
+      </div>
+      <p class="prose">One job stays with one person for all ten weeks: the Anchor, who keeps the dates, looks after the agreement, and rings whoever missed a call. The Anchor is the only one who has to be good at calendars.</p>
+    </section>
+
+    <section class="block" id="witness">
+      <h2>How to witness</h2>
+      <p class="prose" style="margin-bottom:22px">Half of every small room is somebody listening. You listen until the person has finished, and then you say three short things and stop.</p>
+      <ol class="three">
+        <li><b>What I heard</b><span>Their words, as close as you can get. "I heard that you said yes to the job and your stomach turned over." You aren't summing up, and you aren't improving it.</span></li>
+        <li><b>What moved in me</b><span>One feeling, and where it was. "I felt some fear, in my chest." This is about you. "I felt that you were angry" is about them.</span></li>
+        <li><b>One open question</b><span>A question you don't know the answer to. "What did you want to say?" is open. "Have you tried telling him?" is advice with a question mark on it.</span></li>
+      </ol>
+      <h3>When you slip</h3>
+      <p class="prose">Everybody does, usually in the first minute. Say "that was advice, let me start again" and start again. These are the usual ones.</p>
+      <div class="scroll" style="max-width:860px;margin-top:14px"><table>
+        <thead><tr><th>What comes out</th><th>What it does</th><th>Say this</th></tr></thead>
+        <tbody>
+          <tr><td>"You should just tell him."</td><td>The speaker starts defending why they haven't.</td><td>"I heard that you haven't told him."</td></tr>
+          <tr><td>"The same thing happened to me."</td><td>Now everyone is listening to you.</td><td>"I felt sad when you said that. In my throat."</td></tr>
+          <tr><td>"At least you still have the house."</td><td>It asks them to feel less.</td><td>Nothing. Stay with them and breathe.</td></tr>
+          <tr><td>"That sounds like it's about your mother."</td><td>You are practicing therapy.</td><td>"What is it like to say this now?"</td></tr>
+          <tr><td>"Don't worry, you're doing great."</td><td>It ends the moment because you couldn't stand it.</td><td>"I'm with you."</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="block" id="stop">
+      <h2>How to stop</h2>
+      <div class="prose">
+        <p>Two words work everywhere, for everyone, and nobody has to explain them.</p>
+        <p><strong>"Feet."</strong> The room you are in stops, and all of you ground together. It takes a minute, and usually you go on.</p>
+        <p><strong>"Main room."</strong> The whole small room goes back to the others, now. Nobody is sent back alone.</p>
+        <p>On the four heavier calls, 5, 6, 7 and 9, there is a ceiling too. Feelings get numbers, and at forty percent you stop and ground, even if the person speaking wants to go on. Two percent is enough to practice with. A peer group can't bring someone back from ninety.</p>
+      </div>
+      <p class="row" style="margin-top:22px"><button type="button" data-sheet="ground">Read the grounding</button> <button type="button" class="primary" data-sheet="notok">Someone isn't OK</button></p>
+      <div class="paper" data-paper="ground"></div>
+      <div class="paper" data-paper="notok"></div>
+
+      <h3 style="margin-top:44px">Before a bad moment comes</h3>
+      <div class="prose">
+        <p>On Call 1 everyone finds a buddy. You send each other a phone number, the address you are sitting at, and the name and number of one person to ring if something happens to you. On a video call this is the only way anybody can get help to your door. If you join from somewhere else one evening, tell your buddy.</p>
+        <p>After the four heavier calls, buddies send each other one line before sleep. If you've heard nothing by noon the next day, ring.</p>
+        <p>If someone's picture disappears in the middle of something, the Ground-keeper rings them at once while everyone else waits. Most of the time it was the wifi. If they don't pick up, their buddy tries. If nobody has reached them within the hour and they weren't all right when they went, ring their contact person.</p>
+        <p>Three things end an exercise for the night, whatever the person says: they were reliving something, they lost track of where they were or what day it is, or they haven't come back after two rounds of grounding. Then someone they choose stays in touch with them that evening, and the next step is a professional.</p>
+      </div>
+      <h3>Lines that answer</h3>
+      <div data-lines style="max-width:860px"></div>
+      <p class="small" style="margin-top:12px">Checked on each organization's own site on December 26, 2026. If your country isn't here, look it up now and put it in your group chat.</p>
+    </section>
+
+    <section class="block" id="gate">
+      <h2>Who shouldn't do this now</h2>
+      <div class="prose" style="margin-bottom:26px">
+        <p>This is for adults. Here are five questions for you alone. Read them before the trial call, and again before Call 5. Nobody will ask what you answered. The Host asks one thing: "Have you read them, and are you a yes?"</p>
+      </div>
+      <ol class="gate prose">
+        <li><p class="q">In the last month, have you wished you were dead, or thought about killing yourself?</p>
+          <p class="then">If you have thought about how, or might act on it, leave this page and talk to someone today. <button type="button" class="copy quiet" data-sheet="notok">Lines that answer</button> If it was a passing wish, tell a professional first, and join when they think it's a good idea.</p></li>
+        <li><p class="q">In the last six months, have you had flashbacks, lost stretches of time, or felt as if you were outside your body?</p>
+          <p class="then">This work can bring that on. Ask someone who treats trauma whether a group like this is right for you, and wait for their yes. If you have lost time even once, wait for it in writing.</p></li>
+        <li><p class="q">In the last three months, has something been running you: drink, drugs, food, hurting yourself, gambling, sex, your phone?</p>
+          <p class="then">Get help with that first, and have that help in place before Call 5. The pod is not the help.</p></li>
+        <li><p class="q">Is there anyone who could cost you your safety, your home, your children, your papers or your income if you started speaking plainly?</p>
+          <p class="then">You can join. Never use that person for an experiment. Pick small things with safe people, and don't tell the group more than you want it to know.</p></li>
+        <li><p class="q">In the last year, have you had a manic episode or a psychosis, seen or heard things others didn't, been in a psychiatric hospital, or had a big change in psychiatric medication?</p>
+          <p class="then">Not now, unless the doctor who treats you says yes in writing. Strong feelings, and speaking in different voices, can set those things going again.</p></li>
+      </ol>
+      <div class="callout" style="margin-top:10px">
+        <p>"This isn't the right time for me" is a whole answer, and a good Host says thank you and leaves it there. Practicing <a href="solo.html">alone with an AI</a> isn't a way round these questions. They apply there as well, and there is nobody in the room to notice.</p>
+      </div>
+    </section>
+
+    <section class="block" id="video">
+      <h2>The video call</h2>
+      <div class="prose">
+        <p>You need two hours without being cut off, and a way to split into twos and threes. That rules out more free tools than you would think.</p>
+      </div>
+      <div class="scroll" style="margin-top:20px"><table>
+        <thead><tr><th>Tool</th><th>Free call</th><th>Small rooms</th><th>What that means for you</th></tr></thead>
+        <tbody>
+          <tr><td>Zoom</td><td>40 minutes</td><td>Yes</td><td>Works well if one of you pays. <a href="https://zoom.us/en/pricing" target="_blank" rel="noopener">$16.99 for a single month</a>, and only the person who opens the call needs it.</td></tr>
+          <tr><td>Google Meet</td><td><a href="https://support.google.com/meet/answer/7317473?hl=en" target="_blank" rel="noopener">60 minutes</a></td><td>No</td><td>Too short on a free account.</td></tr>
+          <tr><td>Jitsi (meet.jit.si)</td><td>95 minutes</td><td>Yes</td><td>Long enough for the trial call. <a href="https://jitsi.org/blog/changes-coming/" target="_blank" rel="noopener">Whoever opens the room signs in</a>.</td></tr>
+          <tr><td>Discord</td><td>No limit given</td><td>Make your own</td><td>One voice channel for the main room and one for each pair. <a href="https://support.discord.com/hc/en-us/articles/360041721052-Video-Calls" target="_blank" rel="noopener">Up to 25 on video</a>.</td></tr>
+          <tr><td>Signal or WhatsApp</td><td>No limit given</td><td>No</td><td>Everyone already has one of them. Use the way without rooms, below.</td></tr>
+        </tbody>
+      </table></div>
+      <p class="small" style="margin-top:12px">Looked up on December 26, 2026. These change often, so check before you book. A work account usually allows longer calls, and your employer may be able to see them.</p>
+      <h3>Without breakout rooms</h3>
+      <p class="prose">Set up one extra call for each pair or three, and keep one of them in the main call. When it's time, the others leave the main call, open their own, and come back at the time in the chat. Leave properly: two calls on one computer howl, and a phone will drop one of them. We have worked this out on paper and not with a real group, so try it on the trial call, where it doesn't matter if it goes wrong.</p>
+      <h3>Before the first call</h3>
+      <ul class="prose">
+        <li>Switch off recording and every AI note-taker in the settings, including the ones that join by themselves from somebody's calendar.</li>
+        <li>Everyone wears headphones. Without them the small rooms echo, and somebody's household can hear.</li>
+        <li>Let the Timekeeper practice opening and closing rooms, with one friend, for five minutes.</li>
+        <li>Try sharing a map from the <a href="../maps-and-processes-from-expand-the-box/Map%20Atlas/index.html">Map Atlas</a>. Share the picture, not your whole screen.</li>
+        <li>Agree about cameras. We suggest on in the small rooms and free in the main room, with your own picture hidden. In a <a href="https://news.uga.edu/cameras-not-meetings-cause-zoom-fatigue/" target="_blank" rel="noopener">four-week experiment with 103 employees</a>, camera days were the more tiring ones, most of all for women and for newer staff.</li>
+        <li>If someone needs captions, a break every half hour, or a call without voices raised, plan it now, and don't make them ask twice.</li>
+      </ul>
+    </section>
+
+    <section class="block" id="help">
+      <h2>When you want someone trained</h2>
+      <div class="prose">
+        <p>Some things belong with a person who does this for a living. The Emotional Healing Process, a conflict in the pod that won't move, the feeling that you have all become very good at being nice to each other: ring one. Many trainers and coaches will join a group for an evening, and then they lead, by their own rules.</p>
+        <p>The archive has the community's own pages about <a href="../../pmtrainers/index.html">trainers</a>, <a href="../../spaceholder/index.html">spaceholding</a> and <a href="../../expandthebox/index.html">Expand the Box</a>. For dates and people, go to <a href="https://possibilitymanagement.org" target="_blank" rel="noopener">possibilitymanagement.org</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="bottom">
+    <p>World Copyleft 2026. The Online Pod is part of Expand the Box (Digital), licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. It re-presents Possibility Management thoughtware originated by Clinton Callahan and the Possibility Management community. This is an independent re-presentation. It is not a Possibility Management Training, not a substitute for one, and not therapy. Please share, and share alike. Powered by Possibility Management, <a href="https://possibilitymanagement.org" target="_blank" rel="noopener">possibilitymanagement.org</a>. <a href="LICENSE.md">Full terms</a>.</p>
+    <p><a href="../maps-and-processes-from-expand-the-box/index.html">The twelve modules this pod reads</a> &middot; <a href="../../index.html">The Bubble Map</a></p>
+  </footer>
+</div>
+<script src="pod.js"></script>
+<script>
+document.getElementById('copy-agree').addEventListener('click', function () {
+  var t = [].map.call(document.querySelectorAll('#agree-text li'), function (li, i) { return (i + 1) + '. ' + li.textContent.trim(); }).join('\n');
+  PodUI.copy('Our agreement\n\n' + t, this);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run a call · The Online Pod</title>
+<meta name="description" content="The clock for a pod call. Pick the call, say how many you are, press start. It keeps the time, gives you the words, and writes the breakout instructions for the chat.">
+<meta property="og:title" content="Run a call · The Online Pod">
+<meta property="og:description" content="The clock for a pod call. Pick the call, say how many you are, press start. It keeps the time, gives you the words, and writes the breakout instructions for the chat.">
+<link href="../maps-and-processes-from-expand-the-box/_assets/fonts/fonts.css" rel="stylesheet">
+<link href="pod.css" rel="stylesheet">
+<style>
+.setup{display:grid;grid-template-columns:1.25fr 1fr;gap:36px 70px;margin:56px 0 40px;align-items:start;}
+.setup h1{font-size:clamp(46px,6.6vw,88px);margin-bottom:26px;}
+.setup .fields{margin:24px 0;}
+.setup .summary{margin:22px 0 26px;}
+.tips{font-size:17.5px;color:var(--ink-soft);border-left:3px solid var(--vermillion);padding-left:24px;}
+.tips p+p{margin-top:12px;}
+.resume{grid-column:1 / -1;max-width:none;}
+#live{margin-top:26px;}
+.bar{display:grid;grid-template-columns:auto 1fr auto auto;gap:10px 26px;align-items:center;font-size:17px;padding-bottom:18px;}
+.bar .title{font-family:var(--display);font-size:20px;}
+.bar .strip{height:18px;}
+.bar .strip i{position:relative;opacity:.38;}
+.bar .strip i.done{opacity:.16;}
+.bar .strip i.now{opacity:1;outline:2px solid var(--ink);outline-offset:1px;}
+.bar .strip i.out{opacity:.12;}
+.bar select{padding:4px 8px;min-height:36px;font-size:16px;}
+.ends b{font-family:var(--mono);font-weight:600;}
+.now-grid{display:grid;grid-template-columns:minmax(300px,.85fr) 1.35fr;gap:20px 60px;border-top:1px solid var(--ink);padding:26px 0 150px;}
+.what{position:sticky;top:20px;align-self:start;}
+.count{font-family:var(--mono);font-weight:500;font-size:clamp(76px,10.5vw,142px);line-height:1;letter-spacing:-0.06em;margin:14px 0 6px -4px;font-variant-numeric:tabular-nums;}
+.count.over{color:var(--vermillion);}
+.count.long{font-size:clamp(64px,8.4vw,114px);}
+.count.held{color:var(--ink-mute);}
+.now-grid h1{font-size:clamp(34px,3.7vw,52px);line-height:1.04;letter-spacing:-0.018em;}
+.now-grid h1:focus{outline:none;}
+.what .who{font-size:18px;color:var(--ink-mute);margin-bottom:8px;}
+.until{font-size:20px;}
+.until b{font-weight:600;}
+.words{font-size:21px;line-height:1.5;}
+.words .say{max-width:none;}
+.words ol.steps li.on{background:var(--ivory-deep);box-shadow:-12px 0 0 var(--ivory-deep),12px 0 0 var(--ivory-deep);}
+.words .stopwords,.words .note{font-size:18px;}
+.calls-out{list-style:none;margin-top:16px;font-size:17.5px;max-width:430px;}
+.calls-out li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:5px 0;border-top:1px dashed var(--rule);color:var(--ink-soft);}
+.calls-out li b{font-family:var(--mono);font-size:15px;font-weight:600;color:var(--ink);padding-top:2px;}
+.calls-out li.past{opacity:.45;}
+.calls-out li.next{color:var(--ink);font-weight:600;}
+.behind{margin-top:18px;font-size:17px;max-width:430px;}
+.dock{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--ivory);z-index:20;}
+.dock .in{max-width:1180px;margin:0 auto;padding:14px 56px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+.dock button{color:var(--ivory);border-color:rgba(244,236,220,.45);}
+.dock button:hover{background:var(--ivory);color:var(--ink);}
+.dock button:disabled{color:var(--ivory);}
+.dock .primary{background:var(--mustard);border-color:var(--mustard);color:var(--ink);min-width:210px;}
+.dock .safe{margin-left:auto;display:flex;gap:10px;}
+.dock .safe button{border-color:#9fc3b3;}
+.dock .safe .notok{border-color:#ee9d87;}
+.later{margin-top:34px;font-size:18px;}
+.later ul{list-style:none;padding:0;margin:0;}
+.later li{display:grid;grid-template-columns:96px 1fr auto;gap:12px;align-items:center;padding:7px 0;border-top:1px dashed var(--rule);}
+.later li b{font-family:var(--mono);font-size:14px;font-weight:500;}
+.later li.out span{text-decoration:line-through;color:var(--ink-mute);}
+.later li small{color:var(--ink-mute);}
+.later button{min-height:34px;padding:5px 10px;font-size:13px;}
+.ringer{display:flex;gap:10px;align-items:center;margin-top:20px;}
+#done{margin:56px 0;}
+.offscreen{position:absolute;left:-9999px;}
+@media (max-width:900px){
+  .setup,.now-grid{grid-template-columns:1fr;}
+  .what{position:static;}
+  .bar{grid-template-columns:1fr auto;}
+  .bar>div{grid-column:1 / -1;grid-row:2;}
+  .bar .ends{grid-column:1 / -1;}
+  .now-grid{padding-bottom:210px;}
+}
+@media (max-width:640px){
+  .dock .in{padding:10px 14px;gap:8px;}
+  .dock button{padding:9px 11px;font-size:13px;}
+  .dock .primary{flex:1 1 100%;order:-1;}
+  .dock .safe{margin-left:0;flex:1 1 100%;}
+  .dock .safe button{flex:1;}
+  .later li{grid-template-columns:78px 1fr auto;}
+  .calls-out li{grid-template-columns:78px 1fr;}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to the page</a>
+<div class="wrap">
+  <header class="top">
+    <a class="home" href="index.html">The Online Pod</a>
+    <nav aria-label="Pages"><a href="gather.html">Gather your pod</a> <a href="calls.html">The ten calls</a> <a href="run.html" aria-current="page">Run a call</a> <a href="hold.html">Holding it</a> <a href="solo.html">Alone, with AI</a></nav>
+  </header>
+  <main id="main">
+    <section id="setup" class="setup">
+      <div class="callout resume" id="resume" hidden></div>
+      <div>
+        <h1>Run a <em>call.</em></h1>
+        <p style="font-size:21px;max-width:560px">Pick the call, say how many of you are in the room, and press start when you say the first word. This page keeps the time so that you can look at people.</p>
+        <div class="fields">
+          <div class="field"><label for="call">Which call</label><select id="call"></select></div>
+          <div class="field"><label for="n">People here</label><select id="n"></select></div>
+        </div>
+        <div class="summary"><div id="shape"></div><p id="ends" style="margin-top:12px"></p></div>
+        <div class="row">
+          <button type="button" class="primary" id="go" style="min-height:54px;padding:14px 30px;font-size:16px">Start the clock</button>
+          <a class="btn quiet" id="sheet" href="calls.html">Read the run sheet first</a>
+        </div>
+        <noscript><p class="callout">The clock needs scripts switched on. The <a href="calls.html">run sheets</a> can be read without it.</p></noscript>
+      </div>
+      <div class="tips">
+        <p>Keep this window open beside the video call, on the Host's or the Timekeeper's computer. If you share your screen, share the map and not this page.</p>
+        <p>The clock never moves on by itself. It rings when a step is up, tells you if the evening is running late, and waits for you to press Next.</p>
+        <p>Before twos and threes, copy the instructions into the chat. People can't see the main room from inside a small one.</p>
+        <p>Everything stays on this device. If the page closes, open it again and it picks up where you were.</p>
+      </div>
+    </section>
+
+    <section id="live" hidden>
+      <div class="bar">
+        <span class="title" id="l-title"></span>
+        <div id="l-strip"></div>
+        <span class="row" style="gap:8px"><label for="l-n">Here</label><select id="l-n"></select></span>
+        <span class="ends" id="l-ends"></span>
+      </div>
+      <div class="now-grid">
+        <div class="what">
+          <p class="who" id="l-who"></p>
+          <h1 id="l-name" tabindex="-1"></h1>
+          <div class="count" id="l-count" role="timer" aria-live="off"></div>
+          <p class="until" id="l-until"></p>
+          <div class="row" style="margin-top:18px"><button type="button" class="primary" id="l-chat" hidden>Copy the instructions for the chat</button></div>
+          <ol class="calls-out" id="l-out" hidden></ol>
+          <p class="behind callout" id="l-behind" hidden></p>
+        </div>
+        <div>
+          <div class="words" id="l-words"></div>
+          <details class="later"><summary>Later tonight</summary><div><ul id="l-later"></ul></div></details>
+          <p class="ringer"><input type="checkbox" id="l-sound" checked><label for="l-sound">Ring when time is up</label></p>
+        </div>
+      </div>
+      <div class="dock"><div class="in">
+        <button type="button" id="b-back">Back</button>
+        <button type="button" id="b-hold">Pause</button>
+        <button type="button" id="b-more">+1 minute</button>
+        <button type="button" class="primary" id="b-next">Next</button>
+        <span class="safe"><button type="button" id="b-ground">Ground</button><button type="button" class="notok" id="b-notok">Someone isn't OK</button></span>
+      </div></div>
+    </section>
+
+    <section id="done" hidden></section>
+    <p class="offscreen" id="say" role="status"></p>
+  </main>
+  <footer class="bottom">
+    <p>World Copyleft 2026. The Online Pod is part of Expand the Box (Digital), licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. It re-presents Possibility Management thoughtware originated by Clinton Callahan and the Possibility Management community. This is an independent re-presentation. It is not a Possibility Management Training, not a substitute for one, and not therapy. Please share, and share alike. Powered by Possibility Management, <a href="https://possibilitymanagement.org" target="_blank" rel="noopener">possibilitymanagement.org</a>. <a href="LICENSE.md">Full terms</a>.</p>
+    <p><a href="../maps-and-processes-from-expand-the-box/index.html">The twelve modules this pod reads</a> &middot; <a href="../../index.html">The Bubble Map</a></p>
+  </footer>
+</div>
+<script src="calls.js"></script>
+<script src="pod.js"></script>
+<script>
+(function () {
+  'use strict';
+  var P = window.POD, U = window.PodUI, el = U.el, KEY = 'pod_running', MIN = 60000;
+  var $ = function (id) { return document.getElementById(id); };
+  /* {call, n, t0, i, began, extra, held, out:{}}: every time is wall-clock ms */
+  var state = null;
+  var rung = {};         /* what has already rung in this step */
+  var drawnOut = '';     /* the callout list as last drawn */
+  var pageTitle = document.title;
+  var STAYS = ['Ground', 'Yes for tonight?', 'The second yes', 'The question', 'Red or blue'];
+
+  function name(c) { return c.n ? 'Call ' + c.n : 'Trial call'; }
+  function call() { return P.CALLS[state.call]; }
+  function seg() { return call().segs[state.i]; }
+  function isOut(i) { return !!state.out[i]; }
+  function now() { return state.held || Date.now(); }
+  function length() { return P.minutes(seg(), state.n) * MIN + state.extra; }
+  function endsAt() { return state.began + length() + (state.held ? Date.now() - state.held : 0); }
+  function left() { return state.began + length() - now(); }
+  function save() { U.store.set(KEY, state); }
+
+  /* ---------- the ring ---------- */
+  var ac = null;
+  function wakeSound() {
+    try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === 'suspended') ac.resume(); } catch (e) { ac = null; }
+  }
+  function ring(times) {
+    if (!$('l-sound').checked || !ac) return;
+    for (var k = 0; k < times; k++) [660, 990].forEach(function (f, j) {
+      var o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + k * 0.55;
+      o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(j ? 0.05 : 0.14, t + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 1.3);
+      o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + 1.4);
+    });
+  }
+
+  /* ---------- keeping the screen on ---------- */
+  var lock = null;
+  function stayOn() {
+    if (!('wakeLock' in navigator) || document.visibilityState !== 'visible') return;
+    navigator.wakeLock.request('screen').then(function (l) { lock = l; }, function () {});
+  }
+  function letGo() { if (lock) { lock.release(); lock = null; } }
+
+  /* ---------- small rooms: what to call out, and when ---------- */
+  function callouts() {
+    var s = seg();
+    if (s.k !== 'rooms') return [];
+    var apart = state.n > 3, inn = apart ? MIN : 0, list = [], seen = {};
+    P.split(state.n, s.size).forEach(function (size) {
+      if (seen[size]) return;
+      seen[size] = 1;
+      for (var k = 1; k < size; k++) list.push({
+        at: inn + k * P.turn(s, state.n, size) * MIN,
+        say: apart ? (size === 2 ? 'Pairs' : 'Threes') + ': next person' : 'Next person'
+      });
+    });
+    list.sort(function (a, b) { return a.at - b.at; });
+    list = list.filter(function (x, i) {      /* both sizes changing over at once is one announcement */
+      if (i && list[i - 1].at === x.at) { list[i - 1].say = 'Everyone: next person'; return false; }
+      return true;
+    });
+    if (apart) list.push({ at: length() - 2 * MIN, say: 'One minute, then come back' }, { at: length() - MIN, say: 'Close the rooms' });
+    return list;
+  }
+
+  /* ---------- drawing ---------- */
+  function nextIndex() {
+    for (var j = state.i + 1; j < call().segs.length; j++) if (!isOut(j)) return j;
+    return -1;
+  }
+  function previousIndex() {
+    for (var j = state.i - 1; j > 0; j--) if (!isOut(j)) return j;
+    return 0;
+  }
+  function drawStep(moved) {
+    var c = call(), s = seg(), w = $('l-words'), strip = $('l-strip');
+    rung = {}; drawnOut = '';
+    callouts().forEach(function (x, i) { if (now() - state.began >= x.at) rung['c' + i] = 1; });
+    if (left() <= 0) rung.end = 1;
+    $('l-title').textContent = name(c) + ', ' + c.title;
+    $('l-who').textContent = 'Step ' + (state.i + 1) + ' of ' + c.segs.length + ' \u00b7 ' + (s.who || 'small rooms');
+    $('l-name').textContent = s.t;
+    w.textContent = '';
+    U.segBody(s, state.n).forEach(function (n) { w.appendChild(n); });
+    $('l-chat').hidden = s.k !== 'rooms';
+    strip.textContent = '';
+    strip.appendChild(U.strip(c, state.n, 'Step ' + (state.i + 1) + ' of ' + c.segs.length));
+    [].forEach.call(strip.querySelectorAll('i'), function (b, i) { b.className += i < state.i ? ' done' : i === state.i ? ' now' : isOut(i) ? ' out' : ''; });
+    $('b-back').disabled = state.i === 0;
+    drawLater();
+    tick();
+    if (moved) { window.scrollTo(0, 0); $('l-name').focus({ preventScroll: true }); $('say').textContent = s.t; }
+  }
+  function drawLater() {
+    var ul = $('l-later'), c = call(), t = Math.max(endsAt(), Date.now()), j = nextIndex();
+    ul.textContent = '';
+    c.segs.forEach(function (s, i) {
+      if (i <= state.i) return;
+      var m = P.minutes(s, state.n), out = isOut(i);
+      ul.appendChild(el('li', { cls: out ? 'out' : '' }, [
+        el('b', { text: out ? '' : U.clock(t) }), el('span', { text: s.t + ', ' + U.short(m) }),
+        STAYS.indexOf(s.t) >= 0 ? el('small', { text: 'stays in' })
+          : el('button', { type: 'button', cls: 'quiet', text: out ? 'Put it back' : 'Leave it out', on: { click: function () { state.out[i] = !out; save(); drawStep(false); } } })
+      ]));
+      if (!out) t += m * MIN;
+    });
+    $('b-next').textContent = j < 0 ? 'Finish the call' : 'Next: ' + c.segs[j].t;
+  }
+  function fmt(ms) {
+    var s = Math.max(0, Math.round(Math.abs(ms) / 1000));
+    return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2);
+  }
+  function rest() {      /* what still comes after this step */
+    return call().segs.reduce(function (a, s, i) { return i > state.i && !isOut(i) ? a + P.minutes(s, state.n) * MIN : a; }, 0);
+  }
+
+  function tick() {
+    if (!state || $('live').hidden) return;
+    var s = seg(), l = left(), over = l < 0, apart = s.k === 'rooms' && state.n > 3, e = endsAt(), past = now() - state.began;
+
+    $('l-count').textContent = (over ? '+' : '') + fmt(l);
+    $('l-count').className = 'count' + (over ? ' over' : '') + (l <= -10 * MIN ? ' long' : '') + (state.held ? ' held' : '');
+    document.title = (state.held ? 'Paused' : (over ? '+' : '') + fmt(l)) + ' \u00b7 ' + s.t;
+    $('b-hold').textContent = state.held ? 'Go on' : 'Pause';
+
+    var u = $('l-until');
+    u.textContent = state.held ? 'Paused. Press Go on when everyone is back.'
+      : over ? 'Time is up. Finish the sentence and move on.'
+      : apart ? 'Back in the main room at ' : s.k === 'break' ? 'We start again at ' : 'Until ';
+    if (!state.held && !over) u.appendChild(el('b', { text: U.clock(e) }));
+
+    /* where we are inside a step that has steps of its own */
+    var li = $('l-words').querySelectorAll('ol.steps:not(.plain) li');
+    if (li.length) {
+      var t = past / MIN, on = -1, acc = 0;
+      if (s.k === 'rooms') {
+        t -= apart ? 1 : 0;
+        t = P.split(state.n, s.size)[0] === s.size && t < P.work(s, state.n) && t >= 0 ? t % s.each : -1;
+      }
+      for (var k = 0; k < s.steps.length && t >= 0 && !over; k++) { acc += s.steps[k][0]; if (t < acc) { on = k; break; } }
+      [].forEach.call(li, function (x, i) { x.className = i === on ? 'on' : ''; });
+    }
+
+    /* what to call into the rooms */
+    var list = callouts(), ol = $('l-out'), next = -1;
+    list.forEach(function (x, i) {
+      if (next < 0 && past < x.at) next = i;
+      if (past >= x.at && !rung['c' + i]) { rung['c' + i] = 1; if (!state.held) { ring(1); $('say').textContent = x.say; } }
+    });
+    var drawn = list.map(function (x, i) { return [past >= x.at ? 'past' : i === next ? 'next' : '', U.clock(e - length() + x.at), x.say]; });
+    if (JSON.stringify(drawn) !== drawnOut) {
+      drawnOut = JSON.stringify(drawn);
+      ol.hidden = !list.length;
+      ol.textContent = '';
+      drawn.forEach(function (d) { ol.appendChild(el('li', { cls: d[0] }, [el('b', { text: d[1] }), el('span', { text: d[2] })])); });
+    }
+    if (l <= 0 && !rung.end) { rung.end = 1; if (!state.held) { ring(2); $('say').textContent = 'Time is up'; } }
+
+    /* the whole evening */
+    var end = Math.max(e, Date.now()) + rest(), planned = state.t0 + P.total(call(), state.n) * MIN, late = Math.round((end - planned) / MIN), n = $('l-ends'), b = $('l-behind');
+    n.textContent = 'Ends ';
+    n.appendChild(el('b', { text: U.clock(end) }));
+    if (late > 1) n.appendChild(document.createTextNode(', ' + late + ' minutes late'));
+    b.hidden = late < 5;
+    if (late >= 5) b.textContent = 'You are ' + late + ' minutes behind. ' + call().late + ' Or leave something out under "Later tonight".';
+  }
+
+  /* ---------- moving ---------- */
+  function goTo(i) { state.i = i; state.began = Date.now(); state.extra = 0; state.held = null; save(); drawStep(true); }
+  function show(which) {
+    ['setup', 'live', 'done'].forEach(function (k) { $(k).hidden = k !== which; });
+    document.querySelector('footer.bottom').hidden = which === 'live';
+  }
+  function hold() { if (state && !state.held) { state.held = Date.now(); save(); tick(); } }
+  function resume() { if (state && state.held) { state.began += Date.now() - state.held; state.held = null; save(); drawLater(); tick(); } }
+
+  function finish() {
+    var c = call(), nx = P.CALLS[c.n + 1], took = Math.round((Date.now() - state.t0) / MIN), box = $('done');
+    U.store.del(KEY); letGo(); state = null;
+    document.title = pageTitle;
+    box.textContent = '';
+    box.appendChild(el('h1', { text: 'That was ' + (c.n ? 'Call ' + c.n : 'the trial call') + '.' }));
+    box.appendChild(el('p', { style: 'margin:20px 0 34px;font-size:21px', text: took + (took === 1 ? ' minute' : ' minutes') + ', ended at ' + U.clock(Date.now()) + '. The room can stay open for ten more.' }));
+    if (nx) {
+      var msg = ['Thank you for tonight.'];
+      if (c.level === 'High') msg.push('Buddies: one line to each other before you sleep. If you hear nothing by noon tomorrow, ring.');
+      msg.push('Next: Call ' + nx.n + ', ' + nx.title + '. [day and time]', nx.before + ' ' + U.absolute(U.moduleUrl(nx.module)), 'Bring: ' + nx.bring);
+      if (c.n) msg.push('And your experiment. Two lines about it at the start of the next call.');
+      box.appendChild(el('h2', { text: 'For the group chat' }));
+      box.appendChild(el('div', { cls: 'script' }, [
+        el('div', { cls: 'bar' }, [el('span', { text: 'Fill in the day and send it' }), el('button', { type: 'button', cls: 'copy', 'data-copy': 'after', text: 'Copy' })]),
+        el('div', { cls: 'text', id: 'after', text: msg.join('\n\n') })]));
+    } else {
+      box.appendChild(el('p', { cls: 'callout calm', text: 'Ten calls. Delete your buddy\'s number and address tonight, and any notes you kept about other people. If you are going on together, send the first date now, while everyone still remembers why.' }));
+    }
+    box.appendChild(el('div', { cls: 'row', style: 'margin-top:26px' }, [
+      el('a', { cls: 'btn', href: 'calls.html' + (nx ? '#call-' + nx.n : ''), text: nx ? 'Look at Call ' + nx.n : 'All the calls' }),
+      el('button', { type: 'button', cls: 'quiet', text: 'Run another call', on: { click: function () { show('setup'); drawSetup(); } } })]));
+    show('done');
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------- the first screen ---------- */
+  P.CALLS.forEach(function (c) { $('call').appendChild(el('option', { value: c.n, text: name(c) + ', ' + c.title })); });
+  [$('n'), $('l-n')].forEach(function (s) { for (var i = 2; i <= 8; i++) s.appendChild(el('option', { value: i, text: i })); });
+  var ev = U.store.get('pod_evening', {});
+  $('n').value = ev.n || 6;
+  function fromHash() { var m = /call[-=](\d+)/.exec(location.hash); if (m && P.CALLS[+m[1]]) $('call').value = +m[1]; }
+  fromHash();
+
+  function drawSetup() {
+    var c = P.CALLS[+$('call').value], n = +$('n').value, t = P.total(c, n), old = U.store.get(KEY, null), r = $('resume');
+    if (old && Date.now() - old.t0 > 8 * 60 * MIN) { U.store.del(KEY); old = null; }   /* nobody is still on that call */
+    $('shape').textContent = '';
+    $('shape').appendChild(U.strip(c, n));
+    $('ends').textContent = 'About ' + Math.round(t) + ' minutes with ' + n + ' people. Start now and you finish around ' + U.clock(Date.now() + t * MIN) + '.';
+    $('sheet').href = 'calls.html#call-' + c.n;
+    r.hidden = !old;
+    if (!old) return;
+    r.textContent = '';
+    r.appendChild(el('p', { text: name(P.CALLS[old.call]) + ' is still open here. It started at ' + U.clock(old.t0) + ' and you were at "' + P.CALLS[old.call].segs[old.i].t + '".' }));
+    r.appendChild(el('div', { cls: 'row', style: 'margin-top:14px' }, [
+      el('button', { type: 'button', cls: 'primary', text: 'Go back to it', on: { click: function () { wakeSound(); stayOn(); state = old; enter(); } } }),
+      el('button', { type: 'button', cls: 'quiet', text: 'Throw it away', on: { click: function () { U.store.del(KEY); drawSetup(); } } })]));
+  }
+  function enter() { $('l-n').value = state.n; show('live'); drawStep(true); }
+
+  $('call').addEventListener('change', drawSetup);
+  $('n').addEventListener('change', function () { ev.n = +$('n').value; U.store.set('pod_evening', ev); drawSetup(); });
+  window.addEventListener('hashchange', function () { fromHash(); drawSetup(); });
+  $('go').addEventListener('click', function () {
+    var t = Date.now();
+    wakeSound(); stayOn();
+    state = { call: +$('call').value, n: +$('n').value, t0: t, i: 0, began: t, extra: 0, held: null, out: {} };
+    save(); enter();
+  });
+
+  /* ---------- the buttons ---------- */
+  $('l-n').addEventListener('change', function () { state.n = +this.value; save(); drawStep(false); });
+  $('b-back').addEventListener('click', function () { goTo(previousIndex()); });
+  $('b-next').addEventListener('click', function () { var j = nextIndex(); if (j < 0) finish(); else goTo(j); });
+  $('b-more').addEventListener('click', function () { state.extra += MIN; if (left() > 0) rung.end = 0; save(); drawLater(); tick(); });
+  $('b-hold').addEventListener('click', function () { if (state.held) resume(); else hold(); });
+  $('b-ground').addEventListener('click', function () { hold(); U.open('ground'); });
+  $('b-notok').addEventListener('click', function () { hold(); U.open('notok'); });
+  $('l-chat').addEventListener('click', function () { U.copy(U.chat(seg(), state.n, endsAt()), this); });
+  document.addEventListener('keydown', function (e) {
+    if (!state || $('live').hidden || e.ctrlKey || e.metaKey || e.altKey || document.querySelector('dialog[open]') || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    if (e.key === 'ArrowRight' && nextIndex() > 0) $('b-next').click();
+    else if (e.key === 'ArrowLeft' && !$('b-back').disabled) $('b-back').click();
+  });
+
+  /* ---------- a tick that survives a hidden window ----------
+     The video call covers this window most of the evening, and browsers slow
+     down timers in hidden tabs. A worker's timer keeps its pace, and every
+     number is worked out from the wall clock, so a late tick is never wrong. */
+  try {
+    var w = new Worker(URL.createObjectURL(new Blob(['setInterval(function(){postMessage(0)},500)'], { type: 'text/javascript' })));
+    w.onmessage = tick;
+    w.onerror = function () { setInterval(tick, 500); };
+  } catch (e) { setInterval(tick, 500); }
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { tick(); if (state) stayOn(); } });
+
+  drawSetup();
+})();
+</script>
+</body>
+</html>

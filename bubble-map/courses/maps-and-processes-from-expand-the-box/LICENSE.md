@@ -48,7 +48,7 @@ In short: **the thoughtware is open — please share it and build on it. The mar
 
 ## Lineage and attribution (the credit to carry forward)
 
-Possibility Management is the thoughtware of **Clinton Callahan** and the **Possibility Management community**, developed since the late 1980s and released as open code so that it can spread and evolve.
+Possibility Management is the thoughtware of **Clinton Callahan** and the **Possibility Management community**, developed since 1975 and released as open code so that it can spread and evolve.
 
 - Powered by Possibility Management — <https://possibilitymanagement.org>
 - The Sparks — <https://sparks.nextculture.org> / <http://sparkexperiments.org>

@@ -6,7 +6,7 @@
 | **What it is** | The pod-level container, extending the 7-line dyad agreement to a small held group, with the Pod Anchor role and a copyable block |
 | **Reads alongside** | Module 00 (the 7-line partner agreement this extends) · [Partner Emergency Card](Partner%20Emergency%20Card.md) · [Practicing in a Group](../Practice/Practicing%20in%20a%20Group.md) (the dyad, pod and community layers) |
 
-A pod is the held group: 3–12 people who do the rituals together, witness each other's High work live on calls, and run the teach-backs and the Module 8 exchange together. The dyad (you and one witness) is still the unit of deepest work; the pod is the larger container around several dyads. A pod is small on purpose. Above twelve, one held container of attention cannot carry the group, and the pod is no longer a pod — it is a small commons that needs Space Holders, not a Charter.
+A pod is the held group: 3–12 people who do the rituals together, witness each other's work live on calls, and run the teach-backs and the Module 8 exchange together. The dyad (you and one witness) is still the unit of deepest work; the pod is the larger container around several dyads. A pod is small on purpose. Above twelve, one held container of attention cannot carry the group, and the pod is no longer a pod — it is a small commons that needs Space Holders, not a Charter.
 
 This Charter does not replace the 7-line partner agreement. It assumes it. Every person in the pod still has a witness with whom they hold the seven lines; the Charter adds the commitments that make a *group* safe on top of the pair. Read the 7-line agreement in Module 00 first; this builds on it.
 
@@ -26,7 +26,7 @@ These extend the seven lines from the pair to the group. Every pod member agrees
 
 **4. Showing up.** We keep the agreements we make about calls and exchanges. If you cannot make a call, you say so ahead, to the Anchor; you do not vanish. A missed call named in advance is logistics; a silent no-show erodes the container the others are relying on. The 24-hour responsiveness of the dyad holds for pod exchanges too.
 
-**5. High work is live, with a qualified witness.** The non-negotiable line, carried from the audit and the dyad: the Module 6 EHP work and the Module 9 Demon work happen **live on a call, with a qualified witness, inside a dyad or a pod call** — never over text, never in the commons, never alone. A qualified witness has, with the person being witnessed: the 7-line/Pod agreement in place, has read the Doc 03 witness annex, and holds the [Partner Emergency Card](Partner%20Emergency%20Card.md). If no qualified witness is available for a given piece of High work, that work waits. The pod does not improvise it.
+**5. Two things we leave to trained people.** We don't run the Emotional Healing Process (Module 6) or go looking for anybody's Demon (Module 9), and no member witnesses either one for another. **Those need someone trained, in the room and in the lead**, such as a trained PM facilitator or a trauma-qualified clinician. High work never goes over text or into the commons.
 
 **6. How the pod handles someone in trouble.** Every member holds the immediate-danger protocol from the [Partner Emergency Card](Partner%20Emergency%20Card.md), unchanged. If anyone in a pod call or exchange says something that signals danger, the witness asks the one question, *"Are you in immediate danger right now?"* If yes, the witness contacts local crisis services immediately and does not wait for any pod protocol. If no, the witness routes the person to their clinician and the referral list the same day, and tells the Pod Anchor (and the operator, if the pod runs under a commons). Trauma surfacing, ideation, or intent to act on the original event triggers the witness-overflow script (on the Emergency Card) and a same-day route-out. The pod is a held practice group; it is not a crisis service, and naming that limit honestly is part of holding it.
 
@@ -42,7 +42,7 @@ Every pod names one Anchor before it starts. The Anchor is a **scheduler and cha
 
 - **Schedules.** Finds the call times that work for the pod, sends the reminders, keeps the rhythm.
 - **Keeps the Charter.** Holds the signed copyable block (§4), brings it back when the pod drifts ("we said no-fixing — let's come back to it"), and welcomes new members through it.
-- **Watches the frame, not the content.** Notices when a call is sliding into advice, theory debate, or High material without a qualified witness, and names it. The Anchor does not lead the practice, interpret anyone's material, or decide who is "ready."
+- **Watches the frame, not the content.** Notices when a call is sliding into advice, theory debate, or either of the two things commitment 5 leaves to trained people, and names it. The Anchor does not lead the practice, interpret anyone's material, or decide who is "ready."
 - **Routes out, like any member.** The Anchor holds no special clinical authority. On a danger signal, the Anchor follows the same Emergency Card protocol everyone holds, and is the person who tells the operator.
 
 **What the Anchor is not:** not a facilitator (the pod holds itself), not a teacher (the course teaches), not a witness-by-default (witnessing rotates among members by the agreement), and not a Space Holder (that is the commons tier). The Anchor role can rotate; a pod can change Anchors by agreement. One person carrying it forever is a single point of failure, the same risk the witness bench and the Space Holder rota are built to avoid.
@@ -87,11 +87,10 @@ that, we agree to these, as a group:
    can't make a call, we say so ahead, to the Anchor. We don't
    vanish.
 
-5. High work is live, with a qualified witness. The Module 6 EHP
-   and Module 9 Demon work happen live on a call, with a witness who
-   holds the agreement, has read the Doc 03 witness annex, and has
-   the Partner Emergency Card — never over text, never in the
-   commons, never alone. No qualified witness, the work waits.
+5. We don't run the Emotional Healing Process or go looking for
+   anybody's Demon, and we don't witness either one for each
+   other. Those need someone trained, in the room and in the lead.
+   High work never goes over text or into the commons.
 
 6. Someone in trouble. We each hold the Partner Emergency Card
    protocol. On a danger signal: "Are you in immediate danger right

@@ -10,19 +10,19 @@ You can run Expand the Box with other people. A private community on Telegram, e
 
 Read one distinction before anything else, because everything here depends on it.
 
-**The community is company and visibility. It is not your container.** Your container is small: your dyad (you and one witness) or your pod (3 to 12 people who do the rituals together and witness each other's High work on a call). The held work of this course happens there, in a place small enough for one person's attention to actually hold it. The wider community around the pods is for coordination, declaration, sharing Low and Medium material, celebrating Beeps, and finding people. It is not held. Nobody in the community at large has agreed to witness you, and a hundred-person room cannot hold a liquid state.
+**The community is company and visibility. It is not your container.** Your container is small: your dyad (you and one witness) or your pod (3 to 12 people who do the rituals together and witness each other's work on a call). The held work of this course happens there, in a place small enough for one person's attention to actually hold it. The wider community around the pods is for coordination, declaration, sharing Low and Medium material, celebrating Beeps, and finding people. It is not held. Nobody in the community at large has agreed to witness you, and a hundred-person room cannot hold a liquid state.
 
 So the layers nest:
 
 | Layer | Size | What it holds | Your agreement |
 |---|---|---|---|
-| **Dyad** | 2 | One witness pair; voice messages and EHP witnessing | The 7-line partner agreement (Module 00) |
-| **Pod** | 3–12 | Rituals together, teach-backs, High-work witnessing on calls | The [Pod Charter](../Resources/Pod%20Charter.md), which extends the 7 lines |
+| **Dyad** | 2 | One witness pair; voice messages and witnessing | The 7-line partner agreement (Module 00) |
+| **Pod** | 3–12 | Rituals together, teach-backs, the Module 8 exchange on calls | The [Pod Charter](../Resources/Pod%20Charter.md), which extends the 7 lines |
 | **Community** | up to ~100 | Declaration, loop-closing, witness-finding, module rooms, celebrating Beeps | The pinned self-screen you acknowledge when you join |
 
 One line carries the safety of the whole thing, and it never bends:
 
-**High work never happens over text, and never in the community.** The Emotional Healing Process (Module 6) and the Demon-locator (Module 9) run live, on a call, inside a dyad or pod, with a qualified witness present. The community is where you find that witness and declare that you are about to do the work. It is not where you do it.
+**High work never happens over text, and never in the community.** The community is where you find a witness and declare what you are about to do. It is not where you do it. A pod does not run the Emotional Healing Process (Module 6) or go looking for anybody's Demon (Module 9), and its members do not witness either one for each other. Those need someone trained, in the room and in the lead, such as a trained PM facilitator or a trauma-qualified clinician.
 
 ---
 
@@ -34,7 +34,7 @@ A pod is the held group: 3 to 12 people who run the rituals together and witness
 
 **To form one:** post in the Pod Directory that you are starting a pod, name a rough rhythm and timezone, and gather 2 to 11 others. Before your first ritual call, the whole pod reads and adopts the [Pod Charter](../Resources/Pod%20Charter.md) together. The Charter extends the 7-line dyad agreement to the pod: same confidentiality, same crisis line, same line-4 commitment, with the additions a small group needs (who witnesses whom, what happens on a call, what the Anchor does and does not do). A pod without an adopted Charter is a chat, not a container. Adopt it first.
 
-Inside the pod you still pair. For voice-message exchanges and for EHP witnessing you have one named partner, your dyad inside the pod, on the 7-line agreement. The pod is the circle; the dyad is your two-person cell inside it.
+Inside the pod you still pair. For voice-message exchanges and witnessing you have one named partner, your dyad inside the pod, on the 7-line agreement. The pod is the circle; the dyad is your two-person cell inside it.
 
 ---
 
@@ -61,21 +61,21 @@ When you need a witness beyond your standing partner (your partner is unreachabl
 The ask has a shape, so the person answering knows what they are agreeing to:
 
 ```
-Seeking a witness for a small EHP.
+Seeking a witness for Module 7.
 Tue or Wed evening, CET.
-I have read the witness annex and the Partner Emergency Card.
+I have read the witnessing part of Module 6 and the Partner Emergency Card.
 Looking for one person who has too.
 ```
 
-Offer the same way when you can hold space for someone: name your hours and what you can witness.
+Offer the same way when you can hold space for someone: name your hours and what you can witness. The board is not for the Emotional Healing Process or the Demon work.
 
 A witness for this course is not just anyone who replies. The qualification path has three parts, and all three are required before any High work:
 
 - **The agreement.** You and the witness share the 7-line partner agreement (or the [Pod Charter](../Resources/Pod%20Charter.md), which contains it). No agreement, no witnessing.
-- **The witness annex.** The witness has read the witness annex in 03 - Safety and Facilitation Framework: what a witness does, what a witness does not do, and the overflow script for when material exceeds the exchange's scope.
+- **The reading.** The witness has read, in [Module 6](../Course/module-06.html), what a witness does not do and what to say when material is bigger than the exchange can hold.
 - **The Partner Emergency Card.** The witness has the [Partner Emergency Card](../Resources/Partner%20Emergency%20Card.md) to hand, so the crisis route is in front of them before they ever need it.
 
-A witness who has not done these three things can keep you company. They cannot hold your High work. That distinction is the gate, and the gate is what makes the deep work safe.
+A witness who has not done these three things can keep you company. They cannot hold your High work. That distinction is the gate, and the gate is what makes the deep work safe. Meeting all three still does not make a peer the person to hold an Emotional Healing Process or Demon work.
 
 ---
 
@@ -86,7 +86,7 @@ Some of this course's pieces are built for two or more people in the same room. 
 - **The red-pill ceremony.** A pod can run the red-pill ceremony together at the start, each person speaking the choice out loud in turn. The script is verbatim in the Kit. One person reads the framing; each person makes their own choice, alone, in their own room, with their body present.
 - **Teach-backs at Modules 3, 6, and 9.** At each teach-back module, one pod member explains the module's map to the others in their own words, using the "how to explain it verbally" material from the Map Notes. Teaching it is how you find out whether it landed.
 - **The Module 8 exchange.** The listening-and-speaking exchange runs as a live pod pairing, on the call, with the Kit's script as the structure.
-- **High-work witnessing.** When a pod member runs their Module 6 EHP or Module 9 Demon-locator, it happens on a call, witnessed by a qualified pod partner, never as a group performance and never over text. The witness's job is to be present, not to fix, advise, or narrate.
+- **Not the Emotional Healing Process, and not the Demon.** Modules 6 and 9 describe them. A pod does not run them, and no member witnesses them for another. Those need someone trained, in the room and in the lead.
 
 The Audio Companion Recording Kit holds the exact words. Treat it as your call-script book.
 
@@ -96,7 +96,7 @@ The Audio Companion Recording Kit holds the exact words. Treat it as your call-s
 
 A private group is still on someone else's server. Telegram hosts the community, which means the operator chose where it lives and Telegram can see what passes through it. Read these as house rules, not fine print.
 
-- **Share at the depth you choose.** The community is for Low and Medium material. High material goes to your dyad or pod call, not the board. You decide what is visible.
+- **Share at the depth you choose.** The community is for Low and Medium material. High material goes to your dyad or pod call, not the board; the Emotional Healing Process and the Demon work are not for a pod call. You decide what is visible.
 - **The Beep! Book stays private by default.** It is your paper notebook. Nothing in it goes to the community unless you choose to post a specific line. Staking is *chosen* exposure: you pick the one experiment you make visible, and the rest of the book stays yours.
 - **Your practice data stays in your browser.** The interactive tools store everything locally, on your device, sent nowhere. Export it once a week from [the journal](../Interactive%20Tools/journal.html) so a browser-data clear cannot take your records. The community never sees this data; it cannot.
 

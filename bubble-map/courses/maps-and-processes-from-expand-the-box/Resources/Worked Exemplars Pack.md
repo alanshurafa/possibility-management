@@ -244,7 +244,7 @@ Two replies followed:
 
 - **(D1) A declaration of intent, not a stake.** "Committing to showing up for myself this season" has no action and no by-when. It is a mood with a deadline of "someday." The fix is a single filmable behavior and a real date.
 - **(D2) Vague and plural.** "More present," "better boundaries," "all my relationships" — nothing here could be witnessed happening. A stake is one behavior, one situation, once. The Box loves the plural because the plural can never be checked.
-- **(D3) High material in the commons.** "Process some heavy stuff about my mother" is exactly the work that is live, witnessed, and in a pod — never declared as a public stake and never processed over text. A Space Holder redirects this gently to the Witness Board and the pod. This is the line the whole model protects.
+- **(D3) High material in the commons.** "Process some heavy stuff about my mother" is not a stake: it is never declared in public and never processed over text, and it is not pod work either. It needs someone trained, in the room and in the lead. A Space Holder says so gently. This is the line the whole model protects.
 - **(D4) Performance, not practice.** "Transformative," "sending love," "we've got this," the emoji garland — the post is written for applause, which is the wrong attractor. Visibility is the mechanism so you actually run the rep, not so the room cheers the announcement. The fix is smaller, plainer, and by Thursday.
 
 Every drift here comes from sincerity, the same way the partner-exchange drift in section A does. The practice is the same too: catch the want-to-be-seen-as-doing-the-work, and come back to one small thing you will actually do, by when, and what you will notice.

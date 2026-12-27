@@ -4,7 +4,7 @@
 |---|---|
 | **For** | The operator (or CM, or any graduate with a steady voice) recording the course's guided audio in one afternoon |
 | **What it is** | Every practice script in the course, collected verbatim, with tone, pace, duration, and pause notes per track. The course ships scripts, not audio; this kit is how an operator turns one into the other. |
-| **Reads alongside** | [Voice and Style Guide](Voice%20and%20Style%20Guide.md) §7 (the voice-anchor appendix; several tracks below are reproduced from it) · [Solo Centering and Grounding Scripts](Solo%20Centering%20and%20Grounding%20Scripts.md) · [Video Manifest](Video%20Manifest.md) §B (the sibling video task) |
+| **Reads alongside** | [Solo Centering and Grounding Scripts](Solo%20Centering%20and%20Grounding%20Scripts.md) · [Video Manifest](Video%20Manifest.md) §B (the sibling video task) |
 
 ## Why audio, and why this is cheap
 

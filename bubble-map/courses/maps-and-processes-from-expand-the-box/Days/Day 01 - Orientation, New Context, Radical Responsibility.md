@@ -15,7 +15,7 @@
 
 ## Before you start — recall (5 minutes)
 
-Module 0 had no map to redraw, so the warm-up is verbal. Close the files. Out loud, from memory: name the three container paths, and the path you chose. Then name the steps of the Beep! Book morning capture, in order. Then say what the two pause beats in your schedule are and where they sit. Now open [Module 00](Day%2000%20-%20Start%20Here%20and%20Getting%20Your%20Container.md) and check yourself against it. Gaps are normal; finding them is the point of the warm-up. From Module 2 onward, this slot is always the same: redraw the prior module's map from memory, say its core distinction out loud, then check against the map.
+Module 0 had no map to redraw, so the warm-up is verbal. Close the files. Out loud, from memory: name the three container paths, and the path you chose. Then name the steps of the Beep! Book morning capture, in order. Then say what the two pause beats in your schedule are and where they sit. Now open [Module 00](../Course/module-00.html) and check yourself against it. Gaps are normal; finding them is the point of the warm-up. From Module 2 onward, this slot is always the same: redraw the prior module's map from memory, say its core distinction out loud, then check against the map.
 
 ---
 

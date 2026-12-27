@@ -363,7 +363,7 @@ This course is not therapy and is not a substitute for therapy. If material from
 
 ## Hand-off to Module 11
 
-The teaching arc of this course ends on this page. What does not end here: the daily sit, the partnership, and the question of what holds your practice once the course stops asking for it. All of that is Module 11's single job: the 90-day container, the My Map Book exchange, the Possibility Team and the other continuation paths, and a clean, held way to stop if stopping is your honest next move. Go there within a few days, while the declaration is still warm. [Module 11 — Continuation, 90-Day Container and Possibility Team](Day%2011%20-%20Continuation%2C%2090-Day%20Container%20and%20Possibility%20Team.md).
+The teaching arc of this course ends on this page. What does not end here: the daily sit, the partnership, and the question of what holds your practice once the course stops asking for it. All of that is Module 11's single job: the 90-day container, the My Map Book exchange, the Possibility Team and the other continuation paths, and a clean, held way to stop if stopping is your honest next move. Go there within a few days, while the declaration is still warm. [Module 11 — Continuation, 90-Day Container and Possibility Team](../Course/module-11.html).
 
 ---
 

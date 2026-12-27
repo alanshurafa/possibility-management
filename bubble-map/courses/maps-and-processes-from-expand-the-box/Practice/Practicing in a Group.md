@@ -72,7 +72,7 @@ Offer the same way when you can hold space for someone: name your hours and what
 A witness for this course is not just anyone who replies. The qualification path has three parts, and all three are required before any High work:
 
 - **The agreement.** You and the witness share the 7-line partner agreement (or the [Pod Charter](../Resources/Pod%20Charter.md), which contains it). No agreement, no witnessing.
-- **The witness annex.** The witness has read the witness annex in [03 - Safety and Facilitation Framework](../03%20-%20Safety%20and%20Facilitation%20Framework.md): what a witness does, what a witness does not do, and the overflow script for when material exceeds the exchange's scope.
+- **The witness annex.** The witness has read the witness annex in 03 - Safety and Facilitation Framework: what a witness does, what a witness does not do, and the overflow script for when material exceeds the exchange's scope.
 - **The Partner Emergency Card.** The witness has the [Partner Emergency Card](../Resources/Partner%20Emergency%20Card.md) to hand, so the crisis route is in front of them before they ever need it.
 
 A witness who has not done these three things can keep you company. They cannot hold your High work. That distinction is the gate, and the gate is what makes the deep work safe.
@@ -106,7 +106,7 @@ And once more, because it is the load-bearing rule: **the hard work never goes o
 
 ## If you are solo, you lose nothing
 
-This whole layer is optional. The solo path in [Module 00](../Days/Day%2000%20-%20Start%20Here%20and%20Getting%20Your%20Container.md) is a fully supported way to take this course, and every Low and Medium module is completely yours alone. The community changes who you do it near. It does not change the course. If a pod is not available, or not for you, the witness gate is met the same way it always was: recruit one witness, or defer the two High practices until a witness exists. You are not missing a tier. You are choosing a container that fits your life.
+This whole layer is optional. The solo path in [Module 00](../Course/module-00.html) is a fully supported way to take this course, and every Low and Medium module is completely yours alone. The community changes who you do it near. It does not change the course. If a pod is not available, or not for you, the witness gate is met the same way it always was: recruit one witness, or defer the two High practices until a witness exists. You are not missing a tier. You are choosing a container that fits your life.
 
 ---
 

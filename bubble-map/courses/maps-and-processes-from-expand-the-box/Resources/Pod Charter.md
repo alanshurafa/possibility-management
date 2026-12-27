@@ -4,7 +4,7 @@
 |---|---|
 | **For** | A pod of 3–12 people doing ETB together: the agreement you sign before you start |
 | **What it is** | The pod-level container, extending the 7-line dyad agreement to a small held group, with the Pod Anchor role and a copyable block |
-| **Reads alongside** | Module 00 (the 7-line partner agreement this extends) · [Partner Emergency Card](Partner%20Emergency%20Card.md) · `06 - Group and Community Framework.md` (the tier model) · [Telegram Community Operator Guide](Telegram%20Community%20Operator%20Guide.md) · [Async Partner Pairing Playbook](Async%20Partner%20Pairing%20Playbook.md) |
+| **Reads alongside** | Module 00 (the 7-line partner agreement this extends) · [Partner Emergency Card](Partner%20Emergency%20Card.md) · [Practicing in a Group](../Practice/Practicing%20in%20a%20Group.md) (the dyad, pod and community layers) |
 
 A pod is the held group: 3–12 people who do the rituals together, witness each other's High work live on calls, and run the teach-backs and the Module 8 exchange together. The dyad (you and one witness) is still the unit of deepest work; the pod is the larger container around several dyads. A pod is small on purpose. Above twelve, one held container of attention cannot carry the group, and the pod is no longer a pod — it is a small commons that needs Space Holders, not a Charter.
 
@@ -40,7 +40,7 @@ Every pod names one Anchor before it starts. The Anchor is a **scheduler and cha
 
 **What the Anchor does:**
 
-- **Schedules.** Finds the call times that work for the pod, sends the reminders, keeps the rhythm against the [Cohort Calendar Template](Cohort%20Calendar%20Template.md) if the pod is on a Wave.
+- **Schedules.** Finds the call times that work for the pod, sends the reminders, keeps the rhythm.
 - **Keeps the Charter.** Holds the signed copyable block (§4), brings it back when the pod drifts ("we said no-fixing — let's come back to it"), and welcomes new members through it.
 - **Watches the frame, not the content.** Notices when a call is sliding into advice, theory debate, or High material without a qualified witness, and names it. The Anchor does not lead the practice, interpret anyone's material, or decide who is "ready."
 - **Routes out, like any member.** The Anchor holds no special clinical authority. On a danger signal, the Anchor follows the same Emergency Card protocol everyone holds, and is the person who tells the operator.

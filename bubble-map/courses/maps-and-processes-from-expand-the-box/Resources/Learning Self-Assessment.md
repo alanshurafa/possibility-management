@@ -129,7 +129,7 @@ Two collection channels. The operator offers at least one; offering both raises 
 ### Operator steps (in order)
 
 1. **Announce at Module 11.** One feed post: what is collected (the transcription, not the form itself), why (course revision, never learner evaluation), the channel(s), and the window. State plainly: *submission is optional and anonymous by construction; skipping it has no consequence of any kind.*
-2. **Open the window for 7 days** from cohort close. The [Cohort Calendar Template](Cohort%20Calendar%20Template.md) carries the date.
+2. **Open the window for 7 days** from cohort close.
 3. **One reminder, mid-window, to the whole cohort.** Never to individuals. The operator must not track who has or has not submitted, and with this mechanism, cannot.
 4. **Close the window and compile** the aggregate (format below) before the post-cohort review.
 5. **Small-cohort guard.** If fewer than five submissions arrive, report ranges and patterns in prose rather than exact counts, so a rating cannot be triangulated back to a person. If only one or two arrive, fold them into the next cohort's aggregate rather than reporting them alone.

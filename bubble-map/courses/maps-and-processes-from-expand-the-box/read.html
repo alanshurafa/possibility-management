@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<!-- Shows the course's text files (.md) as pages: read.html?f=Resources/Partner%20Emergency%20Card.md
+     The .md file stays the only copy of its words. A web page links to a text through this page. Links from one
+     .md file to another stay plain .md links, and the script at the end of this file turns them into reader links. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course text · Expand the Box</title>
+<meta name="description" content="Opens the texts of the Expand the Box course as pages: practice guides, grounding scripts, map notes, the glossary.">
+<link rel="preload" href="_assets/fonts/files/6NUV8FyLNQOQZAnv9ZwIlOkuy91B.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="_assets/fonts/files/SlGUmQSNjdsmc35JDF1K5GR1SDk_YAPI.woff2" as="font" type="font/woff2" crossorigin>
+<link href="_assets/fonts/fonts.css" rel="stylesheet">
+<script>
+/* Keep the "hasn't opened" message out of sight while the text loads. After four seconds it shows, whatever went wrong. */
+document.documentElement.className = 'opening';
+setTimeout(function () { document.documentElement.className = ''; }, 4000);
+</script>
+<style>
+:root{
+  --ivory:#f4ecdc; --ivory-shade:#ece2c8;
+  --ink:#0e0a05; --ink-soft:#2a221a; --ink-mute:#4a3f30; --rule:#b8a98a;
+  --vermillion:#c43b1c; --vermillion-deep:#962a13;
+  --display:'Fraunces','EB Garamond',Georgia,serif;
+  --body:'EB Garamond',Georgia,serif;
+  --mono:'JetBrains Mono','Courier New',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family:var(--body); background:var(--ivory); color:var(--ink);
+  font-size:18px; line-height:1.62; -webkit-font-smoothing:antialiased; -webkit-text-size-adjust:100%;
+  min-height:100vh; position:relative;
+  background-image:
+    radial-gradient(ellipse at top left, rgba(216,176,74,0.06) 0%, transparent 40%),
+    radial-gradient(ellipse at bottom right, rgba(196,59,28,0.04) 0%, transparent 50%);
+}
+body::before{
+  content:''; position:fixed; inset:0; pointer-events:none; z-index:1; opacity:0.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.055 0 0 0 0 0.04 0 0 0 0 0.02 0 0 0 0.18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+a.skip-link{position:absolute;left:-9999px;top:8px;z-index:200;background:var(--ink);
+  color:var(--ivory);font-family:var(--mono);font-size:12px;letter-spacing:0.12em;
+  text-transform:uppercase;padding:12px 18px;text-decoration:none;}
+a.skip-link:focus{left:8px;}
+.wrap{max-width:820px;margin:0 auto;padding:36px 48px 90px;position:relative;z-index:2;}
+
+header.top{
+  display:flex;justify-content:space-between;align-items:baseline;gap:12px 24px;
+  font-family:var(--mono);font-size:11px;letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--ink-mute);padding-bottom:32px;border-bottom:1px solid var(--rule);flex-wrap:wrap;}
+header.top .num{color:var(--vermillion);font-weight:600;}
+header.top a,footer.bottom a{color:var(--ink-mute);text-decoration:none;border-bottom:1px solid transparent;
+  padding-bottom:2px;transition:all 0.2s;}
+header.top a:hover,footer.bottom a:hover{color:var(--vermillion);border-bottom-color:var(--vermillion);}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--vermillion);outline-offset:3px;}
+
+.tools{display:flex;justify-content:flex-end;gap:10px;margin:22px 0 26px;}
+.tools[hidden]{display:block;height:44px;visibility:hidden;}
+.tools a,.tools button{font-family:var(--mono);font-size:11px;line-height:1.4;letter-spacing:0.12em;
+  text-transform:uppercase;text-decoration:none;color:var(--ink-mute);background:none;cursor:pointer;
+  border:1.5px solid var(--rule);border-radius:0;padding:13px 16px;transition:all 0.2s;}
+.tools a:hover,.tools button:hover{color:var(--vermillion);border-color:var(--vermillion);}
+
+/* the text: same type as the module pages */
+.opening #unopened{display:none;}
+.prose{overflow-wrap:break-word;}
+.prose h1{font-family:var(--display);font-weight:350;
+  font-size:clamp(38px,6vw,68px);font-variation-settings:'opsz' 144,'SOFT' 50,'WONK' 1;
+  line-height:1.02;letter-spacing:-0.025em;margin:0 0 28px;color:var(--ink);}
+.prose h2{font-family:var(--display);font-weight:400;
+  font-size:clamp(26px,3.2vw,38px);font-variation-settings:'opsz' 144,'SOFT' 50,'WONK' 1;
+  line-height:1.08;letter-spacing:-0.015em;margin:52px 0 16px;color:var(--ink);
+  padding-top:8px;border-top:1px solid var(--rule);}
+.prose hr + h2{border-top:none;margin-top:0;}
+.prose h3{font-family:var(--display);font-weight:500;font-size:24px;
+  font-variation-settings:'opsz' 144,'SOFT' 50;line-height:1.15;margin:36px 0 12px;color:var(--ink);}
+.prose h4{font-family:var(--mono);font-size:12px;letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--ink-mute);font-weight:600;margin:28px 0 10px;}
+.prose h1,.prose h2,.prose h3,.prose h4{scroll-margin-top:16px;}
+.prose p{margin:0 0 18px;color:var(--ink-soft);}
+.prose strong{color:var(--ink);font-weight:600;}
+.prose em{color:var(--ink);font-style:italic;}
+.prose a{color:var(--vermillion-deep);text-decoration:none;
+  border-bottom:1px solid rgba(150,42,19,0.35);transition:all 0.2s;}
+.prose a:hover{border-bottom-color:var(--vermillion);color:var(--vermillion);}
+.prose ul,.prose ol{margin:0 0 20px 26px;color:var(--ink-soft);}
+.prose li{margin-bottom:9px;}
+.prose li > ul,.prose li > ol{margin-top:9px;margin-bottom:0;}
+.prose li input{margin-right:6px;}
+.prose blockquote{margin:24px 0;padding:20px 28px;background:var(--ivory-shade);
+  border-left:4px solid var(--vermillion);font-style:italic;color:var(--ink-soft);}
+.prose blockquote em{font-style:normal;}
+.prose blockquote > :last-child{margin-bottom:0;}
+.prose hr{border:none;border-top:1px dashed var(--rule);margin:40px 0;}
+.prose code{font-family:var(--mono);font-size:0.86em;background:var(--ivory-shade);
+  padding:2px 6px;color:var(--vermillion-deep);border:1px solid var(--rule);}
+.prose pre{background:var(--ink);color:var(--ivory);padding:22px 24px;overflow-x:auto;
+  margin:0 0 22px;border-left:4px solid var(--vermillion);}
+.prose pre code{background:none;border:none;color:var(--ivory);padding:0;font-size:14px;line-height:1.6;}
+.prose img{max-width:100%;height:auto;display:block;margin:28px auto;border:1px solid var(--rule);
+  background:var(--ivory-shade);padding:12px;box-shadow:0 14px 40px rgba(14,10,5,0.14);}
+.prose .sideways{overflow-x:auto;margin:0 0 26px;}
+.prose table{width:100%;border-collapse:collapse;font-size:16px;}
+.prose th,.prose td{border:1px solid var(--rule);padding:10px 14px;text-align:left;
+  vertical-align:top;color:var(--ink-soft);}
+.prose th{background:var(--ivory-shade);font-family:var(--mono);font-size:11px;
+  letter-spacing:0.08em;text-transform:uppercase;color:var(--ink);font-weight:600;}
+.prose sub{font-size:12px;color:var(--ink-mute);line-height:1.6;vertical-align:baseline;}
+.prose sub a{color:var(--ink-mute);}
+
+.prose .contents{margin:0 0 32px;border:1px solid var(--rule);background:rgba(236,226,200,0.45);}
+.prose .contents summary{font-family:var(--mono);font-size:11px;letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--ink-mute);padding:14px 18px;cursor:pointer;}
+.prose .contents ul{list-style:none;margin:0;padding:0 18px 12px;}
+.prose .contents li{margin:0;}
+.prose .contents a{display:block;padding:8px 0;border-bottom:none;line-height:1.35;}
+
+footer.bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;
+  margin-top:60px;padding-top:30px;border-top:1px solid var(--rule);
+  font-family:var(--mono);font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-mute);}
+
+@media (max-width:760px){
+  .wrap{padding:24px 20px 60px;}
+  .prose blockquote{padding:18px 20px;}
+  .prose table{font-size:15px;}
+  .prose th,.prose td{padding:9px 10px;}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{transition-duration:.001ms!important;}
+}
+@media print{
+  @page{margin:10mm 13mm;}
+  body{background:none;font-size:10.5pt;line-height:1.4;min-height:0;}
+  body::before,a.skip-link,header.top,.tools,.prose .contents,footer.bottom{display:none;}
+  .wrap{max-width:none;padding:0;}
+  .prose h1{font-size:24pt;margin:0 0 10pt;}
+  .prose h2{font-size:15pt;margin:14pt 0 5pt;padding:0;border:none;}
+  .prose h3{font-size:12.5pt;margin:11pt 0 4pt;}
+  .prose h1,.prose h2,.prose h3,.prose h4{break-after:avoid;}
+  .prose p,.prose ul,.prose ol,.prose .sideways,.prose pre{margin-bottom:6pt;}
+  .prose li{margin-bottom:2pt;}
+  .prose hr{display:none;}
+  .prose blockquote{background:none;margin:6pt 0;padding:0 0 0 10pt;border-left-width:2pt;}
+  .prose table{font-size:9.5pt;}
+  .prose th,.prose td{padding:3pt 6pt;}
+  .prose tr,.prose img,.prose pre{break-inside:avoid;}
+  .prose .sideways{overflow:visible;}
+  .prose a{color:inherit;border:none;}
+  .prose pre{background:none;padding:0;border:none;overflow:visible;}
+  .prose pre code{color:#000;font-size:8.5pt;}
+  .prose img{box-shadow:none;border:none;background:none;padding:0;max-height:120mm;width:auto;}
+  .prose sub{font-size:7.5pt;line-height:1.35;}
+  /* the partner card promises one printed page */
+  .card{font-size:9pt;line-height:1.28;}
+  .card h1{font-size:17pt;margin-bottom:4pt;}
+  .card h2{font-size:12.5pt;margin:10pt 0 3pt;}
+  .card p,.card ul,.card ol,.card .sideways{margin-bottom:3pt;}
+  .card blockquote{margin:3pt 0;}
+  .card li{margin-bottom:0;}
+  .card table{font-size:9pt;}
+  .card th,.card td{padding:1pt 6pt;}
+  .card sub{font-size:6.5pt;}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to the text</a>
+<div class="wrap">
+  <header class="top">
+    <div><span class="num" id="book">Expand the Box</span><span id="shelf"></span></div>
+    <div><a href="index.html" id="home">← Course front door</a></div>
+  </header>
+
+  <div class="tools" id="tools" hidden>
+    <button type="button" id="print">Print</button>
+    <a id="plain">Plain text</a>
+  </div>
+
+  <main class="prose" id="main">
+    <div id="unopened">
+      <h1>This text hasn't opened</h1>
+      <p id="why">This page needs JavaScript and a connection to show the course's texts. Check both, then reload it.</p>
+      <p><strong>If you might hurt yourself or somebody else, don't wait for this page.</strong> Call your emergency number now: <strong>911</strong> in the US and Canada, <strong>112</strong> in most of Europe, <strong>999</strong> in the UK, <strong>000</strong> in Australia. To talk to someone, call or text <a href="tel:988">988</a> in the US or Canada; <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> lists lines for other countries.</p>
+    </div>
+  </main>
+
+  <footer class="bottom">
+    <a href="index.html">← Course front door</a>
+    <a href="Map%20Atlas/index.html">Map Atlas →</a>
+    <a href="Interactive%20Tools/index.html">Interactive Tools →</a>
+  </footer>
+</div>
+
+<script src="_assets/vendor/marked.umd.js"></script>
+<script>
+(function () {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const main = byId('main');
+  const encode = path => path.split('/').map(encodeURIComponent).join('/');
+  const escape = s => s.replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';');
+
+  // Which text? Only .md files in this folder or a neighbouring course folder can be opened.
+  const here = new URL('.', location.href);                       // this course's folder
+  const courses = new URL('..', here);                            // the folder that holds the courses
+  const name = new URLSearchParams(location.search).get('f') || '';
+  const file = new URL(encode(name), here);
+  const isText = url => url.origin === here.origin && url.pathname.startsWith(courses.pathname) && /\.md$/i.test(url.pathname);
+
+  function unopened(why) {
+    byId('why').innerHTML = why;
+    document.documentElement.className = '';
+  }
+
+  // Where a link in a text should lead. A Day's text already has a proper page of its own: the module page.
+  const modulePage = day => new URL('Course/module-' + day + '.html', here).href;
+  function pageFor(url) {
+    const path = decodeURIComponent(url.pathname);
+    const day = /\/Days\/Day (\d\d) - [^/]+\.md$/i.exec(path);
+    if (day) return modulePage(day[1]) + url.hash;
+    if (!isText(url)) return url.href;
+    const home = decodeURIComponent(here.pathname);
+    const from = path.startsWith(home) ? path.slice(home.length) : '../' + path.slice(decodeURIComponent(courses.pathname).length);
+    return '?f=' + encode(from) + url.hash;
+  }
+
+  // [[Term]] and [[Term|other words]] point to an entry in the same text (the glossary is full of them).
+  function readTerms() {
+    marked.use({ extensions: [{
+      name: 'term',
+      level: 'inline',
+      start: text => { const at = text.indexOf('[['); return at < 0 ? undefined : at; },
+      tokenizer: text => {
+        const m = /^\[\[([^\[\]|]+)(?:\|([^\[\]]+))?\]\]/.exec(text);
+        return m ? { type: 'term', raw: m[0], term: m[1].trim(), words: (m[2] || m[1]).trim() } : undefined;
+      },
+      renderer: t => '<a data-term="' + escape(t.term) + '">' + escape(t.words) + '</a>'
+    }] });
+  }
+
+  function show(text) {
+    // A template keeps pictures from loading until their addresses are right.
+    const sheet = document.createElement('template');
+    sheet.innerHTML = marked.parse(text);
+    const page = sheet.content;
+    const all = what => Array.from(page.querySelectorAll(what));
+
+    const used = new Map(), entries = new Map();
+    all('h1,h2,h3,h4,h5,h6').forEach(h => {
+      const words = h.textContent.trim();
+      let id = words.toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu, '').replace(/\s/g, '-') || 'part';
+      const before = used.get(id) || 0;
+      used.set(id, before + 1);
+      if (before) id += '-' + before;
+      h.id = id;
+      if (!entries.has(words.toLowerCase())) entries.set(words.toLowerCase(), id);
+    });
+
+    all('a[data-term]').forEach(a => {
+      const id = entries.get(a.dataset.term.toLowerCase());
+      const day = /^Day (\d\d)$/.exec(a.dataset.term);
+      if (id) a.href = '#' + encodeURIComponent(id);
+      else if (day) a.href = modulePage(day[1]);
+      else a.replaceWith(a.textContent);
+    });
+    all('a[href]').forEach(a => {
+      const to = a.getAttribute('href');
+      if (/^(#|tel:|mailto:)/i.test(to)) return;
+      const url = new URL(to, file);
+      if (url.origin === here.origin) { a.href = pageFor(url); return; }
+      a.target = '_blank';
+      a.rel = 'noopener';
+    });
+    all('img').forEach(img => {
+      // Every map has a small .webp beside its large .png, and the module pages use it too.
+      img.src = new URL(img.getAttribute('src').replace(/(Maps\/M\d\d)\.png$/, '$1.webp'), file).href;
+    });
+    all('table').forEach(table => {
+      const head = table.tHead;
+      if (head && !head.textContent.trim()) head.remove();
+      const box = document.createElement('div');
+      box.className = 'sideways';
+      table.replaceWith(box);
+      box.appendChild(table);
+    });
+
+    const title = page.querySelector('h1');
+    const parts = all('h2');
+    if (title && parts.length > 4) {
+      const list = document.createElement('details');
+      list.className = 'contents';
+      list.innerHTML = '<summary>On this page</summary><ul>' + parts.map(h =>
+        '<li><a href="#' + encodeURIComponent(h.id) + '">' + escape(h.textContent) + '</a></li>').join('') + '</ul>';
+      title.after(list);
+    }
+
+    if (title) document.title = title.textContent + ' · ' + byId('book').textContent;
+    main.textContent = '';
+    main.appendChild(page);
+    byId('tools').hidden = false;
+    document.documentElement.className = '';
+
+    const spot = location.hash && byId(decodeURIComponent(location.hash.slice(1)));
+    if (spot) {
+      const go = () => spot.scrollIntoView();
+      go();
+      document.fonts.ready.then(go);                              // fonts that arrive later move the lines
+    }
+  }
+
+  const missing = 'There is no course text at this address. Start from the <a href="index.html">course front door</a> instead.';
+  if (!isText(file)) { unopened(missing); return; }
+
+  // In a copy opened from disk a script can't load other files, so go straight to the plain text.
+  if (location.protocol === 'file:') { location.replace(file.href); return; }
+
+  // Name the shelf the text comes from, and lead back to the right course.
+  const path = decodeURIComponent(file.pathname);
+  const folder = path.split('/').slice(-2)[0];
+  if (/Partner Emergency Card\.md$/i.test(path)) document.body.className = 'card';
+  if (/^(Days|Map Notes|Practice|Resources)$/i.test(folder)) byId('shelf').textContent = ' · ' + folder;
+  if (folder === 'online-pod-from-expand-the-box') {
+    byId('book').textContent = 'The Online Pod';
+    byId('home').textContent = '← The Online Pod';
+    byId('home').href = '../online-pod-from-expand-the-box/index.html';
+    document.querySelector('footer').remove();
+  }
+  byId('why').innerHTML = 'It is still loading. You can also <a href="' + escape(file.href) + '">read it as plain text</a>.';
+  byId('plain').href = file.href;
+  byId('print').addEventListener('click', () => window.print());
+
+  Promise.resolve()
+    .then(() => { readTerms(); return fetch(file.href); })
+    .then(answer => { if (!answer.ok) throw new Error('HTTP ' + answer.status); return answer.text(); })
+    .then(show)
+    .catch(error => {
+      console.error(error);
+      unopened(error.message === 'HTTP 404' ? missing :
+        'Something went wrong while opening it. You can <a href="' + escape(file.href) + '">read it as plain text</a> instead.');
+    });
+})();
+</script>
+</body>
+</html>

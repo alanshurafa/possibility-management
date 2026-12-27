@@ -4,12 +4,12 @@
 |---|---|
 | **Intensity** | **MEDIUM.** Partner check-in recommended before starting; debrief after. Partner reachability is required in the 48-hour exchange window, because this module *is* the partner exchange. Send the check-in message before Sitting 1: one line, "Starting Module 8 today. Reachable for the exchange this week?" |
 | **Sittings** | 3 (break points marked in the text) |
-| **Tools for this module** | Study the map: [M14 · 4 Listenings](../Map%20Atlas/M14%20-%204%20Listenings.html) · [M15 · 4 Speakings](../Map%20Atlas/M15%20-%204%20Speakings.html) · [M16 · Map of Communication](../Map%20Atlas/M16%20-%20Map%20of%20Communication.html) · [M43 · Letting Your Heart Speak](../Map%20Atlas/M43%20-%20Letting%20Your%20Heart%20Speak.html) · Run the practice: [Completion-Loop Builder](../Interactive%20Tools/Day%2008/completion-loop-builder.html) |
-| **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../Facilitator%20Resources/Video%20Manifest.md). |
+| **Tools for this module** | Study the map: [M14 · 4 Listenings](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M14%20-%204%20Listenings.html) · [M15 · 4 Speakings](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M15%20-%204%20Speakings.html) · [M16 · Map of Communication](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M16%20-%20Map%20of%20Communication.html) · [M43 · Letting Your Heart Speak](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M43%20-%20Letting%20Your%20Heart%20Speak.html) · Run the practice: [Completion-Loop Builder](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2008/completion-loop-builder.html) |
+| **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../../courses/maps-and-processes-from-expand-the-box/Resources/Video%20Manifest.md). |
 
-**Daily spine:** Phase B — morning sit: Beep! Book + Feelings Form bar reading (8-10 min). See [Daily Practice Spine](../Practice/Daily%20Practice%20Spine.md).
+**Daily spine:** Phase B — morning sit: Beep! Book + Feelings Form bar reading (8-10 min). See [Daily Practice Spine](../../courses/maps-and-processes-from-expand-the-box/Practice/Daily%20Practice%20Spine.md).
 
-> **Grounding (60 seconds).** Script 1 in [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md), also standing alone at [ground.html](../Interactive%20Tools/ground.html). Know where it is before you start.
+> **Grounding (60 seconds).** Script 1 in [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md), also standing alone at [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html). Know where it is before you start.
 
 ---
 
@@ -25,7 +25,7 @@ This warm-up is generation, never answer-checking. Nobody scores it, including y
 
 ## Step 0 — center (5 minutes)
 
-Run Script 2 (5 min centering) from [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module.
+Run Script 2 (5 min centering) from [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module.
 
 **Sitting 1 of 3 starts here.**
 
@@ -96,7 +96,7 @@ Spread the module across three days. The partner exchange is not bolted onto the
 
 ![4 Listenings](../Maps/M14.png)
 
-*▶ [Study M14 in the Map Atlas →](../Map%20Atlas/M14%20-%204%20Listenings.html)*
+*▶ [Study M14 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M14%20-%204%20Listenings.html)*
 
 Study the map before reading on. Four distinct places a listener can stand inside. The claim the map makes: the place you stand *from*, not the words the speaker says, determines what you actually hear. You are running one of these right now. The first three exist in many traditions; the fourth, Possibility Listening, is the PM-distinctive one the course is teaching toward.
 
@@ -127,7 +127,7 @@ The whole map exists for one purpose: to make the listening a **choice**. You ca
 
 ![6 Types of Speaking](../Maps/M15.png)
 
-*▶ [Study M15 in the Map Atlas →](../Map%20Atlas/M15%20-%204%20Speakings.html)*
+*▶ [Study M15 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M15%20-%204%20Speakings.html)*
 
 Stop here and take the map in. Shape first, labels second. Speech, like listening, has locations. Symmetrically to the listening map, *where* you speak from, not *what* you say, determines what the speech does in the room. The same sentence said from the gremlin and from Adult are two different speech acts. You have been speaking from one of these for the last hour and may not have noticed which. (The course teaches four speakings; this PM map shows the fuller set of six (Neurotic/Normal, Discussion, Adult, Possibility, Discovery, Dragon), with what each is "for." The four named here map directly onto it.)
 
@@ -145,7 +145,7 @@ Stop here and take the map in. Shape first, labels second. Speech, like listenin
 
 ![Letting Your Heart Speak](../Maps/M43.png)
 
-*▶ [Study M43 in the Map Atlas →](../Map%20Atlas/M43%20-%20Letting%20Your%20Heart%20Speak.html)*
+*▶ [Study M43 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M43%20-%20Letting%20Your%20Heart%20Speak.html)*
 
 Give the map a full minute before the words. Between Adult speech and Possibility Speaking sits a gate most adults keep shut: speech that comes from the heart instead of from the mind's editor. The mind drafts, censors, polishes, and delivers something defensible. The heart, given the channel, says the unpolished true sentence: shorter, warmer, sometimes shaky. The map draws the two routes. Heart speech is not a performance of vulnerability and not emotional venting; it is what becomes available when you stop running every sentence through the editor first. Possibility Speaking is almost never reachable through the editor. If you want the fourth speaking, this gate opens first. In the voice-memo practice below, the fourth recording is where you try it.
 
@@ -172,7 +172,7 @@ Each of the four is a real stance with its domain. The work is to *know which on
 
 ![Map of Communication](../Maps/M16.png)
 
-*▶ [Study M16 in the Map Atlas →](../Map%20Atlas/M16%20-%20Map%20of%20Communication.html)*
+*▶ [Study M16 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M16%20-%20Map%20of%20Communication.html)*
 
 The map first. The text below assumes you have seen it. Any communication, no matter how simple, runs the following circuit:
 
@@ -212,7 +212,7 @@ It feels formal the first three times. Then it becomes a reflex. *"Got it. We go
 
 Completion loops are how PM works at the relational level. They are what makes feedback usable, conflict survivable, intimacy possible. Without them, every conversation leaves a residue, and the residue is what people are actually living inside when they say their relationship is *exhausting*. The exhaustion is the unfinished arc.
 
-> **Daily spine note — one new line, no new practice.** From this module on, today's Feelings Form row gains one line item: *"One incomplete communication I am carrying: ___ (or: none)."* Ten seconds inside the same morning sit. It makes the energetic debt visible while it is still small. You are not obliged to act on the line; you are obliged to write it. Spec: [Daily Practice Spine](../Practice/Daily%20Practice%20Spine.md) · [Feelings Form](../Practice/Feelings%20Form.md).
+> **Daily spine note — one new line, no new practice.** From this module on, today's Feelings Form row gains one line item: *"One incomplete communication I am carrying: ___ (or: none)."* Ten seconds inside the same morning sit. It makes the energetic debt visible while it is still small. You are not obliged to act on the line; you are obliged to write it. Spec: [Daily Practice Spine](../../courses/maps-and-processes-from-expand-the-box/Practice/Daily%20Practice%20Spine.md) · [Feelings Form](../../courses/maps-and-processes-from-expand-the-box/Practice/Feelings%20Form.md).
 
 **Common misunderstandings about completion loops and energetic debt.**
 
@@ -287,7 +287,7 @@ If feeling arises during the audio (especially with a voice message from someone
 
 > **Variation C: completion-loop solo prep (~10–15 min).** Run this when you are ready to set up the between-module experiment; it doubles as rehearsal for the real loop. Sit, Beep! Book open, center, ground, set a bubble. **Step 1: identify one small unfinished communication.** Scan the last month for 3 minutes and pick *one small* item, not the biggest: *I told my partner I'd think about the vacation thing and never came back.* Write it in one sentence: what was left unsaid or unconfirmed. **Step 2: locate the gap.** Walk the circuit. Where did the original break happen: intention, encoding, reception, decoding, or response? Write the gap(s) you can locate. **Step 3: name the roadblock you ran.** What did you do *instead of* the work that would have closed the loop? Ordered, advised, lectured, reassured, interrogated, distracted? The one you reach for first tells you something about your Box. **Step 4: draft the opener.** Write the actual sentence, then say it out loud once in your own voice: small, low-key, non-dramatic. *"Small thing from [time] I want to circle back on. Two minutes. Nothing dramatic."* Then the unfinished piece said cleanly, then *"Can you tell me what landed for you?"* **Step 5: name the close.** Write and say, out loud, the actual sentence that closes the loop: *"Are we complete on this?"* Most people have almost never said it; it will feel formal. That is the practice. **Step 6: pick the time.** Write a specific 48-hour window in which you will run the loop. Without the time on paper, the gremlin keeps the debt open indefinitely. Close the Beep! Book, stand, three breaths. The live loop happens in your actual life; that is the between-module experiment.
 
-The [Completion-Loop Builder](../Interactive%20Tools/Day%2008/completion-loop-builder.html) walks these six steps on screen and stores your draft locally if you prefer typing. Paper works exactly as well.
+The [Completion-Loop Builder](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2008/completion-loop-builder.html) walks these six steps on screen and stores your draft locally if you prefer typing. Paper works exactly as well.
 
 ---
 
@@ -355,7 +355,7 @@ Write it on a fresh Beep! Book page in the Module 4 format before you run it:
 
 **Callback rep (Module 3 instrument).** Sixty seconds before you initiate the loop: center, drop the grounding cord, set the bubble. The loop is spoken from there.
 
-> **If raising unfinished business could be unsafe where you live** (a controlling partner, a household where naming things has consequences: the intake Screen 4 situation), do not run the live loop at home. Use the low-stakes variant for this experiment: the variant column in the [Experiment Bank](../Facilitator%20Resources/Experiment%20Bank.md) lists safe-context versions (a colleague, a friend, a shop interaction). Same rep, different room. Nobody needs to know which version you ran.
+> **If raising unfinished business could be unsafe where you live** (a controlling partner, a household where naming things has consequences: the intake Screen 4 situation), do not run the live loop at home. Use the low-stakes variant for this experiment: the variant column in the [Experiment Bank](../../courses/maps-and-processes-from-expand-the-box/Resources/Experiment%20Bank.md) lists safe-context versions (a colleague, a friend, a shop interaction). Same rep, different room. Nobody needs to know which version you ran.
 
 Run it one at a time; this is your only live experiment this cycle. Capture within ten minutes of the loop closing: 3–4 sentences in the Beep! Book. If the loop did not close (they deflected, you froze, the moment never came), that is a Beep!, and Beeps go in the book with a Shift! line under them. A failed experiment captured cleanly is the loop working.
 
@@ -395,7 +395,7 @@ This course is not therapy. The partner exchange is structured practice, not cou
 
 Module 9 is a High module: ego states, the Gremlin, the Demon locator. Between this module and that one, the course schedules **one deliberate rest day**. Not a catch-up day. A day with nothing due: the morning sit happens (the spine never pauses), and nothing else is asked of you.
 
-Open the printable schedule and tracker you set up in [Module 0](Day%2000%20-%20Start%20Here%20and%20Getting%20Your%20Container.md) and mark the rest day on it now, with a date, before you close this module. The back half of this course climbs; the rest day is part of the route, not a detour from it. If your week collapses and the rest day vanishes, that fact goes in the Beep! Book, and the day gets rescheduled rather than skipped.
+Open the printable schedule and tracker you set up in [Module 0](../../courses/maps-and-processes-from-expand-the-box/Course/module-00.html) and mark the rest day on it now, with a date, before you close this module. The back half of this course climbs; the rest day is part of the route, not a detour from it. If your week collapses and the rest day vanishes, that fact goes in the Beep! Book, and the day gets rescheduled rather than skipped.
 
 ---
 
@@ -429,9 +429,9 @@ One line each, no more:
 
 ## Close the loop (5 minutes)
 
-1. **Self-check, three-word scale** (not yet · starting · landed in my body; the scale from the [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md)): *I can listen to someone without fixing, advising, or planning my reply, and I can close a conversation cleanly instead of leaving it open and leaking.* Say your rating out loud. No score, no log, just the honest word.
-2. **My Map Book entry.** Add one page to [My Map Book](../Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week. Two sentences is enough.
-3. **Re-entry line.** If life swallows the next days and the course goes quiet, come back through [Coming Back](../Practice/Coming%20Back.md). A gap handled cleanly is a rep, not a debt.
+1. **Self-check, three-word scale** (not yet · starting · landed in my body; the scale from the [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md)): *I can listen to someone without fixing, advising, or planning my reply, and I can close a conversation cleanly instead of leaving it open and leaking.* Say your rating out loud. No score, no log, just the honest word.
+2. **My Map Book entry.** Add one page to [My Map Book](../../courses/maps-and-processes-from-expand-the-box/Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week. Two sentences is enough.
+3. **Re-entry line.** If life swallows the next days and the course goes quiet, come back through [Coming Back](../../courses/maps-and-processes-from-expand-the-box/Practice/Coming%20Back.md). A gap handled cleanly is a rep, not a debt.
 
 Rest day next. Then Module 9.
 

@@ -5,11 +5,11 @@
 | **Intensity** | Low |
 | **Sittings** | 3 (break points are marked in the module) |
 | **Partner check-in** | No (partner or witness must be active; you will exchange after the practice, and this module schedules **teach-back #1**) |
-| **Tools for this module** | Study the map: [M05 Liquid State](../Map%20Atlas/M05%20-%20Liquid%20State.html) · [M06 Five Bodies](../Map%20Atlas/M06%20-%20Five%20Bodies.html) · [M07 Center, Cord, Bubble, Cube](../Map%20Atlas/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.html) · [M46 Map of Matrix](../Map%20Atlas/M46%20-%20Map%20of%20Matrix.html) — Run the practice: [centering practice](../Interactive%20Tools/Day%2003/centering-practice.html) |
+| **Tools for this module** | Study the map: [M05 Liquid State](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M05%20-%20Liquid%20State.html) · [M06 Five Bodies](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M06%20-%20Five%20Bodies.html) · [M07 Center, Cord, Bubble, Cube](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.html) · [M46 Map of Matrix](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M46%20-%20Map%20of%20Matrix.html) — Run the practice: [centering practice](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2003/centering-practice.html) |
 
-**Daily spine:** Phase A — Beep! Book morning capture (3-5 min). See [Daily Practice Spine](../Practice/Daily%20Practice%20Spine.md).
+**Daily spine:** Phase A — Beep! Book morning capture (3-5 min). See [Daily Practice Spine](../../courses/maps-and-processes-from-expand-the-box/Practice/Daily%20Practice%20Spine.md).
 
-**Videos:** The written module is complete on its own. Videos are optional enrichment; see the [Video Manifest](../Facilitator%20Resources/Video%20Manifest.md).
+**Videos:** The written module is complete on its own. Videos are optional enrichment; see the [Video Manifest](../../courses/maps-and-processes-from-expand-the-box/Resources/Video%20Manifest.md).
 
 ---
 
@@ -61,7 +61,7 @@ By the end of this module you will:
 
 | Step | Time | What you do |
 |---|---|---|
-| 0 | 5 min | Run Script 2 (5 min centering) from the [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module. |
+| 0 | 5 min | Run Script 2 (5 min centering) from the [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module. |
 | 1 | 10 min | Recall warm-up (above), read this header, scan the module |
 | 2 | 40 min | Read teaching notes part one: liquid state and the five bodies |
 | 3 | 30 min | Read teaching notes part two: center, cord, bubble, cube |
@@ -83,7 +83,7 @@ Honest total: about two and three-quarter hours of seated work across three sitt
 
 ![Liquid State](../Maps/M05.png)
 
-*▶ [Study M05 in the Map Atlas →](../Map%20Atlas/M05%20-%20Liquid%20State.html)*
+*▶ [Study M05 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M05%20-%20Liquid%20State.html)*
 
 Study the map before reading on. Notice it does not draw a peak or a high. It draws a *condition*: solid thoughtware on one side, the same thoughtware temporarily workable on the other, and the holding context that decides which way it resolves. That shape, not any particular feeling, is the distinction.
 
@@ -119,7 +119,7 @@ A liquid state **ends one of two ways**: new thoughtware installs and the Box is
 
 ![Map of 5 Bodies](../Maps/M06.png)
 
-*▶ [Study M06 in the Map Atlas →](../Map%20Atlas/M06%20-%20Five%20Bodies.html)*
+*▶ [Study M06 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M06%20-%20Five%20Bodies.html)*
 
 Stop here and take the map in. Shape first, labels second: five bodies side by side, each with its own location, its own language, its own food, no one of them sitting above the others. It is an instrument panel, not a ladder. Read the image and the table together.
 
@@ -159,7 +159,7 @@ A distinction lives in **all five bodies.** Sour milk shows up in taste (physica
 
 ![Being Centered](../Maps/M07.png)
 
-*▶ [Study M07 in the Map Atlas →](../Map%20Atlas/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.html)*
+*▶ [Study M07 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.html)*
 
 Give the map a full minute before the words. It draws the centering distinction directly: your center as the seat of your power, authority, and real voice, and the spaceholder's clean *"no thanks, I don't want your center."* The grounding cord, bubble, and golden cube are not on this map; they live in the text and the practice script below, because the four are taught together as one set of equipment even though one image carries the first.
 
@@ -210,7 +210,7 @@ The four practices **compound**. They are clumsy and theatrical on the first pas
 
 ## Embodied practice (solo) — Centering, Grounding Cord, Bubble, Golden Cube
 
-A single sequence. ~15 minutes. Done alone in a room you will not be interrupted in. Sit upright or stand. You will need: a chair, water, a notebook, silence (no music, no phone). A guided browser version exists at [centering practice](../Interactive%20Tools/Day%2003/centering-practice.html); run the script from paper at least once before using the guided version, so the practice is yours and not the screen's.
+A single sequence. ~15 minutes. Done alone in a room you will not be interrupted in. Sit upright or stand. You will need: a chair, water, a notebook, silence (no music, no phone). A guided browser version exists at [centering practice](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2003/centering-practice.html); run the script from paper at least once before using the guided version, so the practice is yours and not the screen's.
 
 Read the script through once before doing it.
 
@@ -256,7 +256,7 @@ If you go up into analysis (*"am I doing this right? is the cube supposed to be 
 
 If you cannot find your center at all: keep looking. The Box has been occupying the location; it takes persistence to notice the underlying address.
 
-If you dissociate (float, watch yourself from outside, lose track of where you are): stop, run the universal grounding script ([ground.html](../Interactive%20Tools/ground.html)), end the practice for today. Voice-message your partner. Try again tomorrow with eyes open.
+If you dissociate (float, watch yourself from outside, lose track of where you are): stop, run the universal grounding script ([ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html)), end the practice for today. Voice-message your partner. Try again tomorrow with eyes open.
 
 > **Companion practice — Liquid-state recognition (~10 min).** Run this once, on its own, before or after the main sequence, ideally on a different sitting. It builds the felt reference for liquid state so that when *this course* produces one, you recognise it as the work rather than as malfunction. Sit upright. Three breaths, audible exhale. Bring to mind **one liquid-state moment from the past year**: not a peak, but a stretch of fifteen minutes or a day where your usual thoughtware felt different, categories did not hold, options appeared that had not been there. A hard conversation. A loss. A long walk. A previous training. Pick one and stay with it 30 seconds; do not analyse. Now scan the five bodies, naming what was happening in each *during* that moment, one sentence each: **intellectual** (confusion, categories blurring?) · **emotional** (what intensity, feelings mixing or arriving faster?) · **physical** (fatigue or restlessness, and where do you hold the memory?) · **energetic** (disoriented, larger or smaller than usual?) · **archetypal** (was something larger than your day in the room?). Then the diagnostic, one sentence: **was that liquid state held by a context, or did it run you?** Did anything name what was happening, supply distinctions, close the container, or did it dissipate and the prior Box reform in the same shape? Close with three breaths and water. The point is not insight; it is that you now own a felt reference for what liquid state is *in you*. Capture two lines in the Beep! Book.
 
@@ -268,7 +268,7 @@ If you dissociate (float, watch yourself from outside, lose track of where you a
 
 ### Building matrix — what the practice is actually constructing
 
-*▶ [Study M46 Map of Matrix in the Map Atlas →](../Map%20Atlas/M46%20-%20Map%20of%20Matrix.html)*
+*▶ [Study M46 Map of Matrix in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M46%20-%20Map%20of%20Matrix.html)*
 
 Open the Atlas page and give the map a full minute before the words. The drawing is simple: a circle, and inside one wedge of it, fine structure, many small cells where the rest of the circle is empty space. An arrow labels the fine structure *distinction*. An arc along the outside says *build matrix*.
 
@@ -288,9 +288,9 @@ This also names what the daily practices are *for*. The morning capture, Script 
 
 ### Script 3 becomes your standing daily practice — from today
 
-The centering sequence you just learned has a daily form: **Script 3, center + grounding cord + bubble, 10 minutes**, in the [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). From today, Script 3 is **the standing daily centering practice of this course**. Run it once a day if you can, and always before any High module.
+The centering sequence you just learned has a daily form: **Script 3, center + grounding cord + bubble, 10 minutes**, in the [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). From today, Script 3 is **the standing daily centering practice of this course**. Run it once a day if you can, and always before any High module.
 
-To be precise about how it fits, because the course holds a hard one-practice rule: the [Daily Practice Spine](../Practice/Daily%20Practice%20Spine.md) (the morning Beep! Book sit) stays the one daily spine, unchanged at 3 to 5 minutes. Script 3 is the spine's longer-form daily companion, the equipment-maintenance run, not a second spine and not a stack. On full days many learners run Script 3 and the spine sit back to back; on thin days the spine sit alone keeps the thread. Before Modules 5, 6, 7 and 9, Script 3 is not optional padding; it is the pre-flight check.
+To be precise about how it fits, because the course holds a hard one-practice rule: the [Daily Practice Spine](../../courses/maps-and-processes-from-expand-the-box/Practice/Daily%20Practice%20Spine.md) (the morning Beep! Book sit) stays the one daily spine, unchanged at 3 to 5 minutes. Script 3 is the spine's longer-form daily companion, the equipment-maintenance run, not a second spine and not a stack. On full days many learners run Script 3 and the spine sit back to back; on thin days the spine sit alone keeps the thread. Before Modules 5, 6, 7 and 9, Script 3 is not optional padding; it is the pre-flight check.
 
 ---
 
@@ -320,7 +320,7 @@ This is the first of three scheduled teach-backs in the course (the others come 
 
 **The shape.** One voice exchange or a 20-minute call, before you open Module 4. You teach your partner **two maps from Modules 1–3**, your choice (the chain, the levels, the Box, liquid state, the five bodies, or the equipment), from memory, two or three minutes each, as if they had never heard of them. Your partner does not correct or quiz you; they witness, then tell you which parts were alive and which parts sounded recited. Then swap roles.
 
-**Calibration, 10 minutes, after the teach-back:** open the Map Note card for each map you taught and read its "How to explain it verbally" paragraph once, after the attempt rather than before, so your own words come first. Both of you listen for what your version carried and what it dropped. The cards: [M01 The Chain](../Map%20Notes/M01%20-%20New%20Context%20%28the%20chain%29.md) · [M02 Thoughtware](../Map%20Notes/M02%20-%20Map%20of%20Thoughtware.md) · [M03 Thoughtmaps](../Map%20Notes/M03%20-%20Map%20of%20Thoughtmaps.md) · [M04 Anatomy of the Box](../Map%20Notes/M04%20-%20Anatomy%20of%20the%20Box.md) · [M05 Liquid State](../Map%20Notes/M05%20-%20Liquid%20State.md) · [M06 Five Bodies](../Map%20Notes/M06%20-%20Five%20Bodies.md) · [M07 Center, Cord, Bubble, Cube](../Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md).
+**Calibration, 10 minutes, after the teach-back:** open the Map Note card for each map you taught and read its "How to explain it verbally" paragraph once, after the attempt rather than before, so your own words come first. Both of you listen for what your version carried and what it dropped. The cards: [M01 The Chain](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M01%20-%20New%20Context%20%28the%20chain%29.md) · [M02 Thoughtware](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M02%20-%20Map%20of%20Thoughtware.md) · [M03 Thoughtmaps](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M03%20-%20Map%20of%20Thoughtmaps.md) · [M04 Anatomy of the Box](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M04%20-%20Anatomy%20of%20the%20Box.md) · [M05 Liquid State](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M05%20-%20Liquid%20State.md) · [M06 Five Bodies](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M06%20-%20Five%20Bodies.md) · [M07 Center, Cord, Bubble, Cube](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md).
 
 Solo path: teach the two maps out loud to your voice recorder, listen back the next day, and write one Beep! line per map: *where the words ran out.* The recorder is a thinner witness than a person; it is still a witness.
 
@@ -361,9 +361,9 @@ Module 3 is **Low intensity**. The cognitive content lands easily; the energetic
 - **The "I can't feel anything" reaction.** Some learners report nothing: no center, no cord, no bubble. Not failure, and not a pass to skip ahead either. The equipment is load-bearing for Modules 5 and 6, and the perceptual interface comes online through repetition, not insistence. So the move is specific: run the sequence once a day (this is one reason Script 3 starts today), and if there is still no felt signal by Module 5's readiness check, say so to your partner and the CM *before* opening Module 5, and stretch your cadence rather than walking into feelings work without the equipment you can locate. Most learners get their first clear signal between the fourth and the eighth daily pass.
 - **Old practices interfering.** Learners with meditation, yoga, or somatic-therapy background sometimes find their existing practices want to take over: adding chakras, opening crowns, channelling, breath patterns. Notice the substitution. For the next 30 days, run the PM sequence as written, in PM terms. Distinctions only land cleanly if you don't translate them into vocabulary from elsewhere on the way in.
 
-The universal grounding script applies as always ([ground.html](../Interactive%20Tools/ground.html), Script 1 of the [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md)). If you notice you are floating, dissociating, or shutting down: stop, ground, decide.
+The universal grounding script applies as always ([ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html), Script 1 of the [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md)). If you notice you are floating, dissociating, or shutting down: stop, ground, decide.
 
-This course is not therapy. The energetic-body practices are not a treatment for anything. If today's material brings up something larger than the course is built to hold, use the [Referral List](../Facilitator%20Resources/Referral%20List.md).
+This course is not therapy. The energetic-body practices are not a treatment for anything. If today's material brings up something larger than the course is built to hold, use the [Referral List](../../courses/maps-and-processes-from-expand-the-box/Resources/Referral%20List.md).
 
 ---
 
@@ -403,11 +403,11 @@ One line each, no more (solo or witness path: same lines, into the Beep! Book):
 
 ## Close the loop (5 minutes)
 
-On the three-word scale from the [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md) (*not yet / starting / landed in my body*), rate yourself on two statements, honest in the direction of "not yet": *"I can declare center, cord, and bubble and hold them for three breaths"* and *"I can say what matrix is and name one rep this week that built some."* A *not yet* on the first one means one more daily pass of Script 3 before Module 4, and that is the whole prescription.
+On the three-word scale from the [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md) (*not yet / starting / landed in my body*), rate yourself on two statements, honest in the direction of "not yet": *"I can declare center, cord, and bubble and hold them for three breaths"* and *"I can say what matrix is and name one rep this week that built some."* A *not yet* on the first one means one more daily pass of Script 3 before Module 4, and that is the whole prescription.
 
-Add today's one-distinction entry to [My Map Book](../Practice/My%20Map%20Book.md): one distinction in your own words, one lived example.
+Add today's one-distinction entry to [My Map Book](../../courses/maps-and-processes-from-expand-the-box/Practice/My%20Map%20Book.md): one distinction in your own words, one lived example.
 
-If the course thread drops here, pick it up again through [Coming Back](../Practice/Coming%20Back.md). The equipment keeps; the cord does not retract just because you were away.
+If the course thread drops here, pick it up again through [Coming Back](../../courses/maps-and-processes-from-expand-the-box/Practice/Coming%20Back.md). The equipment keeps; the cord does not retract just because you were away.
 
 ---
 

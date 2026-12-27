@@ -4,12 +4,12 @@
 |---|---|
 | **Intensity** | **LOW** (closure sensitivity: watch for inflation and deflation, named in the safety callouts). Partner check-in recommended before starting; debrief after. Partner reachability required within 24 hours for the closing-declaration exchange. |
 | **Sittings** | 3 (break points marked in the text) |
-| **Tools for this module** | Study the map: [M20 · Map of Possibility](../Map%20Atlas/M20%20-%20Map%20of%20Possibility.html) · [M21 · Bright & Shadow Principles](../Map%20Atlas/M21%20-%20Bright%20Principles%20and%20Shadow%20Principles.html) · [M22 · Is-Glue](../Map%20Atlas/M22%20-%20Is-Glue%20and%20Is-Glue%20Dissolver.html) · [M23 · Three Powers](../Map%20Atlas/M23%20-%20Three%20Powers%20%28Choose%2C%20Ask%20Dangerous%20Questions%2C%20Declare%29.html) · [M44 · Linear and Nonlinear](../Map%20Atlas/M44%20-%20Linear%20and%20Nonlinear.html) · [M46 · Map of Matrix](../Map%20Atlas/M46%20-%20Map%20of%20Matrix.html) · Run the practice: [Declaration Composer](../Interactive%20Tools/Day%2010/declaration-composer.html) |
-| **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../Facilitator%20Resources/Video%20Manifest.md). This module's material is distilled from the Sparks and the Map of Possibility handouts; per-Spark citations appear where a distinction can be traced to its source. |
+| **Tools for this module** | Study the map: [M20 · Map of Possibility](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M20%20-%20Map%20of%20Possibility.html) · [M21 · Bright & Shadow Principles](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M21%20-%20Bright%20Principles%20and%20Shadow%20Principles.html) · [M22 · Is-Glue](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M22%20-%20Is-Glue%20and%20Is-Glue%20Dissolver.html) · [M23 · Three Powers](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M23%20-%20Three%20Powers%20%28Choose%2C%20Ask%20Dangerous%20Questions%2C%20Declare%29.html) · [M44 · Linear and Nonlinear](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M44%20-%20Linear%20and%20Nonlinear.html) · [M46 · Map of Matrix](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M46%20-%20Map%20of%20Matrix.html) · Run the practice: [Declaration Composer](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2010/declaration-composer.html) |
+| **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../../courses/maps-and-processes-from-expand-the-box/Resources/Video%20Manifest.md). This module's material is distilled from the Sparks and the Map of Possibility handouts; per-Spark citations appear where a distinction can be traced to its source. |
 
-**Daily spine:** Phase B — morning sit: Beep! Book + Feelings Form bar reading (8-10 min). See [Daily Practice Spine](../Practice/Daily%20Practice%20Spine.md).
+**Daily spine:** Phase B — morning sit: Beep! Book + Feelings Form bar reading (8-10 min). See [Daily Practice Spine](../../courses/maps-and-processes-from-expand-the-box/Practice/Daily%20Practice%20Spine.md).
 
-> **Grounding (60 seconds).** Script 1 in [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md), also standing alone at [ground.html](../Interactive%20Tools/ground.html).
+> **Grounding (60 seconds).** Script 1 in [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md), also standing alone at [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html).
 
 ---
 
@@ -23,7 +23,7 @@ Free recall on Module 9. No notes, no peeking.
 
 ## Step 0 — center (5 minutes)
 
-Run Script 2 (5 min centering) from [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module.
+Run Script 2 (5 min centering) from [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module.
 
 **Sitting 1 of 3 starts here.**
 
@@ -94,7 +94,7 @@ Spread the module across two or three days. The reading is denser than it looks;
 
 ![Map of Possibility](../Maps/M20.png)
 
-*▶ [Study M20 in the Map Atlas →](../Map%20Atlas/M20%20-%20Map%20of%20Possibility.html)*
+*▶ [Study M20 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M20%20-%20Map%20of%20Possibility.html)*
 
 Study the map before reading on. Notice its shape: the long line of *what is*, and a bounded space opening off it, empty until someone steps in. That space, not the line, is the country this module is about.
 
@@ -128,7 +128,7 @@ Most people visit this room a few times a year, accidentally, and call those vis
 
 ![Linear and Nonlinear](../Maps/M44.png)
 
-*▶ [Study M44 in the Map Atlas →](../Map%20Atlas/M44%20-%20Linear%20and%20Nonlinear.html)*
+*▶ [Study M44 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M44%20-%20Linear%20and%20Nonlinear.html)*
 
 Give the map a full minute before the words. Two kinds of possibility, and they are not two sizes of the same thing. **Linear possibility** extends what already exists: more clients, a better apartment, a clearer version of the conversation you already have. It is reachable by ordinary steps from the current context, and most planning, goal-setting and self-improvement operates entirely inside it. **Nonlinear possibility** is not reachable by extension at all. It becomes available only when the context itself changes: a declaration, a dangerous question, a context shift that makes a different set of next actions visible. From inside the old context, nonlinear possibility looks like nothing, which is exactly why the Box never objects to it in advance. Linear gets you a better seat in the room you are in. Nonlinear changes which room exists. Neither is superior in every domain (renewing your passport is a linear job; do not declare at it), but every result you have already concluded is impossible lives, if it lives anywhere, on the nonlinear side. The vocabulary matters because the two require different equipment: linear possibility needs a plan; nonlinear possibility needs the three keys and a speech act.
 
@@ -141,7 +141,7 @@ Give the map a full minute before the words. Two kinds of possibility, and they 
 
 *(M21 has no dedicated map image. The two closest maps in the course are the Map of Matrix (M46, embedded below) and the Map of 3 Games (M47, taught in Module 7) — adjacent, not dedicated. The interactive card carries the full distinction.)*
 
-*▶ [Study M21 in the Map Atlas →](../Map%20Atlas/M21%20-%20Bright%20Principles%20and%20Shadow%20Principles.html)*
+*▶ [Study M21 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M21%20-%20Bright%20Principles%20and%20Shadow%20Principles.html)*
 
 Every action you take is **sourced** from some principle. You do not act from "your values" in the soft modern sense; you act from a principle that, for the duration of the action, has hold of you. There is no neutral action. The principle in the driver's seat determines what the action *is*, regardless of its content. Two parents can both say "go to bed," one sourced from presence, one from control: same words, different acts, different rooms afterward. PM distinguishes two classes of principles, and the classes are named by what their sourcing *generates*, not by moral grade.
 
@@ -169,7 +169,7 @@ Two things to be precise about. **Shadow is not "bad" in the moralistic sense.**
 
 ![Map of Matrix](../Maps/M46.png)
 
-*▶ [Study M46 in the Map Atlas →](../Map%20Atlas/M46%20-%20Map%20of%20Matrix.html)*
+*▶ [Study M46 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M46%20-%20Map%20of%20Matrix.html)*
 
 Before the prose: the image. Notice what is drawn, and what is not. The course has used the word *matrix* in passing since Module 2; here is its one definition, the same one everywhere in this course. **Your matrix is the energetic structure you build, through practice, that determines how much consciousness you can hold.** Distinctions, feelings at higher intensity, responsibility at larger scale: each requires matrix to hold it. Matrix is built through conscious practice: reps, feelings work, holding attention, taking on responsibility slightly beyond current capacity. It is not built by insight, reading, or intention. Thoughtware upgrades install onto matrix; without enough matrix, an upgrade has nowhere to live. This is why the course runs on experiments and a daily sit instead of on explanations: every rep you have logged since Module 0 has been matrix construction, whether or not it felt like progress that day.
 
@@ -193,7 +193,7 @@ That brings the two cultures into focus, and this teaching ships as prose by des
 
 ![Is-Glue](../Maps/M22.png)
 
-*▶ [Study M22 in the Map Atlas →](../Map%20Atlas/M22%20-%20Is-Glue%20and%20Is-Glue%20Dissolver.html)*
+*▶ [Study M22 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M22%20-%20Is-Glue%20and%20Is-Glue%20Dissolver.html)*
 
 Look at the map until you could redraw it with your eyes closed. Then continue. The "to be" weld on one side, the dissolver swap on the other. The weld closes a room; the swap reopens it without throwing the perception away.
 
@@ -227,7 +227,7 @@ This is the language layer that has been running underneath every Box catch sinc
 
 ![Map of 3 Powers](../Maps/M23.png)
 
-*▶ [Study M23 in the Map Atlas →](../Map%20Atlas/M23%20-%20Three%20Powers%20%28Choose%2C%20Ask%20Dangerous%20Questions%2C%20Declare%29.html)*
+*▶ [Study M23 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M23%20-%20Three%20Powers%20%28Choose%2C%20Ask%20Dangerous%20Questions%2C%20Declare%29.html)*
 
 Three stances drawn in sequence, not in parallel: Choosing, Asking Dangerous Questions, Declaring. The Map of Possibility named where you are standing; bright and shadow named what is sourcing you; the Three Powers are the moves you can make from there.
 
@@ -258,7 +258,7 @@ Declarations only hold when sourced from bright principles. A declaration source
 
 ## Embodied practice (solo) — The declaration
 
-This is the analog of the closing declaration in a live ETB, where each participant stands in the circle and names, out loud, what they are taking forward. Async, you do it for yourself first, then to your partner. The [Declaration Composer](../Interactive%20Tools/Day%2010/declaration-composer.html) can help you draft and check the three sentences before you stand up; the standing up is not optional.
+This is the analog of the closing declaration in a live ETB, where each participant stands in the circle and names, out loud, what they are taking forward. Async, you do it for yourself first, then to your partner. The [Declaration Composer](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2010/declaration-composer.html) can help you draft and check the three sentences before you stand up; the standing up is not optional.
 
 It takes ~20 minutes. Find a place where you will not be interrupted. Read the script through once, then do it.
 
@@ -284,7 +284,7 @@ It takes ~20 minutes. Find a place where you will not be interrupted. Read the s
 
 If you cannot honestly make any of the three right now, that is also information. Write what would be true today, even if small. Smallness is calibration, not failure.
 
-> **A declaration can be a public act — check your room first.** If you live or work inside a situation where being heard declaring change could be unsafe (the intake Screen 4 situation: a controlling partner, a monitored household), run the practice where you are genuinely alone, keep the paper somewhere private or use the tool's local-only draft, and pick the low-stakes variant of the declaration experiment from the variant column in the [Experiment Bank](../Facilitator%20Resources/Experiment%20Bank.md). The declaration is no less real for being quiet.
+> **A declaration can be a public act — check your room first.** If you live or work inside a situation where being heard declaring change could be unsafe (the intake Screen 4 situation: a controlling partner, a monitored household), run the practice where you are genuinely alone, keep the paper somewhere private or use the tool's local-only draft, and pick the low-stakes variant of the declaration experiment from the variant column in the [Experiment Bank](../../courses/maps-and-processes-from-expand-the-box/Resources/Experiment%20Bank.md). The declaration is no less real for being quiet.
 
 > **Variation B: the three-power sequence (~12 min).** If you want to drill all three powers in the body before you declare, run this instead of or before the declaration script. Find a stretch of floor with three distinct standing spots about a step apart; mark each with a coin or post-it. Bring to mind one situation where you experience yourself as chosen-by: a repeated argument, a stuck pattern at work, a commitment you keep half-breaking. **Spot one, Choosing:** step on, name your most recent *move* in one sentence (the move you made, not the situation), then say *"I am the one who chose this."* Let the Box object, then say it again, as fact, not guilt; stay until it stops being a sentence and becomes a stance. **Spot two, Asking Dangerous Questions:** step on, and from that stance ask one dangerous question out loud (*what am I pretending not to know? what would I have to be willing to feel to choose differently? what is the cost of continuing?*), then stand silent sixty seconds; if the body recoils, you asked a real one. **Spot three, Declaring:** before you declare, check the source: *what principle is sourcing me?* If it is fear, control, or righteousness: wait, drop, breathe, and find a bright principle you can honestly source from; if you cannot find one, do not declare. Once the source is bright, declare one sentence sized to your actual life, and soften it until the body holds it. Step off, sit, and write three lines in the Beep! Book: the choice I owned · the dangerous question I asked · the declaration I made. The point is not to fix the situation today; it is to have walked the three powers in sequence, in your body, so the stance is available when your actual life asks for it.
 
@@ -329,7 +329,7 @@ One rep before Module 11, in your actual life. Write it on a fresh Beep! Book pa
 
 **Callback rep (Module 9 instrument).** In the ten seconds before you declare, ask: *which ego state is about to speak?* Declare only from Adult. If you find Critical Parent or Gremlin at the microphone, wait, re-center, and let the Adult say it.
 
-The Screen-4 note above applies here with full force: if a declaration would be heard by someone who punishes change, use the variant column in the [Experiment Bank](../Facilitator%20Resources/Experiment%20Bank.md) and run the rep in a safe room. Capture within ten minutes, 2–3 sentences, in the Beep! Book. A declaration that collapsed by morning is a Beep! with a Shift! line, and one of the best data points this course can give you.
+The Screen-4 note above applies here with full force: if a declaration would be heard by someone who punishes change, use the variant column in the [Experiment Bank](../../courses/maps-and-processes-from-expand-the-box/Resources/Experiment%20Bank.md) and run the rep in a safe room. Capture within ten minutes, 2–3 sentences, in the Beep! Book. A declaration that collapsed by morning is a Beep! with a Shift! line, and one of the best data points this course can give you.
 
 ---
 
@@ -344,7 +344,7 @@ These pull the whole course together, not just Module 10. Journal at your own pa
 5. **The Low Drama you are now aware of.** Name one Low Drama you can now see yourself playing that you could not see 30 days ago. What does it cost? What would it cost to stop?
 6. **The declaration that scared you.** Of the three declarations from the embodied practice, which was hardest to say out loud? Why? What is on the other side of saying it cleanly?
 7. **What you do not yet know.** Name one thing you came to the course thinking you would find an answer to, and did not. The unanswered question is often the doorway to whatever comes next.
-8. **The trend line (the third scheduled row re-read).** Open your [Feelings Form](../Practice/Feelings%20Form.md) and read every row since Module 5, in order. Did the Numbness Bar move? Which feeling opened, which stayed shut, what raises the bars? Thirty rows are evidence no insight can substitute for. Write what the trend says, one line.
+8. **The trend line (the third scheduled row re-read).** Open your [Feelings Form](../../courses/maps-and-processes-from-expand-the-box/Practice/Feelings%20Form.md) and read every row since Module 5, in order. Did the Numbness Bar move? Which feeling opened, which stayed shut, what raises the bars? Thirty rows are evidence no insight can substitute for. Write what the trend says, one line.
 
 ---
 
@@ -355,7 +355,7 @@ Module 10 is Low intensity with a specific shape: most learners report it as gro
 - **Inflation.** A part of the Box, or the gremlin, can hijack the closing declaration into grandiosity. *"I am transformed. I am a Possibility Manager now. I have transcended my conditioning."* If your body recognizes the voice (too big, too clean, too triumphant), pause. A declaration sized to your actual life feels grounded and slightly humble; one sourced from inflation feels rehearsed. Inflation is the Box claiming victory over itself. (It is also is-glue in its loudest costume: "I AM transformed" welds a permanent identity onto a single good day. Dissolve it and re-speak what is actually true.) Soften until it matches what is true in your body.
 - **Deflation.** The opposite. *"Nothing actually changed. I am the same person. The course was a nice idea."* Also the Box, same Box, different costume, minimizing the work. Do not argue with the voice. Acknowledge it. Then make a small, specific declaration anyway, sized to the smallest piece of new ground you can honestly claim. Tiny is fine. Tiny is real. Real declarations compound; pretend ones do not.
 
-The universal grounding script applies (Script 1, [ground.html](../Interactive%20Tools/ground.html)). If you notice you are floating, dissociating or shutting down: stop, ground, decide.
+The universal grounding script applies (Script 1, [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html)). If you notice you are floating, dissociating or shutting down: stop, ground, decide.
 
 This course is not therapy and is not a substitute for therapy. If material from the cohort is still in process, the closing-declaration exchange is not the place to resolve it; the referral pathway is, and Module 11's continuation paths name where ongoing held work lives.
 
@@ -363,7 +363,7 @@ This course is not therapy and is not a substitute for therapy. If material from
 
 ## Hand-off to Module 11
 
-The teaching arc of this course ends on this page. What does not end here: the daily sit, the partnership, and the question of what holds your practice once the course stops asking for it. All of that is Module 11's single job: the 90-day container, the My Map Book exchange, the Possibility Team and the other continuation paths, and a clean, held way to stop if stopping is your honest next move. Go there within a few days, while the declaration is still warm. [Module 11 — Continuation, 90-Day Container and Possibility Team](Day%2011%20-%20Continuation%2C%2090-Day%20Container%20and%20Possibility%20Team.md).
+The teaching arc of this course ends on this page. What does not end here: the daily sit, the partnership, and the question of what holds your practice once the course stops asking for it. All of that is Module 11's single job: the 90-day container, the My Map Book exchange, the Possibility Team and the other continuation paths, and a clean, held way to stop if stopping is your honest next move. Go there within a few days, while the declaration is still warm. [Module 11 — Continuation, 90-Day Container and Possibility Team](../../courses/maps-and-processes-from-expand-the-box/Course/module-11.html).
 
 ---
 
@@ -399,9 +399,9 @@ One line each, no more:
 
 ## Close the loop (5 minutes)
 
-1. **Self-check, three-word scale** (not yet · starting · landed in my body; the scale from the [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md)): *I can declare something and stand on it (rather than wish or intend it), and I can tell when I'm sourcing from a bright principle versus from fear.* Say your rating out loud. While you have the instrument open: this is also the moment to re-rate all eleven Part 1 statements, fresh, without looking at your enrollment answers. The delta is yours to read.
-2. **My Map Book entry.** Add one page to [My Map Book](../Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example. Then check the book is current for all ten modules; Module 11 asks you to exchange it with your partner as your completion artifact.
-3. **Re-entry line.** If the gap between declaration and continuation stretches longer than planned, come back through [Coming Back](../Practice/Coming%20Back.md). The declaration does not expire.
+1. **Self-check, three-word scale** (not yet · starting · landed in my body; the scale from the [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md)): *I can declare something and stand on it (rather than wish or intend it), and I can tell when I'm sourcing from a bright principle versus from fear.* Say your rating out loud. While you have the instrument open: this is also the moment to re-rate all eleven Part 1 statements, fresh, without looking at your enrollment answers. The delta is yours to read.
+2. **My Map Book entry.** Add one page to [My Map Book](../../courses/maps-and-processes-from-expand-the-box/Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example. Then check the book is current for all ten modules; Module 11 asks you to exchange it with your partner as your completion artifact.
+3. **Re-entry line.** If the gap between declaration and continuation stretches longer than planned, come back through [Coming Back](../../courses/maps-and-processes-from-expand-the-box/Practice/Coming%20Back.md). The declaration does not expire.
 
 Module 11 is short, Low intensity, and it is where the next 90 days get a structure. Take it within the week.
 

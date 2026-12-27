@@ -4,14 +4,14 @@
 |---|---|
 | **Intensity** | **HIGH.** Partner check-in required before starting; no override. See the consent check below, and the unlock checklist in the [Glossary](../../courses/maps-and-processes-from-expand-the-box/Resources/Glossary%20of%20PM%20Distinctions.md). |
 | **Sittings** | 3 (break points marked in the text) |
-| **Tools for this module** | Study the map: [M33 · Feelings vs Emotions](../Map%20Atlas/M33%20-%20Feelings%20vs%20Emotions.html) · [M08 · Old Map of Feelings](../Map%20Atlas/M08%20-%20Old%20Map%20of%20Feelings.html) · [M09 · Numbness Bar](../Map%20Atlas/M09%20-%20Numbness%20Bar.html) · [M10 · New Map of Feelings](../Map%20Atlas/M10%20-%20New%20Map%20of%20Feelings.html) · [M35 · Map of Feelings Sensations](../Map%20Atlas/M35%20-%20Map%20of%20Feelings%20Sensations.html) · [M37 · Fear Capacity Feelings Form](../Map%20Atlas/M37%20-%20Fear%20Capacity%20Feelings%20Form.html) · Run the practice: [Feeling Locator](../Interactive%20Tools/Day%2005/feeling-locator.html) |
-| **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../Facilitator%20Resources/Video%20Manifest.md). |
+| **Tools for this module** | Study the map: [M33 · Feelings vs Emotions](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M33%20-%20Feelings%20vs%20Emotions.html) · [M08 · Old Map of Feelings](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M08%20-%20Old%20Map%20of%20Feelings.html) · [M09 · Numbness Bar](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M09%20-%20Numbness%20Bar.html) · [M10 · New Map of Feelings](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M10%20-%20New%20Map%20of%20Feelings.html) · [M35 · Map of Feelings Sensations](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M35%20-%20Map%20of%20Feelings%20Sensations.html) · [M37 · Fear Capacity Feelings Form](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M37%20-%20Fear%20Capacity%20Feelings%20Form.html) · Run the practice: [Feeling Locator](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2005/feeling-locator.html) |
+| **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../../courses/maps-and-processes-from-expand-the-box/Resources/Video%20Manifest.md). |
 
-**Daily spine:** Phase B — morning sit: Beep! Book + Feelings Form bar reading (8-10 min). See [Daily Practice Spine](../Practice/Daily%20Practice%20Spine.md).
+**Daily spine:** Phase B — morning sit: Beep! Book + Feelings Form bar reading (8-10 min). See [Daily Practice Spine](../../courses/maps-and-processes-from-expand-the-box/Practice/Daily%20Practice%20Spine.md).
 
 Phase B starts with this module. The bar reading named in that line does not exist for you yet; the module installs it below, and from tomorrow morning it is part of your sit.
 
-> **Grounding.** Script 1 (the 60-second universal script) is in [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). The gated practice tool for this module carries a **GROUND NOW** button, and the script stands alone at [ground.html](../Interactive%20Tools/ground.html). Know both routes before you start. You will likely use one of them inside this module.
+> **Grounding.** Script 1 (the 60-second universal script) is in [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). The gated practice tool for this module carries a **GROUND NOW** button, and the script stands alone at [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html). Know both routes before you start. You will likely use one of them inside this module.
 
 ---
 
@@ -23,7 +23,7 @@ Phase B starts with this module. The bar reading named in that line does not exi
 > - My partner is reachable today and tomorrow.
 > - I have at least 90 uninterrupted minutes ahead of me for Sitting 1.
 > - I am not in acute crisis or under the influence right now.
-> - I know how to ground, and I know where the GROUND NOW button and [ground.html](../Interactive%20Tools/ground.html) are.
+> - I know how to ground, and I know where the GROUND NOW button and [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html) are.
 > - I know how to reach the CM if I need to.
 > - **The mid-course re-screen:** nothing has changed since my intake that would change my screening answers (no new loss, rupture, substance pattern, or safety risk). If something has changed, I have messaged the CM instead of ticking this line.
 >
@@ -31,7 +31,7 @@ Phase B starts with this module. The bar reading named in that line does not exi
 >
 > **Reading this without a cohort or partner?** The teaching, the bar reading, and the Low/Medium-grade practices in this module are fine to run solo. Do not run the Emotional Healing Process (Module 6) or any Demon work (Module 9) without a live witness you have recruited on the Module 0 seven-line agreement. If anything surfaces that you cannot ground on your own, [findahelpline.com](https://findahelpline.com) lists crisis lines for every country.
 
-> **Readiness check (10 seconds).** Can you find your center, drop a grounding cord, and set a bubble on demand (Module 3)? This module asks you to stay present *while feelings move*, and that takes the equipment. If you can't yet, that is not failure: re-read [M07](../Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md) and do its practice first. (Full self-check: [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md), Part 2.)
+> **Readiness check (10 seconds).** Can you find your center, drop a grounding cord, and set a bubble on demand (Module 3)? This module asks you to stay present *while feelings move*, and that takes the equipment. If you can't yet, that is not failure: re-read [M07](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md) and do its practice first. (Full self-check: [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md), Part 2.)
 
 > **If your partner has gone quiet.** This module is partner-gated for a reason: you should not do it alone. But a silent partner must never strand you. If your partner has not responded and you want to proceed, **message your CM**. There is a real fallback (a witness partner, or a CM-held exchange) so you are accompanied. Do not run the High-intensity practice with no one on the other end, and do not let a non-responsive pairing stall you indefinitely. The fallback is yours to ask for.
 
@@ -49,7 +49,7 @@ This warm-up is generation, never answer-checking. Nobody scores it, including y
 
 ## Step 0 — center (5 minutes)
 
-Run Script 2 (5 min centering) from [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module.
+Run Script 2 (5 min centering) from [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module.
 
 **Sitting 1 of 3 starts here.**
 
@@ -61,7 +61,7 @@ To install the three distinctions the rest of the emotional-body work depends on
 
 Module 5 is not the module where you heal anything; Module 6 is. Module 5 is where you build the map you will be healing with. Without these distinctions, Module 6 looks like generic catharsis. With them, it looks like surgery: you know which tissue is feeling, which is emotion, which is story, and what each one is for.
 
-This module relies on the five-bodies work from Module 3. You will need to find your emotional body as distinct from your intellectual body. If that distinction is not yet living for you, pause and re-read [M06](../Map%20Notes/M06%20-%20Five%20Bodies.md) and [M07](../Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md) before continuing.
+This module relies on the five-bodies work from Module 3. You will need to find your emotional body as distinct from your intellectual body. If that distinction is not yet living for you, pause and re-read [M06](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M06%20-%20Five%20Bodies.md) and [M07](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md) before continuing.
 
 ---
 
@@ -73,7 +73,7 @@ This module relies on the five-bodies work from Module 3. You will need to find 
 - **The Old Map of Feelings.** Patriarchal-paradigm thoughtware: feelings sorted into "good" and "bad," three of four forbidden, maintained through numbness.
 - **Numbness Bar.** Threshold below which feelings do not register. Installed in childhood as protection. Lowers with practice.
 - **The four feelings as archetypal energies.** Anger, sadness, fear, joy as forces, not problems. Each has a body location, a purpose, an asked-for action, and a shadow form when stored.
-- **The Feelings Form.** The Per-Feeling Bar Reading kept as a standing daily record: one row per day, inside the morning sit, from this module to the end of the course and beyond. Spec: [Feelings Form](../Practice/Feelings%20Form.md).
+- **The Feelings Form.** The Per-Feeling Bar Reading kept as a standing daily record: one row per day, inside the morning sit, from this module to the end of the course and beyond. Spec: [Feelings Form](../../courses/maps-and-processes-from-expand-the-box/Practice/Feelings%20Form.md).
 
 ---
 
@@ -118,7 +118,7 @@ Spread the module across 3–4 days. The emotional body needs time to digest mat
 
 ![Feelings vs Emotions — Possibility Management map](../Maps/M33.png)
 
-*▶ [Study M33 in the Map Atlas →](../Map%20Atlas/M33%20-%20Feelings%20vs%20Emotions.html)*
+*▶ [Study M33 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M33%20-%20Feelings%20vs%20Emotions.html)*
 
 Study the map before reading on. Two panels, top and bottom, same four names in each: anger, sadness, fear, joy. The top panel says feelings originate in the present and last three to five minutes at most. The bottom panel says emotions originate in the past, last longer than five minutes, and arrive mixed. And each panel ends in a sentence that names what that class of experience is *for*: **feelings are for creating, in the now; emotions are for healing.** The whole module hangs on that split.
 
@@ -151,7 +151,7 @@ This is why the course will not let you treat feelings work as remedial therapy 
 
 ![Old Map of Feelings — Possibility Management map](../Maps/M08.png)
 
-*▶ [Study M08 in the Map Atlas →](../Map%20Atlas/M08%20-%20Old%20Map%20of%20Feelings.html)*
+*▶ [Study M08 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M08%20-%20Old%20Map%20of%20Feelings.html)*
 
 Stop here and take the map in. Shape first, labels second. Two columns, a good one and a bad one, with three of the four feelings dropped into "bad" and the fourth held under suspicion. That sort, not the contents, is the whole error.
 
@@ -193,7 +193,7 @@ You are not here to fight your Old Map. You are here to **see** it, to identify 
 
 ![Numbness Bar — Possibility Management map](../Maps/M09.png)
 
-*▶ [Study M09 in the Map Atlas →](../Map%20Atlas/M09%20-%20Numbness%20Bar.html)*
+*▶ [Study M09 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M09%20-%20Numbness%20Bar.html)*
 
 Give the map a full minute before the words. A single horizontal line drawn across the emotional body. Everything above it, you feel. Everything below it is still happening; you just don't perceive it. Hold that image while you read.
 
@@ -222,7 +222,7 @@ The bar drops over time. Not in one practice. Not in one module. Through repeate
 
 ### The Feelings Form — the reading becomes an instrument
 
-The Per-Feeling Bar Reading you just ran is not a one-off exercise. From tomorrow morning it is a standing daily instrument with a name: the **Feelings Form**. One row per day (four numbers, two checks, one line), filled inside the same morning sit as your Beep! Book capture, before the capture. This is Phase B of the [Daily Practice Spine](../Practice/Daily%20Practice%20Spine.md): the sit grows from 3–5 minutes to 8–10 and never becomes a second practice. The full instrument spec, including the printable form and the Mixed and Numb columns, is in [Feelings Form](../Practice/Feelings%20Form.md). Read it before tomorrow's sit; it takes five minutes.
+The Per-Feeling Bar Reading you just ran is not a one-off exercise. From tomorrow morning it is a standing daily instrument with a name: the **Feelings Form**. One row per day (four numbers, two checks, one line), filled inside the same morning sit as your Beep! Book capture, before the capture. This is Phase B of the [Daily Practice Spine](../../courses/maps-and-processes-from-expand-the-box/Practice/Daily%20Practice%20Spine.md): the sit grows from 3–5 minutes to 8–10 and never becomes a second practice. The full instrument spec, including the printable form and the Mixed and Numb columns, is in [Feelings Form](../../courses/maps-and-processes-from-expand-the-box/Practice/Feelings%20Form.md). Read it before tomorrow's sit; it takes five minutes.
 
 Log the row in the Beep! Book (one flat line: `12 May · A2 S5 F4 J6 · mixed: — · numb: joy`), or keep the printed Form clipped inside the book's back cover. One home for the record.
 
@@ -232,7 +232,7 @@ Why a form and not just a habit: **thirty rows are evidence.** One morning's row
 
 ![New Map of Feelings — Possibility Management map](../Maps/M10.png)
 
-*▶ [Study M10 in the Map Atlas →](../Map%20Atlas/M10%20-%20New%20Map%20of%20Feelings.html)*
+*▶ [Study M10 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M10%20-%20New%20Map%20of%20Feelings.html)*
 
 The map first. The text below assumes you have seen it. Four feelings, each with a body location, a purpose, an asked-for action, and a shadow form it takes when stored. No good column. No bad column. Just four tools and what each one is for. The table below is the same map in words; read the image and the table together.
 
@@ -262,7 +262,7 @@ Three notes on the new map:
 
 ![Map of Feelings Sensations — Possibility Management map](../Maps/M35.png)
 
-*▶ [Study M35 in the Map Atlas →](../Map%20Atlas/M35%20-%20Map%20of%20Feelings%20Sensations.html)*
+*▶ [Study M35 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M35%20-%20Map%20of%20Feelings%20Sensations.html)*
 
 Before the prose: the image. Notice what is drawn, and what is not. Four quadrants, one per feeling, and not a single abstraction in any of them. No "I felt disrespected." No "it triggered me." Heat. Racing heart. Lump in the throat. Cold belly. Tingling eyes. Shiver. Bright eyes. Pressing lips.
 
@@ -288,7 +288,7 @@ The course works the low end on purpose. Here, the rep is: notice the 5%. Lower 
 
 ![Fear Capacity Feelings Form — Possibility Management map](../Maps/M37.png)
 
-*▶ [Study M37 in the Map Atlas →](../Map%20Atlas/M37%20-%20Fear%20Capacity%20Feelings%20Form.html)*
+*▶ [Study M37 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M37%20-%20Fear%20Capacity%20Feelings%20Form.html)*
 
 One sentence, drawn large: *"I feel fear that I may not have enough capacity to initiate a project that fills me up with joy…"* That is a Feelings Form sentence, written out in full, and it shows the instrument doing its most precise job.
 
@@ -309,13 +309,13 @@ Use the form when a fear reading in your morning row is attached to something yo
 
 ## Embodied practice (solo) — Low-Intensity Feelings
 
-A single concrete practice. ~25 minutes. Done alone, in a room you will not be interrupted in. You will need: a chair, water, your Beep! Book, and a small object from your surroundings (a mug, a book, a photo, a piece of clothing — anything within arm's reach). The [Feeling Locator](../Interactive%20Tools/Day%2005/feeling-locator.html) walks the same practice on screen, with the consent gate and the GROUND NOW button; paper and this script work exactly as well.
+A single concrete practice. ~25 minutes. Done alone, in a room you will not be interrupted in. You will need: a chair, water, your Beep! Book, and a small object from your surroundings (a mug, a book, a photo, a piece of clothing — anything within arm's reach). The [Feeling Locator](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2005/feeling-locator.html) walks the same practice on screen, with the consent gate and the GROUND NOW button; paper and this script work exactly as well.
 
 Read the script through once before you do it.
 
 > **Script.**
 >
-> Sit. Both feet on the floor. Center, ground, drop a bubble (Module 3 practice — if it has fallen out of your body, re-read [M07](../Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md) first).
+> Sit. Both feet on the floor. Center, ground, drop a bubble (Module 3 practice — if it has fallen out of your body, re-read [M07](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md) first).
 >
 > Pick up the object. Hold it. Look at it.
 >
@@ -343,13 +343,13 @@ Read the script through once before you do it.
 
 If you find yourself in an emotion (a feeling about something years ago, with a story attached, lasting longer than five minutes): stop, ground, and note it in the Beep! Book. Do not try to process it. Module 6 is for the Emotional Healing Process. Today is for **registering**.
 
-If you find yourself dissociating (floating, watching from outside, unable to feel anything anywhere): stop, ground (Script 1 or [ground.html](../Interactive%20Tools/ground.html)), end the practice. Voice-message your partner that you stopped. This is not failure. Your system told you it was at limit.
+If you find yourself dissociating (floating, watching from outside, unable to feel anything anywhere): stop, ground (Script 1 or [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html)), end the practice. Voice-message your partner that you stopped. This is not failure. Your system told you it was at limit.
 
 ### Closing the practice day
 
 This is a High day. Close it deliberately:
 
-- **Now:** run **Script 5, the dissolution script (8 min)**, from [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md).
+- **Now:** run **Script 5, the dissolution script (8 min)**, from [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md).
 - **This evening:** run **Script 9, pre-sleep grounding (4 min)**, before bed. Feelings material likes to keep moving after lights-out; Script 9 hands it to sleep cleanly.
 
 > **Next morning — three questions (2 minutes, before the daily sit).**
@@ -425,14 +425,14 @@ Journal at your own pace. Longhand if you can.
 Module 5 is **High intensity**. Specific things that come up in this module, and what to do:
 
 - **Anger surfacing toward parents (living or dead).** Common. The Old Map work makes visible whose rules you have been carrying, and the anger that arrives is often decades old. **It is an emotion, not a feeling about the present.** Do not call your parents in the middle of the module. Do not write the letter today. Note it as an Emotional Healing Process candidate (Module 6) and voice-message your partner. Action, if any, comes after the processing.
-- **Sadness stuck in a loop: you start crying and the crying does not feel like a clean wave, it feels like falling.** Cue to **ground, then stop the module for today**. Sadness that moves cleanly comes in waves with arrival, peak, and dissipation in under 5 minutes. Sadness that loops with no exit is an emotion. Trying to "complete it" inside this module is the wrong container. Pause. Voice-message your partner. Re-enter tomorrow. (If the crying will not stop: Script 6 in the [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md) is built for exactly this.)
+- **Sadness stuck in a loop: you start crying and the crying does not feel like a clean wave, it feels like falling.** Cue to **ground, then stop the module for today**. Sadness that moves cleanly comes in waves with arrival, peak, and dissipation in under 5 minutes. Sadness that loops with no exit is an emotion. Trying to "complete it" inside this module is the wrong container. Pause. Voice-message your partner. Re-enter tomorrow. (If the crying will not stop: Script 6 in the [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md) is built for exactly this.)
 - **Fear of going crazy.** When the Numbness Bar drops a notch, some learners register so much new signal they conclude *something is wrong with me, this is too much*. The signal is not wrong. You are perceiving more of your emotional body than you have for years. Ground. Slow down. The flood feeling is the Box reacting to losing its numbness-based control, not evidence of damage.
-- **Urge to call your old therapist while flooded.** If you have one, calling them is not a problem. Be precise: *"I am doing a feelings-vs-emotions module. I think I hit an emotion. I am grounded. Can I check in?"* That gives them what they need. Do not start unprocessed emotional material with a brand-new therapist mid-module. If you do not have one and feel you need one, contact the CM for the [Referral List](../Facilitator%20Resources/Referral%20List.md).
+- **Urge to call your old therapist while flooded.** If you have one, calling them is not a problem. Be precise: *"I am doing a feelings-vs-emotions module. I think I hit an emotion. I am grounded. Can I check in?"* That gives them what they need. Do not start unprocessed emotional material with a brand-new therapist mid-module. If you do not have one and feel you need one, contact the CM for the [Referral List](../../courses/maps-and-processes-from-expand-the-box/Resources/Referral%20List.md).
 - **Wanting to drink, scroll, eat, work, or otherwise numb after the module.** Common. The Numbness Bar dropping is uncomfortable; the Box wants to re-install the bar by familiar means. Notice the urge. Voice-message your partner about it before acting. If you act anyway, name it as a numbing action in the Beep! Book — information for Module 6, not failure.
 
-The universal grounding script applies at all times: Script 1, the GROUND NOW button in the day tool, or [ground.html](../Interactive%20Tools/ground.html). If you notice you are dissociating, floating, or shutting down: stop, ground, decide. Close the practice day with Script 5, and the evening with Script 9, as wired above.
+The universal grounding script applies at all times: Script 1, the GROUND NOW button in the day tool, or [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html). If you notice you are dissociating, floating, or shutting down: stop, ground, decide. Close the practice day with Script 5, and the evening with Script 9, as wired above.
 
-This course is not therapy. The Emotional Healing Process (Module 6) is in scope. Trauma processing is not. If today's material brings up specific traumatic memory, use the [Referral List](../Facilitator%20Resources/Referral%20List.md) and bring a qualified clinician alongside.
+This course is not therapy. The Emotional Healing Process (Module 6) is in scope. Trauma processing is not. If today's material brings up specific traumatic memory, use the [Referral List](../../courses/maps-and-processes-from-expand-the-box/Resources/Referral%20List.md) and bring a qualified clinician alongside.
 
 ---
 
@@ -466,9 +466,9 @@ One line each, no more (solo or witness path: same lines, into the Beep! Book):
 
 ## Close the loop (5 minutes)
 
-1. **Self-check, three-word scale** (not yet · starting · landed in my body; the scale from the [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md)): *I can tell a feeling from an emotion in my own experience, and I can find a 2% feeling as a body sensation and say its name.* Say your rating out loud. No score, no log, just the honest word.
-2. **My Map Book entry.** Add one page to [My Map Book](../Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week. Two sentences is enough.
-3. **Re-entry line.** A High module is exactly where a pause can turn into a silence. If that happens, come back through [Coming Back](../Practice/Coming%20Back.md): a gap handled cleanly is a rep, not a debt. The morning sit, now with its bar reading, is the thread you pull to return.
+1. **Self-check, three-word scale** (not yet · starting · landed in my body; the scale from the [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md)): *I can tell a feeling from an emotion in my own experience, and I can find a 2% feeling as a body sensation and say its name.* Say your rating out loud. No score, no log, just the honest word.
+2. **My Map Book entry.** Add one page to [My Map Book](../../courses/maps-and-processes-from-expand-the-box/Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week. Two sentences is enough.
+3. **Re-entry line.** A High module is exactly where a pause can turn into a silence. If that happens, come back through [Coming Back](../../courses/maps-and-processes-from-expand-the-box/Practice/Coming%20Back.md): a gap handled cleanly is a rep, not a debt. The morning sit, now with its bar reading, is the thread you pull to return.
 
 Module 6 takes the distinctions you built today into the working room: mixed emotions, and the structured process that completes them.
 

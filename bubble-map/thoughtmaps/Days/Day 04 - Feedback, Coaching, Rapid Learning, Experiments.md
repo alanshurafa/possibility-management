@@ -5,17 +5,17 @@
 | **Intensity** | Low |
 | **Sittings** | 2 (the break point is marked in the module) |
 | **Partner check-in** | No |
-| **Tools for this module** | Study the map: [M25 Feedback and Coaching](../Map%20Atlas/M25%20-%20Feedback%20and%20Coaching.html) · [M26 Rapid Learning](../Map%20Atlas/M26%20-%20Rapid%20Learning.html) — Run the practice: [experiment designer](../Interactive%20Tools/Day%2004/experiment-designer.html) |
+| **Tools for this module** | Study the map: [M25 Feedback and Coaching](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M25%20-%20Feedback%20and%20Coaching.html) · [M26 Rapid Learning](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M26%20-%20Rapid%20Learning.html) — Run the practice: [experiment designer](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2004/experiment-designer.html) |
 
-**Daily spine:** Phase A — Beep! Book morning capture (3-5 min). See [Daily Practice Spine](../Practice/Daily%20Practice%20Spine.md).
+**Daily spine:** Phase A — Beep! Book morning capture (3-5 min). See [Daily Practice Spine](../../courses/maps-and-processes-from-expand-the-box/Practice/Daily%20Practice%20Spine.md).
 
-**Videos:** The written module is complete on its own. Videos are optional enrichment; see the [Video Manifest](../Facilitator%20Resources/Video%20Manifest.md). (Module 4 has no numbered lecture video. It is reconstructed from the live ETB transcripts, the Sparks corpus, and Clinton Callahan's *Conscious Feelings*.)
+**Videos:** The written module is complete on its own. Videos are optional enrichment; see the [Video Manifest](../../courses/maps-and-processes-from-expand-the-box/Resources/Video%20Manifest.md). (Module 4 has no numbered lecture video. It is reconstructed from the live ETB transcripts, the Sparks corpus, and Clinton Callahan's *Conscious Feelings*.)
 
 ---
 
 ## Before you start — recall (5 minutes)
 
-Close the files. On a blank page, redraw Module 3's equipment map (M07) from memory: center, grounding cord, bubble, golden cube, in their places. Say Module 3's core distinction out loud: what a liquid state is, and why it is transformative only inside a holding context. Then open [M07](../Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md) and check your drawing against the map. Gaps are normal; finding them is the point of the warm-up.
+Close the files. On a blank page, redraw Module 3's equipment map (M07) from memory: center, grounding cord, bubble, golden cube, in their places. Say Module 3's core distinction out loud: what a liquid state is, and why it is transformative only inside a holding context. Then open [M07](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md) and check your drawing against the map. Gaps are normal; finding them is the point of the warm-up.
 
 ---
 
@@ -61,14 +61,14 @@ By the end of this module you will:
 
 | Step | Time | What you do |
 |---|---|---|
-| 0 | 5 min | Run Script 2 (5 min centering) from the [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module. |
+| 0 | 5 min | Run Script 2 (5 min centering) from the [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module. |
 | 1 | 10 min | Recall warm-up (above), read this header |
 | 2 | 30 min | Read **Concept teaching notes** slowly, studying each map where it sits |
 | 3 | 5 min | Open your Beep! Book to a fresh page. Title it **Go! / Beep! / Shift!** — the upgrade page (instructions in the teaching notes) |
 | 4 | 15 min | **Embodied practice (solo) — replay one moment** |
 | 5 | 25 min | **Partner exchange — feedback on voice messages so far.** Record + send. |
 | 6 | — | Receive partner's feedback within 24 hours; record your reply back |
-| 7 | 15 min | **Design your experiment** in the [experiment designer](../Interactive%20Tools/Day%2004/experiment-designer.html) or directly in the Beep! Book |
+| 7 | 15 min | **Design your experiment** in the [experiment designer](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2004/experiment-designer.html) or directly in the Beep! Book |
 | 8 | 2–3 days | **Run the experiment** in ordinary life |
 | 9 | 15 min | **Reflection prompts** in the Beep! Book |
 | 10 | 5 min | Close the loop · post one line to the cohort feed |
@@ -83,7 +83,7 @@ The whole module spreads across ~3 days and two sittings. Reading + design is ~9
 
 ![Feedback and Coaching — Possibility Management map](../Maps/M25.png)
 
-*▶ [Study M25 in the Map Atlas →](../Map%20Atlas/M25%20-%20Feedback%20and%20Coaching.html)*
+*▶ [Study M25 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M25%20-%20Feedback%20and%20Coaching.html)*
 
 Study the map before reading on. One page, split down the middle. Left half: **Feedback**. Right half: **Coaching**. Each half carries an **Old Map** (the distorted version you arrived with) and a **New Map**, the PM version, with the central sentence sitting in the middle of each half. Feedback's center: *Feedback is about the PAST*. What happened, what worked, what did not. Coaching's center: *Coaching is about the FUTURE*. Possibilities, experiments, "here's an option…", "what about…?" That single axis, past versus future, is the whole map. Everything else hangs off it.
 
@@ -145,7 +145,7 @@ The right side of the M25 map names the **Old Map of coaching** the same way: ad
 
 ![Map of Rapid Learning — Possibility Management map](../Maps/M26.png)
 
-*▶ [Study M26 in the Map Atlas →](../Map%20Atlas/M26%20-%20Rapid%20Learning.html)*
+*▶ [Study M26 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M26%20-%20Rapid%20Learning.html)*
 
 Stop here and take the map in. Shape first, labels second. It is a loop, not a line and not a ladder: three stations on a wheel that keeps turning. **GO!** at the top: you act, you try the thing. → **BEEP!**: something did not work as planned. → **SHIFT!**: you change one specific thing and run it again. → arrow back up to **GO!** That last arrow is a **do-over**, and the do-over is the whole point. You were never meant to get it right on the first turn. You were meant to keep the wheel turning, because reps install thoughtware and insight does not.
 
@@ -178,7 +178,7 @@ You have had the book since Module 0, and you have been making the morning captu
 - A line that did not work as planned gets written as a **Beep!** line, in the engineer's register, no verdicts.
 - **Every Beep! line gets a Shift! line under it**: one specific change for the next rep. Not "I'll be better next time." One variable.
 
-That is the whole upgrade. Same book, same sit, same chair. The reason the book came first and the grammar second is pedagogical and deliberate: a habit that already runs can absorb an upgrade in one morning, while a concept without a habit evaporates in a week. (Full instrument spec: [Beep! Book Guide](../Practice/Beep%20Book%20Guide.md).)
+That is the whole upgrade. Same book, same sit, same chair. The reason the book came first and the grammar second is pedagogical and deliberate: a habit that already runs can absorb an upgrade in one morning, while a concept without a habit evaporates in a week. (Full instrument spec: [Beep! Book Guide](../../courses/maps-and-processes-from-expand-the-box/Practice/Beep%20Book%20Guide.md).)
 
 **Common misunderstandings about Rapid Learning.**
 
@@ -193,7 +193,7 @@ That is the whole upgrade. Same book, same sit, same chair. The reason the book 
 
 Spark 098: *"There are two kinds of learning: defensive and expansive."* Defensive learning fits each new piece into the puzzle you have already assembled, and silently discards whatever does not fit; you can only learn about what you already know about. Expansive learning lets a new piece exist in you before it fits anywhere, and it feels disorderly, because it is. Most of this course will not fit your existing puzzle. That sensation of standing on less-solid ground is what expansive learning feels like from inside, and it is the sensation to stay with rather than to fix.
 
-Go · Beep · Shift is the **fast inner loop**: seconds to minutes, the move you make inside a single conversation. It is one half of a pair. The **slow outer loop** is the [Learning Spiral](../Map%20Notes/M19%20-%20Learning%20Spiral.md) (M19): the same distinction returning on a deeper lap over weeks, months, years. You run a thousand fast loops inside one turn of the spiral. Module 4 installs the fast loop; Module 9 installs the slow one. Confusing them makes you expect a single Shift! to do the work that only the spiral does over time. The thing the loop upgrades is [thoughtware](../Map%20Notes/M02%20-%20Map%20of%20Thoughtware.md) (M02, Module 2).
+Go · Beep · Shift is the **fast inner loop**: seconds to minutes, the move you make inside a single conversation. It is one half of a pair. The **slow outer loop** is the [Learning Spiral](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M19%20-%20Learning%20Spiral.md) (M19): the same distinction returning on a deeper lap over weeks, months, years. You run a thousand fast loops inside one turn of the spiral. Module 4 installs the fast loop; Module 9 installs the slow one. Confusing them makes you expect a single Shift! to do the work that only the spiral does over time. The thing the loop upgrades is [thoughtware](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M02%20-%20Map%20of%20Thoughtware.md) (M02, Module 2).
 
 PM distinguishes three states relative to any piece of thoughtware: *I read about it* (cognitive only, worth roughly nothing on its own), *I tried it* (you ran an experiment, got a Beep or a Go), *it changed how I am* (reps have compounded; the thoughtware now runs when you are not looking, which is what the course is for). Most learners spend years parked at *I read about it.* Module 4 pushes you to *I tried it* every week, on something specific. And one more Spark belongs here, because it names where this course is heading: Spark 037, *"The best way to learn something is to teach it."* At Module 6 you will explain these maps to your partner out loud, from memory. Knowing that now changes how you read.
 
@@ -230,7 +230,7 @@ A feedback practice with one person in the room: you. ~15 minutes. Sit on a chai
 >
 > Open your eyes. Close the Beep! Book.
 
-You just gave yourself PM-grade feedback. If what came out was *I was so stupid, I always do this, I am the worst*, that was the gremlin grabbing the pen. Ground (60-second script, [ground.html](../Interactive%20Tools/ground.html)), then run the script again with the witness in the chair.
+You just gave yourself PM-grade feedback. If what came out was *I was so stupid, I always do this, I am the worst*, that was the gremlin grabbing the pen. Ground (60-second script, [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html)), then run the script again with the witness in the chair.
 
 > **Variation A — the do-over out loud (≤12 min).** To drill the swamp exit in your body, run one full turn of the wheel *aloud*. Take one thing you attempted recently that did not work: one specific attempt, not a bad week. (1) Name the **Go!** flat: *"I tried to tell my partner I was overwhelmed during dinner."* (2) Name the **Beep!** as an engineer reads an instrument, no self-judgment: *"It came out as an attack and they got defensive. Beep."* If what comes out is *"I always do this, I ruin everything,"* stop. That is the sound of the swamp; ground and run this station again with the witness in the chair. (3) Say **"Thank you for the feedback"** out loud, and notice what changes in your chest. (4) Name one **Shift!**, one specific variable: *"Next time I say it before dinner, sitting down, starting with 'I need thirty seconds.'"* Write all four lines in the Beep! Book in the upgraded grammar. Then say both versions of the same moment out loud, first *"I failed,"* then *"Beep. Here's the Shift."* Feel the difference where it actually lives: the first drops you toward the swamp (heavier, smaller, alone); the second keeps you on the wheel (lighter, specific, still moving). That bodily difference *is* the distinction.
 
@@ -266,7 +266,7 @@ No defending. No "yeah but…" If a piece feels off, just note it: *"I'm not sur
 
 ## Between-module experiment
 
-Run **one** experiment with full structure before Module 5. Write it on a fresh Beep! Book page in this exact format (or build it in the [experiment designer](../Interactive%20Tools/Day%2004/experiment-designer.html) and copy it in).
+Run **one** experiment with full structure before Module 5. Write it on a fresh Beep! Book page in this exact format (or build it in the [experiment designer](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2004/experiment-designer.html) and copy it in).
 
 > **Experiment #1**
 > *What I will do:* (one specific behavior, in a real situation)
@@ -303,10 +303,10 @@ Write longhand in the Beep! Book if you can.
 
 Module 4 is Low intensity. The risk is not destabilization; it is the opposite: that the module lands as *concepts I now know about* rather than as a loop you actually run. Two notes:
 
-- **PM-grade feedback can feel sharper than expected the first time**, especially if you are used to corporate "positive feedback sandwich" culture. If your partner's feedback contracts you: pause, ground (Script 1 or [ground.html](../Interactive%20Tools/ground.html)), notice which part of you contracted. If you are still contracted 24 hours later, voice-message your partner one clarifying question. Do not re-litigate it in your head alone for a week; that is the gremlin running with it.
+- **PM-grade feedback can feel sharper than expected the first time**, especially if you are used to corporate "positive feedback sandwich" culture. If your partner's feedback contracts you: pause, ground (Script 1 or [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html)), notice which part of you contracted. If you are still contracted 24 hours later, voice-message your partner one clarifying question. Do not re-litigate it in your head alone for a week; that is the gremlin running with it.
 - **Giving feedback can surface old material** about times you were given criticism dressed up as feedback: school, parents, hierarchies that used "I'm telling you this for your own good" as a vehicle for shame. If that surfaces while recording, stop and ground. Reach out to your partner or the CM if needed. The course is not asking you to push through that material; it is asking you to notice it is there.
 
-The 60-second universal grounding script stands ready at [ground.html](../Interactive%20Tools/ground.html) and as Script 1 of the [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). This course is not therapy. If old material around criticism is bigger than this module is built to hold, use the [Referral List](../Facilitator%20Resources/Referral%20List.md).
+The 60-second universal grounding script stands ready at [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html) and as Script 1 of the [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). This course is not therapy. If old material around criticism is bigger than this module is built to hold, use the [Referral List](../../courses/maps-and-processes-from-expand-the-box/Resources/Referral%20List.md).
 
 ---
 
@@ -342,11 +342,11 @@ One line each, no more (solo or witness path: same lines, into the Beep! Book):
 
 ## Close the loop (5 minutes)
 
-On the three-word scale from the [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md) (*not yet / starting / landed in my body*), rate yourself on two statements, honestly in the direction of "not yet": *"I can tell, in a live moment, whether a sentence I am about to say is feedback, criticism, or advice"* and *"I can write a Beep! as flat design data and name one specific Shift! without falling into the swamp."* No score, no pass. The rating tells you whether to re-run a practice before Module 5.
+On the three-word scale from the [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md) (*not yet / starting / landed in my body*), rate yourself on two statements, honestly in the direction of "not yet": *"I can tell, in a live moment, whether a sentence I am about to say is feedback, criticism, or advice"* and *"I can write a Beep! as flat design data and name one specific Shift! without falling into the swamp."* No score, no pass. The rating tells you whether to re-run a practice before Module 5.
 
-Add today's one-distinction entry to [My Map Book](../Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week.
+Add today's one-distinction entry to [My Map Book](../../courses/maps-and-processes-from-expand-the-box/Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week.
 
-If you drift away from the course after this module, return through [Coming Back](../Practice/Coming%20Back.md). Returning is a rep.
+If you drift away from the course after this module, return through [Coming Back](../../courses/maps-and-processes-from-expand-the-box/Practice/Coming%20Back.md). Returning is a rep.
 
 ---
 

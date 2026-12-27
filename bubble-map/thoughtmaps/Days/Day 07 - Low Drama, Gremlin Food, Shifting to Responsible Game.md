@@ -4,13 +4,13 @@
 |---|---|
 | **Intensity** | **HIGH.** Partner check-in required before starting; no override. See the consent check below, and the unlock checklist in the [Glossary](../../courses/maps-and-processes-from-expand-the-box/Resources/Glossary%20of%20PM%20Distinctions.md). |
 | **Sittings** | 3 (break points marked in the text) |
-| **Tools for this module** | Study the map: [M13 · Low Drama Triangle](../Map%20Atlas/M13%20-%20Low%20Drama%20Triangle.html) · [M27 · Your Gremlin](../Map%20Atlas/M27%20-%20Your%20Gremlin.html) · [M47 · Map of 3 Games](../Map%20Atlas/M47%20-%20Map%20of%203%20Games.html) · [M29 · Map of Reactivities](../Map%20Atlas/M29%20-%20Map%20of%20Reactivities.html) · Run the practice: [Drama Detector](../Interactive%20Tools/Day%2007/drama-detector.html) |
-| **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../Facilitator%20Resources/Video%20Manifest.md). |
-| **Also referenced** | [M20 · Map of Possibility](../Map%20Atlas/M20%20-%20Map%20of%20Possibility.html) (owned by Module 10: it is the course's own map of where low drama and high drama actually sit) |
+| **Tools for this module** | Study the map: [M13 · Low Drama Triangle](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M13%20-%20Low%20Drama%20Triangle.html) · [M27 · Your Gremlin](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M27%20-%20Your%20Gremlin.html) · [M47 · Map of 3 Games](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M47%20-%20Map%20of%203%20Games.html) · [M29 · Map of Reactivities](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M29%20-%20Map%20of%20Reactivities.html) · Run the practice: [Drama Detector](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2007/drama-detector.html) |
+| **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../../courses/maps-and-processes-from-expand-the-box/Resources/Video%20Manifest.md). |
+| **Also referenced** | [M20 · Map of Possibility](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M20%20-%20Map%20of%20Possibility.html) (owned by Module 10: it is the course's own map of where low drama and high drama actually sit) |
 
-**Daily spine:** Phase B — morning sit: Beep! Book + Feelings Form bar reading (8-10 min). See [Daily Practice Spine](../Practice/Daily%20Practice%20Spine.md).
+**Daily spine:** Phase B — morning sit: Beep! Book + Feelings Form bar reading (8-10 min). See [Daily Practice Spine](../../courses/maps-and-processes-from-expand-the-box/Practice/Daily%20Practice%20Spine.md).
 
-> **Grounding.** Script 1 (the 60-second universal script) is in [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). The gated practice tool for this module carries a **GROUND NOW** button, and the script stands alone at [ground.html](../Interactive%20Tools/ground.html). Know both routes before you start.
+> **Grounding.** Script 1 (the 60-second universal script) is in [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). The gated practice tool for this module carries a **GROUND NOW** button, and the script stands alone at [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html). Know both routes before you start.
 
 ---
 
@@ -23,7 +23,7 @@
 > - I took the integration pause after Module 6 (with its consolidation rep), or a real equivalent.
 > - I have at least 90 uninterrupted minutes ahead of me for Sitting 1.
 > - I am not in acute crisis or under the influence right now.
-> - I know how to ground, and I know where the GROUND NOW button and [ground.html](../Interactive%20Tools/ground.html) are.
+> - I know how to ground, and I know where the GROUND NOW button and [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html) are.
 > - I know how to reach the CM if I need to.
 > - **My primary relationship is not currently in active crisis.** If it is: pause, contact the CM, do not proceed without that conversation.
 >
@@ -33,7 +33,7 @@
 
 > **Where you are on the climb.** Modules 5, 6 and 7 are three High modules close together, and this one closes that cluster. To be accurate about what remains: **Module 8 is Medium** (demanding partner work, not emotionally engineered) **with a scheduled rest day after it, and Module 9 is High** (ego states, the Demon locator). Pace accordingly; the pause architecture continues past this module, and the rest day before Module 9 is part of the route.
 
-> **Readiness check (10 seconds).** Can you locate a 5% feeling in your body (Module 5)? Without it you will not catch your own Victim or Persecutor performance in the act, and the drama work flattens into personality typing. If not, re-read [M10](../Map%20Notes/M10%20-%20New%20Map%20of%20Feelings.md) first. (Full self-check: [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md), Part 2.)
+> **Readiness check (10 seconds).** Can you locate a 5% feeling in your body (Module 5)? Without it you will not catch your own Victim or Persecutor performance in the act, and the drama work flattens into personality typing. If not, re-read [M10](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M10%20-%20New%20Map%20of%20Feelings.md) first. (Full self-check: [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md), Part 2.)
 
 > **If your partner has gone quiet.** This module is partner-gated for a reason: you should not do it alone. But a silent partner must never strand you. If your partner has not responded and you want to proceed, **message your CM**. There is a real fallback (a witness partner, or a CM-held exchange) so you are accompanied. Do not run the High-intensity practice with no one on the other end, and do not let a non-responsive pairing stall you indefinitely. The fallback is yours to ask for.
 
@@ -51,7 +51,7 @@ This warm-up is generation, never answer-checking. Nobody scores it, including y
 
 ## Step 0 — center (5 minutes)
 
-Run Script 2 (5 min centering) from [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module.
+Run Script 2 (5 min centering) from [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module.
 
 **Sitting 1 of 3 starts here.**
 
@@ -129,7 +129,7 @@ It is low not because the stakes are low (over years the stakes are enormous; mo
 
 **High drama is the other end of that same axis, not a louder version of the disease.** High drama is taking **radical responsibility at gameworld scale**: consciously sourcing bright principles to hold and shift what happens in a whole field of commitment — a team, a family, a culture, a gameworld. The person playing high drama has stopped asking *who did this to me?* and started asking *what am I building, and what does it need from me next?* They are at cause for a space larger than their own comfort: the facilitator holding a charged room from presence rather than control, the founder declaring a context and then standing in it with their actions, the parent consciously authoring the emotional climate of a household for twenty years. Same energy budget the triangle was burning, now spent on creating instead of on producing food.
 
-The course's own map already says this. Open [M20, the Map of Possibility](../Map%20Atlas/M20%20-%20Map%20of%20Possibility.html) (image: [M20](../Maps/M20.png)), which Module 10 teaches in full: LOW DRAMA sits under **Unconscious Purpose**, and HIGH DRAMA sits under **Conscious Purpose**, inside the Responsible Game. The two are not siblings on the wrong side of the map. They are the before and after of the whole drama work. Low drama feeds the gremlin; high drama feeds nothing to the gremlin, because there is no victim story in it anywhere. That is also why the gremlin finds it boring. This module goes after the low kind because it is the one you cannot see yet, and the one that runs your life. But hold the destination from the start: you are not learning to decline drama so you can live a smaller, quieter, drama-free life. You are reclaiming the energy so it can be spent at scale, by choice.
+The course's own map already says this. Open [M20, the Map of Possibility](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M20%20-%20Map%20of%20Possibility.html) (image: [M20](../Maps/M20.png)), which Module 10 teaches in full: LOW DRAMA sits under **Unconscious Purpose**, and HIGH DRAMA sits under **Conscious Purpose**, inside the Responsible Game. The two are not siblings on the wrong side of the map. They are the before and after of the whole drama work. Low drama feeds the gremlin; high drama feeds nothing to the gremlin, because there is no victim story in it anywhere. That is also why the gremlin finds it boring. This module goes after the low kind because it is the one you cannot see yet, and the one that runs your life. But hold the destination from the start: you are not learning to decline drama so you can live a smaller, quieter, drama-free life. You are reclaiming the energy so it can be spent at scale, by choice.
 
 **Common misunderstandings about high drama.**
 
@@ -141,7 +141,7 @@ The course's own map already says this. Open [M20, the Map of Possibility](../Ma
 
 ![Low Drama Triangle](../Maps/M13.png)
 
-*▶ [Study M13 in the Map Atlas →](../Map%20Atlas/M13%20-%20Low%20Drama%20Triangle.html)*
+*▶ [Study M13 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M13%20-%20Low%20Drama%20Triangle.html)*
 
 Study the map before reading on. It is a triangle: **Persecutor** at one upper corner, **Rescuer** at the other, **Victim** at the bottom, with arrows showing the rotation between them. Three positions. But read the arrows, not the corners. The corners look like three different people; the arrows are the truth: one machine, rotating.
 
@@ -178,7 +178,7 @@ One machine, three faces. The faces look different. The function is the same: **
 
 ![Your Gremlin](../Maps/M27.png)
 
-*▶ [Study M27 in the Map Atlas →](../Map%20Atlas/M27%20-%20Your%20Gremlin.html)*
+*▶ [Study M27 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M27%20-%20Your%20Gremlin.html)*
 
 Stop here and take the map in. A hand-drawn creature, impish, clawed, grinning. Not a diagram of parts: a *portrait of the thing itself*, drawn so you stop treating it as an abstraction and start treating it as a resident. The text on the map names it exactly: **the King or Queen of your Underworld — and it owns your life. Currently on a low-drama gremlin feast.** Hold that phrase. The gremlin is sovereign down below, running the show from beneath your awareness, and the map states the cost plainly: until you meet it on purpose, *it owns your life.*
 
@@ -248,7 +248,7 @@ A learner in the cohort, mid-conversation with a partner: *I told her where my a
 
 ![Map of 3 Games](../Maps/M47.png)
 
-*▶ [Study M47 in the Map Atlas →](../Map%20Atlas/M47%20-%20Map%20of%203%20Games.html)*
+*▶ [Study M47 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M47%20-%20Map%20of%203%20Games.html)*
 
 Give the map a full minute before the words. Three numbered setups, three ways a game between people can be built, and the Responsible Game you just learned gets its ground from the third.
 
@@ -278,7 +278,7 @@ The retelling discipline is the four-level sentence from Module 1, applied to na
 
 ![Map of Reactivities](../Maps/M29.png)
 
-*▶ [Study M29 in the Map Atlas →](../Map%20Atlas/M29%20-%20Map%20of%20Reactivities.html)*
+*▶ [Study M29 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M29%20-%20Map%20of%20Reactivities.html)*
 
 The map first. The text below assumes you have seen it. A **reactivity** is when something external sets off an automatic internal reaction that is *not* a present-time conscious choice: something happens and you are already reacting before you decided to. The hook you just met is one kind of reactivity. So is the button that opens a drama. The map's claim is the one that spares you a great deal of wasted work: **not all reactivity is the same kind, and each kind has a different antidote.** From the inside they all feel identical (a jolt, a charge, a sudden *no*), so the untrained reflex is to grab one favourite tool every time (process it, push through it, analyse it). The map says: stop, and ask *which of the six is this?*
 
@@ -315,7 +315,7 @@ Some learners have encountered Karpman's drama triangle from transactional analy
 
 ## Embodied practice (solo) — the low-drama detector
 
-~25–30 minutes. Done alone, with your Beep! Book. You will need a specific drama from your actual life within the last 7 days; pick it before you start. Not the biggest drama of your life. A small one. Recent. The kind you would not normally have noticed as drama. The [Drama Detector](../Interactive%20Tools/Day%2007/drama-detector.html) walks the same steps on screen, with the consent gate and the GROUND NOW button; paper and this script work exactly as well.
+~25–30 minutes. Done alone, with your Beep! Book. You will need a specific drama from your actual life within the last 7 days; pick it before you start. Not the biggest drama of your life. A small one. Recent. The kind you would not normally have noticed as drama. The [Drama Detector](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2007/drama-detector.html) walks the same steps on screen, with the consent gate and the GROUND NOW button; paper and this script work exactly as well.
 
 Examples of the right size:
 - The argument with your partner about dishes / weekend plans / the mother-in-law.
@@ -327,7 +327,7 @@ Read the script through once before you do it.
 
 > **Script.**
 >
-> Sit. Both feet on the floor. Beep! Book open. Center, ground, drop a bubble (Module 3 equipment; re-read [M07](../Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md) if it has fallen out of your body).
+> Sit. Both feet on the floor. Beep! Book open. Center, ground, drop a bubble (Module 3 equipment; re-read [M07](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md) if it has fallen out of your body).
 >
 > **Bring the drama to mind.** The specific one. Who was there, what happened, what was said, how it ended. Spend ~3 minutes letting it become present. Notice your body. Notice the charge that arrives with the memory. The charge is data.
 >
@@ -367,7 +367,7 @@ If you find yourself in shame rather than seeing (*I am a terrible person, I hav
 
 This is a High day. Close it deliberately:
 
-- **Now:** run **Script 5, the dissolution script (8 min)**, from [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md).
+- **Now:** run **Script 5, the dissolution script (8 min)**, from [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md).
 - **This evening:** run **Script 9, pre-sleep grounding (4 min)**, before bed. Drama material likes to re-run the conversation at 3 a.m.; Script 9 hands it to sleep cleanly.
 
 > **Next morning — three questions (2 minutes, before the daily sit).**
@@ -423,7 +423,7 @@ When you catch it:
 
 **Callback rep (Module 6's instrument):** on one caught moment, run the unmixing restatement on the charge underneath the drama: *"Under that Persecutor was some [feeling] and some [feeling] mixed together about [trigger]."* Drama positions are mixed emotions wearing costumes; the Module 6 sentence is how you see through the fabric.
 
-> **If naming things where you live could be unsafe** (a controlling partner, a household where being seen doing "self-work" has consequences, the intake Screen 4 situation), run this experiment entirely internally: silent naming, no notebook entry at home, capture later in a locked notes app or outside the house. The variant column in the [Experiment Bank](../Facilitator%20Resources/Experiment%20Bank.md) lists the lower-stakes version of every experiment in this course. Same rep, different room. Nobody needs to know which version you ran.
+> **If naming things where you live could be unsafe** (a controlling partner, a household where being seen doing "self-work" has consequences, the intake Screen 4 situation), run this experiment entirely internally: silent naming, no notebook entry at home, capture later in a locked notes app or outside the house. The variant column in the [Experiment Bank](../../courses/maps-and-processes-from-expand-the-box/Resources/Experiment%20Bank.md) lists the lower-stakes version of every experiment in this course. Same rep, different room. Nobody needs to know which version you ran.
 
 ---
 
@@ -449,12 +449,12 @@ Module 7 is **High intensity**. The drama work has predictable shadows. Knowing 
 - **Relationships may temporarily get worse before they get better.** Once you can see your own drama positions, you can also see other people's. **This is a trap.** Naming your partner's Persecutor position out loud to them is almost never the right move this week, no matter how clearly you see it. You have one week of vocabulary, they have not done the module, and the naming will land as Persecutor on your side (which it is, in that moment). **Run the experiments on yourself first.**
 - **Numbing may increase.** Without the gremlin food, the body reads the starvation as *something is missing*. Some learners ramp up substances, screens, work, food, sex, or scrolling. Catch this. Voice-message the buddy when you notice the urge increasing, before you act on it. (Same mechanism as Module 5; same response.)
 - **Couples already on the edge.** Module 7 can be destabilizing for relationships already in active crisis. The new vocabulary lets a person see patterns they had been managing by not seeing, and the seeing can collapse a structure that was holding by inertia. **If your primary relationship is currently in active crisis, name it to the CM before starting Module 7, not after.** The CM may recommend pausing, slowing the cadence, or proceeding with explicit additional support. This is not gatekeeping — it is what the safety framework was built for.
-- **Wanting to call your old therapist or coach.** If you have one, calling them is not a problem. Be precise: *"I am working a module on drama patterns. I saw a lot. I am grounded. Can I check in?"* Do not begin unprocessed drama-position material with a brand-new therapist mid-module. If you do not have one and feel you need one, contact the CM for the [Referral List](../Facilitator%20Resources/Referral%20List.md).
+- **Wanting to call your old therapist or coach.** If you have one, calling them is not a problem. Be precise: *"I am working a module on drama patterns. I saw a lot. I am grounded. Can I check in?"* Do not begin unprocessed drama-position material with a brand-new therapist mid-module. If you do not have one and feel you need one, contact the CM for the [Referral List](../../courses/maps-and-processes-from-expand-the-box/Resources/Referral%20List.md).
 - **The Persecutor-of-self loop.** Some learners discover that the drama they have been most reliably running is **on themselves**: internal Persecutor of an internal Victim, with both being you. The "telenovela with yourself" the transcript describes. If this loop is loud after Module 7, the right work is not to "stop being mean to yourself" (which is more Persecutor). The right work is to **see** the loop, name both parts as parts (not as you), and notice the gremlin food the loop has been producing. Module 9 (ego states) gives you more equipment. For now, see it, name it, do not try to resolve it.
 
-The universal grounding script applies at all times: Script 1, the GROUND NOW button in the day tool, or [ground.html](../Interactive%20Tools/ground.html). If you notice you are dissociating, floating, or shutting down: stop, ground, decide. Close the practice day with Script 5, and the evening with Script 9, as wired above.
+The universal grounding script applies at all times: Script 1, the GROUND NOW button in the day tool, or [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html). If you notice you are dissociating, floating, or shutting down: stop, ground, decide. Close the practice day with Script 5, and the evening with Script 9, as wired above.
 
-This course is not therapy. Drama-detection is in scope. Trauma processing, including the early situations in which you first learned a drama position, is not. If today's material brings up specific traumatic memory, use the [Referral List](../Facilitator%20Resources/Referral%20List.md) and bring a qualified clinician alongside.
+This course is not therapy. Drama-detection is in scope. Trauma processing, including the early situations in which you first learned a drama position, is not. If today's material brings up specific traumatic memory, use the [Referral List](../../courses/maps-and-processes-from-expand-the-box/Resources/Referral%20List.md) and bring a qualified clinician alongside.
 
 ---
 
@@ -491,9 +491,9 @@ One line each, no more (solo or witness path: same lines, into the Beep! Book):
 
 ## Close the loop (5 minutes)
 
-1. **Self-check, three-word scale** (not yet · starting · landed in my body; the scale from the [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md)): *I can catch myself in a drama position in real time, name the food it is producing, and say what high drama would mean in my own life.* Say your rating out loud. No score, no log, just the honest word.
-2. **My Map Book entry.** Add one page to [My Map Book](../Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week. Two sentences is enough.
-3. **Re-entry line.** A High module is exactly where a pause can turn into a silence. If that happens, come back through [Coming Back](../Practice/Coming%20Back.md): a gap handled cleanly is a rep, not a debt.
+1. **Self-check, three-word scale** (not yet · starting · landed in my body; the scale from the [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md)): *I can catch myself in a drama position in real time, name the food it is producing, and say what high drama would mean in my own life.* Say your rating out loud. No score, no log, just the honest word.
+2. **My Map Book entry.** Add one page to [My Map Book](../../courses/maps-and-processes-from-expand-the-box/Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week. Two sentences is enough.
+3. **Re-entry line.** A High module is exactly where a pause can turn into a silence. If that happens, come back through [Coming Back](../../courses/maps-and-processes-from-expand-the-box/Practice/Coming%20Back.md): a gap handled cleanly is a rep, not a debt.
 
 Module 8 is Medium: listening, speaking, and the completion loops that stop drama before it starts. It has a rest day scheduled after it, and then Module 9 closes the High work.
 

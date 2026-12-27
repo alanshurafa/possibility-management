@@ -4,13 +4,13 @@
 |---|---|
 | **Intensity** | **HIGH.** Partner check-in required before starting; no override. See the consent check below, and the unlock checklist in the [Glossary](../../courses/maps-and-processes-from-expand-the-box/Resources/Glossary%20of%20PM%20Distinctions.md). |
 | **Sittings** | 3 (break points marked in the text) |
-| **Tools for this module** | Study the map: [M17 · Ego States](../Map%20Atlas/M17%20-%20Ego%20States.html) · [M18 · Problem Ownership](../Map%20Atlas/M18%20-%20Problem%20Ownership.html) · [M19 · Learning Spiral](../Map%20Atlas/M19%20-%20Learning%20Spiral.html) · Run the practice: [Ego-State Locator](../Interactive%20Tools/Day%2009/ego-state-locator.html) |
-| **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../Facilitator%20Resources/Video%20Manifest.md). |
-| **Also referenced** | [M27 · Your Gremlin](../Map%20Notes/M27%20-%20Your%20Gremlin.md) (owned by Module 7: the Gremlin as one of the five ego states; named here, transformed there) |
+| **Tools for this module** | Study the map: [M17 · Ego States](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M17%20-%20Ego%20States.html) · [M18 · Problem Ownership](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M18%20-%20Problem%20Ownership.html) · [M19 · Learning Spiral](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M19%20-%20Learning%20Spiral.html) · Run the practice: [Ego-State Locator](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2009/ego-state-locator.html) |
+| **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../../courses/maps-and-processes-from-expand-the-box/Resources/Video%20Manifest.md). |
+| **Also referenced** | [M27 · Your Gremlin](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M27%20-%20Your%20Gremlin.md) (owned by Module 7: the Gremlin as one of the five ego states; named here, transformed there) |
 
-**Daily spine:** Phase B — morning sit: Beep! Book + Feelings Form bar reading (8-10 min). See [Daily Practice Spine](../Practice/Daily%20Practice%20Spine.md).
+**Daily spine:** Phase B — morning sit: Beep! Book + Feelings Form bar reading (8-10 min). See [Daily Practice Spine](../../courses/maps-and-processes-from-expand-the-box/Practice/Daily%20Practice%20Spine.md).
 
-> **Grounding.** Script 1 (the 60-second universal script) is in [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Every gated practice tool in this module carries a **GROUND NOW** button, and the script stands alone at [ground.html](../Interactive%20Tools/ground.html). Know both routes before you start.
+> **Grounding.** Script 1 (the 60-second universal script) is in [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Every gated practice tool in this module carries a **GROUND NOW** button, and the script stands alone at [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html). Know both routes before you start.
 
 This module starts **after the rest day** you scheduled at the close of Module 8. If you skipped that day, take it now. Module 9 will still be here tomorrow, and it works better in a rested system.
 
@@ -25,7 +25,7 @@ This module starts **after the rest day** you scheduled at the close of Module 8
 > - I took the scheduled rest day after Module 8 (or a real equivalent).
 > - I have at least 90 uninterrupted minutes ahead of me for Sitting 1.
 > - I am not in acute crisis or under the influence right now.
-> - I know how to ground, and I know where the GROUND NOW button and [ground.html](../Interactive%20Tools/ground.html) are.
+> - I know how to ground, and I know where the GROUND NOW button and [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html) are.
 > - I know how to reach the CM if I need to.
 > - If the intake mania/psychosis screen (it asks about things such as mania, psychosis, hallucinations and psychiatric hospitalization) applied to me, my clinician has confirmed in writing that I may do this module.
 >
@@ -33,7 +33,7 @@ This module starts **after the rest day** you scheduled at the close of Module 8
 >
 > **Reading this without a cohort or partner?** The teaching in this module, and the Parent, Child, and Adult portions of the practices, are fine to run solo. Do not do the Demon visit in the locator, or any Demon work, without a live witness you have recruited on the Module 0 seven-line agreement; until you have one, read the Demon teaching and defer the practice. If anything surfaces that you cannot ground on your own, [findahelpline.com](https://findahelpline.com) lists crisis lines for every country.
 
-> **Readiness check (10 seconds).** Can you return to center and find your Adult on demand (Modules 3 and 5)? Ego-state work needs a home base to come back to. Naming Parent, Child, Gremlin and Demon from a centered Adult is the work; doing it ungrounded is just getting tossed around by the states. If center is not reliable yet, re-read [M07](../Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md) first. (Full self-check: [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md), Part 2.)
+> **Readiness check (10 seconds).** Can you return to center and find your Adult on demand (Modules 3 and 5)? Ego-state work needs a home base to come back to. Naming Parent, Child, Gremlin and Demon from a centered Adult is the work; doing it ungrounded is just getting tossed around by the states. If center is not reliable yet, re-read [M07](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.md) first. (Full self-check: [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md), Part 2.)
 
 > **If your partner has gone quiet.** This module is partner-gated for a reason: you should not do it alone. But a silent partner must never strand you. If your partner has not responded and you want to proceed, **message your CM**. There is a real fallback (a witness partner, or a CM-held exchange) so you are accompanied. Do not run the High-intensity practice with no one on the other end, and do not let a non-responsive pairing stall you indefinitely. The fallback is yours to ask for.
 
@@ -49,7 +49,7 @@ Free recall on Module 8. No notes, no peeking.
 
 ## Step 0 — center (5 minutes)
 
-Run Script 2 (5 min centering) from [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module.
+Run Script 2 (5 min centering) from [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module.
 
 **Sitting 1 of 3 starts here.**
 
@@ -123,7 +123,7 @@ Spread this module across 3–4 days. The ego state map is not a thing you "get"
 
 ![Map of Ego-States](../Maps/M17.png)
 
-*▶ [Study M17 in the Map Atlas →](../Map%20Atlas/M17%20-%20Ego%20States.html)*
+*▶ [Study M17 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M17%20-%20Ego%20States.html)*
 
 Study the map before reading on. Notice that the five states are drawn as separate *locations*, not stacked layers: Parent, Child, Adult, Gremlin, Demon, each a place you can stand. That is the whole point. You move between them, sometimes mid-sentence, and nothing visible changes on the outside when you do.
 
@@ -176,7 +176,7 @@ The point of the lens is not to be in Adult all the time; no one is. The point i
 
 ![Map of Problem Ownership](../Maps/M18.png)
 
-*▶ [Study M18 in the Map Atlas →](../Map%20Atlas/M18%20-%20Problem%20Ownership.html)*
+*▶ [Study M18 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M18%20-%20Problem%20Ownership.html)*
 
 Stop here and take the map in. Shape first, labels second. Three boxes, not two: *my problem · their problem · explicitly shared.* The precision is in the third box, and in the fact that it is almost always empty until two Adults put something there by explicit contract. Hold that image while you read.
 
@@ -213,7 +213,7 @@ The Rescuer pattern (Module 7) is now visible as a special case. The Rescuer tak
 
 ![Map of Learning Spiral](../Maps/M19.png)
 
-*▶ [Study M19 in the Map Atlas →](../Map%20Atlas/M19%20-%20Learning%20Spiral.html)*
+*▶ [Study M19 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M19%20-%20Learning%20Spiral.html)*
 
 Give the map a full minute before the words. It is drawn as a coil, not an arrow and not a staircase: the same words placed at intervals on each lap. That shape is the claim. You return to the same *territory* at a *different resolution*. A circle returns to the same point at the same resolution; a line goes one way and never returns; only a spiral does what learning actually does.
 
@@ -242,7 +242,7 @@ One reaction is common: *"so this is self-improvement that never ends."* No. Sel
 
 One concrete practice. ~30 minutes. Done alone, in a room where you will not be interrupted. You need: space to stand, water, your Beep! Book.
 
-This is **not** a deep Demon journey. It is a brief locator: you visit each of the five states in your body, speak one to two sentences from each, and notice. The Demon visit is the shortest and is explicitly bounded. The [Ego-State Locator tool](../Interactive%20Tools/Day%2009/ego-state-locator.html) walks the same visits on screen, with the consent gate and the GROUND NOW button; paper and this script work exactly as well.
+This is **not** a deep Demon journey. It is a brief locator: you visit each of the five states in your body, speak one to two sentences from each, and notice. The Demon visit is the shortest and is explicitly bounded. The [Ego-State Locator tool](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2009/ego-state-locator.html) walks the same visits on screen, with the consent gate and the GROUND NOW button; paper and this script work exactly as well.
 
 Read the script all the way through once before you start.
 
@@ -282,7 +282,7 @@ If visiting the Demon location surfaces actual urges toward self-harm or harm to
 
 This is a High day. Close it deliberately:
 
-- **Now:** run **Script 5, the dissolution script (8 min)**, from [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md).
+- **Now:** run **Script 5, the dissolution script (8 min)**, from [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md).
 - **This evening:** run **Script 9, pre-sleep grounding (4 min)**, before bed. Ego-state material likes to reprocess at 3 a.m.; Script 9 is how you hand it to sleep cleanly.
 
 > **Next morning — three questions (2 minutes, inside or before the daily sit).**
@@ -302,7 +302,7 @@ The third and last scheduled teach-back (the first ran at Module 3, the second a
 
 1. **Pick one map from each module:** Module 7 (Low Drama Triangle, M13, or Your Gremlin, M27) · Module 8 (4 Listenings, M14, or Map of Communication, M16) · Module 9 (Ego States, M17, or Problem Ownership, M18).
 2. **Explain each to your partner in your own words**, two to three minutes per map, no notes, as if your partner had never met it. Live call or voice message both work. Your partner holds meaning-listening: no correcting, no quizzing, no filling in.
-3. **Then read the card.** For each map, open its Map Note (e.g., [M17](../Map%20Notes/M17%20-%20Ego%20States.md), [M13](../Map%20Notes/M13%20-%20Low%20Drama%20Triangle.md), [M16](../Map%20Notes/M16%20-%20Map%20of%20Communication.md)) and read its "How to explain it verbally" paragraph aloud. Both of you listen for what your version carried and what it dropped.
+3. **Then read the card.** For each map, open its Map Note (e.g., [M17](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M17%20-%20Ego%20States.md), [M13](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M13%20-%20Low%20Drama%20Triangle.md), [M16](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M16%20-%20Map%20of%20Communication.md)) and read its "How to explain it verbally" paragraph aloud. Both of you listen for what your version carried and what it dropped.
 4. **Name one gap each, yourself.** *"I taught the triangle without the gremlin food — the engine. That is where my next rep goes."* Nobody grades this; the gap you name yourself is calibration, and it goes in the Beep! Book.
 5. **Swap roles** per map if you are working live; async, your partner records their three teach-backs in reply.
 
@@ -381,7 +381,7 @@ Module 9 is **High intensity**. Specifically:
 - **Inflation risk: the claim that you have "integrated your shadow."** Some learners walk out convinced they have *met* their Demon, *claimed* it, *transformed* it. The claim is, almost without exception, the Gremlin in costume. The PM stance is direct: **you do not integrate the Demon. You know it.** A learner who finishes saying *"I have so much more to learn about my Demon"* is in clean territory. A learner who finishes saying *"I have integrated my shadow"* is being run by the part they think they have transcended. If you catch this in yourself: ground, voice-message your partner, name it. The catching is the work.
 - **Wanting to numb after the module.** Common, especially after the Demon locator. Notice the urge. Voice-message your partner about it before acting. If you act anyway, name it as a numbing action in the Beep! Book: information, not failure.
 
-The universal grounding script applies at all times: Script 1, the GROUND NOW button in the day tool, or [ground.html](../Interactive%20Tools/ground.html). If you notice you are dissociating, floating, or shutting down: stop, ground, decide. Close the practice day with Script 5, and the evening with Script 9, as wired above.
+The universal grounding script applies at all times: Script 1, the GROUND NOW button in the day tool, or [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html). If you notice you are dissociating, floating, or shutting down: stop, ground, decide. Close the practice day with Script 5, and the evening with Script 9, as wired above.
 
 This course is not therapy. Ego state work is in scope as a thoughtware module; sustained therapeutic work with childhood wounds, complex trauma, or active mental health conditions is not. If today's material brings up specific traumatic memory, use the referral list and bring a qualified clinician alongside.
 
@@ -415,9 +415,9 @@ One line each, no more:
 
 ## Close the loop (5 minutes)
 
-1. **Self-check, three-word scale** (not yet · starting · landed in my body; the scale from the [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md)): *I can tell which part of me is speaking (Parent, Child, Adult, Gremlin) and choose to come back to Adult instead of collapsing into one of the others.* Say your rating out loud. No score, no log, just the honest word.
-2. **My Map Book entry.** Add one page to [My Map Book](../Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week. Two sentences is enough.
-3. **Re-entry line.** A High module is exactly where a pause can turn into a silence. If that happens, come back through [Coming Back](../Practice/Coming%20Back.md): a gap handled cleanly is a rep, not a debt.
+1. **Self-check, three-word scale** (not yet · starting · landed in my body; the scale from the [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md)): *I can tell which part of me is speaking (Parent, Child, Adult, Gremlin) and choose to come back to Adult instead of collapsing into one of the others.* Say your rating out loud. No score, no log, just the honest word.
+2. **My Map Book entry.** Add one page to [My Map Book](../../courses/maps-and-processes-from-expand-the-box/Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week. Two sentences is enough.
+3. **Re-entry line.** A High module is exactly where a pause can turn into a silence. If that happens, come back through [Coming Back](../../courses/maps-and-processes-from-expand-the-box/Practice/Coming%20Back.md): a gap handled cleanly is a rep, not a debt.
 
 Module 10 is the integration of the whole arc: possibility, principles, the three powers. It asks less of your nervous system than this one did and more of your honesty.
 

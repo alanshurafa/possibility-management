@@ -5,11 +5,11 @@
 | **Intensity** | **Medium** (disidentification work + Box inventory + survival-layer preview) |
 | **Sittings** | 3 (break points are marked in the module) |
 | **Partner check-in** | **Yes. This is a Medium day:** before the Box-Inventory practice (Sitting 3), confirm your partner or witness is reachable within 24 hours. A ten-second message ("starting Module 2's practice today, you around this week?") is enough. Solo path: confirm your defer-list note is current and the grounding page is bookmarked. |
-| **Tools for this module** | Study the map: [M02 Thoughtware](../Map%20Atlas/M02%20-%20Map%20of%20Thoughtware.html) · [M03 Thoughtmaps](../Map%20Atlas/M03%20-%20Map%20of%20Thoughtmaps.html) · [M04 Anatomy of the Box](../Map%20Atlas/M04%20-%20Anatomy%20of%20the%20Box.html) — Run the practice: [Box inventory](../Interactive%20Tools/Day%2002/box-inventory.html) |
+| **Tools for this module** | Study the map: [M02 Thoughtware](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M02%20-%20Map%20of%20Thoughtware.html) · [M03 Thoughtmaps](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M03%20-%20Map%20of%20Thoughtmaps.html) · [M04 Anatomy of the Box](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M04%20-%20Anatomy%20of%20the%20Box.html) — Run the practice: [Box inventory](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2002/box-inventory.html) |
 
-**Daily spine:** Phase A — Beep! Book morning capture (3-5 min). See [Daily Practice Spine](../Practice/Daily%20Practice%20Spine.md).
+**Daily spine:** Phase A — Beep! Book morning capture (3-5 min). See [Daily Practice Spine](../../courses/maps-and-processes-from-expand-the-box/Practice/Daily%20Practice%20Spine.md).
 
-**Videos:** The written module is complete on its own. Videos are optional enrichment; see the [Video Manifest](../Facilitator%20Resources/Video%20Manifest.md).
+**Videos:** The written module is complete on its own. Videos are optional enrichment; see the [Video Manifest](../../courses/maps-and-processes-from-expand-the-box/Resources/Video%20Manifest.md).
 
 ---
 
@@ -57,7 +57,7 @@ By the end of this module you will:
 
 | Step | Time | What you do |
 |---|---|---|
-| 0 | 5 min | Run Script 2 (5 min centering) from the [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module. |
+| 0 | 5 min | Run Script 2 (5 min centering) from the [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module. |
 | 1 | 10 min | Recall warm-up (above), read this header, send the partner check-in message |
 | 2 | 45 min | Read teaching notes part one: thoughtware, the matrix seed, thoughtmaps, with the glasses test and same-territory test inline |
 | 3 | 30 min | Read teaching notes part two: the Box, Box detection, disidentification, the three layers |
@@ -78,7 +78,7 @@ Honest total: about two and a half hours of seated work across the three sitting
 
 ![Map of Thoughtware](../Maps/M02.png)
 
-*▶ [Study M02 in the Map Atlas →](../Map%20Atlas/M02%20-%20Map%20of%20Thoughtware.html)*
+*▶ [Study M02 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M02%20-%20Map%20of%20Thoughtware.html)*
 
 Study the map before reading on. It names the layer of cognition almost nobody can normally see: the operating system you think with, drawn as distinct from the thoughts that run on top of it. Hold that split, *content above, architecture below*, while you read.
 
@@ -88,7 +88,7 @@ You did not choose your thoughtware. You inherited it from your parents, school,
 
 Most "personal change" swaps the *content* (a new affirmation, a new resolution) and leaves the thoughtware where it was. The new belief runs on the old operating system, and the old operating system eats it within a week. The architecture wins. **The course upgrades thoughtware**: not new content to memorize, but new distinctions that update the layer underneath.
 
-One word to plant now, because Module 3 builds on it: where do thoughtware upgrades *install*? Onto your **matrix**: the energetic structure you build, through practice, that determines how much consciousness you can hold. Distinctions, feelings at higher intensity, responsibility at larger scale: each requires matrix to hold it, and matrix is built through conscious practice, rep by rep. Without enough matrix, an upgrade has nowhere to live, which is why this course runs on practices and experiments instead of on reading. For today the word is enough; Module 3 teaches the map. (Glossary entry: [Glossary of PM Distinctions](../Facilitator%20Resources/Glossary%20of%20PM%20Distinctions.md).)
+One word to plant now, because Module 3 builds on it: where do thoughtware upgrades *install*? Onto your **matrix**: the energetic structure you build, through practice, that determines how much consciousness you can hold. Distinctions, feelings at higher intensity, responsibility at larger scale: each requires matrix to hold it, and matrix is built through conscious practice, rep by rep. Without enough matrix, an upgrade has nowhere to live, which is why this course runs on practices and experiments instead of on reading. For today the word is enough; Module 3 teaches the map. (Glossary entry: [Glossary of PM Distinctions](../../courses/maps-and-processes-from-expand-the-box/Resources/Glossary%20of%20PM%20Distinctions.md).)
 
 Two things to hold about the upgrade. First, it is **additive, not a replacement**: installing new thoughtware does not delete the old configuration. The old one stays available, and the new one becomes *possible*. You gain choice between configurations, not erasure. Second, your thoughtware is **not your personality or your fate**. It is technology, and technology can be updated. The "me" that feels essential and permanent is largely one inherited configuration you have been identified with: the **Box** (the next two teaching blocks are about that specific configuration).
 
@@ -106,7 +106,7 @@ You will know it is upgrading because **things that used to be invisible become 
 
 ![Map of Thoughtmaps](../Maps/M03.png)
 
-*▶ [Study M03 in the Map Atlas →](../Map%20Atlas/M03%20-%20Map%20of%20Thoughtmaps.html)*
+*▶ [Study M03 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M03%20-%20Map%20of%20Thoughtmaps.html)*
 
 Stop here and take the map in. Shape first, labels second. This is the *meta-map*, the map *about* the maps. It lays out the thoughtmaps this course installs side by side and holds them all to one rule: each is a tool, none is the truth. Notice it is an index, not a hierarchy; no map sits above the others as the real one.
 
@@ -139,7 +139,7 @@ A few distinctions that keep the toolbox alive:
 
 ![Box Technology](../Maps/M04.png)
 
-*▶ [Study M04 in the Map Atlas →](../Map%20Atlas/M04%20-%20Anatomy%20of%20the%20Box.html)*
+*▶ [Study M04 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M04%20-%20Anatomy%20of%20the%20Box.html)*
 
 Give the map a full minute before the words. It carries the load-bearing line of the whole course directly on its face: *"You have a Box. You are NOT your Box. They are NOT their Box."* It maps three layers (surface, story, survival) and the predictable ways the structure defends itself. Open it once side-by-side with this module; you will keep coming back to it.
 
@@ -197,7 +197,7 @@ You will know disidentification has begun when, in a moment that would normally 
 
 **Today we work at surface and story.** Deliberately. Reaching for survival without the Five Bodies (Module 3), the new map of feelings (Module 5), and ego states (Module 9) is unsafe. The surface is plenty; most learners are stunned by how much Box becomes visible there.
 
-A note about the browser tool, because it shows the survival layer on its diagram: the [Box inventory tool](../Interactive%20Tools/Day%2002/box-inventory.html) keeps the survival layer behind a consent prompt. **That consent is asked fresh on every visit and is never remembered.** Not stored, not carried over from last time, gone when you close the page. Yesterday's yes does not speak for today, in this tool or anywhere else in this course. If you open the tool today and decline, nothing is lost: surface and story are the whole of today's assignment.
+A note about the browser tool, because it shows the survival layer on its diagram: the [Box inventory tool](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2002/box-inventory.html) keeps the survival layer behind a consent prompt. **That consent is asked fresh on every visit and is never remembered.** Not stored, not carried over from last time, gone when you close the page. Yesterday's yes does not speak for today, in this tool or anywhere else in this course. If you open the tool today and decline, nothing is lost: surface and story are the whole of today's assignment.
 
 ### The Gremlin is not the Box
 
@@ -211,7 +211,7 @@ For now: the **Box** is structural, the survival-and-protection thoughtware runn
 
 ## Embodied practice (solo) — The Box-Inventory
 
-20 minutes. Paper and pen. Phone face-down, in another room if possible. Partner check-in confirmed (header). Read the script through once, then do it. (The [browser version](../Interactive%20Tools/Day%2002/box-inventory.html) exists if paper is genuinely impossible today; paper is better for this one, because the page you produce goes into your course folder and comes back out in Module 9.)
+20 minutes. Paper and pen. Phone face-down, in another room if possible. Partner check-in confirmed (header). Read the script through once, then do it. (The [browser version](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2002/box-inventory.html) exists if paper is genuinely impossible today; paper is better for this one, because the page you produce goes into your course folder and comes back out in Module 9.)
 
 > **Script.**
 >
@@ -244,7 +244,7 @@ For now: the **Box** is structural, the survival-and-protection thoughtware runn
 
 > **Variation B — the has-glue / is-glue switch (~10 min).** If the inventory keeps you in your head, or you want to drill disidentification at the level of grammar, run this instead of or after the inventory. Sit, paper and pen, phone face down. Write five sentences about yourself beginning *"I am ___."*, whatever comes: *I am a perfectionist. I am anxious. I am the responsible one. I am bad with money.* Write fast. Read them aloud, one at a time, and notice what your body does and where each sentence locates you: *inside* the thing or *next to* it. Now rewrite each in the *"I have"* form: *I am a perfectionist* → *I have a perfectionist pattern*; *I am anxious* → *I have anxiety in me right now*; *I am bad with money* → *I have a Box pattern around money.* Read the *I have* set aloud, slowly, and notice the difference this time: more space, more distance, less weight, more choice (or whether the Box objects: *"no, but I really am this"* is a Box defense; keep going). For the last two minutes, pick one and say it both ways, three times slowly: *I am ___ / I have ___.* Feel the gap between standing inside the structure and standing next to it. That small distance between *am* and *have* is the doorway into every other practice the course will ask of you.
 
-If during the practice you feel ungrounded (far away from yourself, room hazy, breath shallow, the inventory starting to feel like an attack): **stop** and use the 60-second grounding script ([ground.html](../Interactive%20Tools/ground.html)). The Box can experience being looked at as a small death. Brief ungroundedness as identification loosens is information, not a problem.
+If during the practice you feel ungrounded (far away from yourself, room hazy, breath shallow, the inventory starting to feel like an attack): **stop** and use the 60-second grounding script ([ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html)). The Box can experience being looked at as a small death. Brief ungroundedness as identification loosens is information, not a problem.
 
 ---
 
@@ -300,11 +300,11 @@ Journal at your own pace. Longhand if you can. Do not write the answers your Box
 
 Module 2 is **Medium-intensity**, the highest of the front-half modules, which is why its header asks for the partner check-in before the practice. The cognitive content is moderate; the disidentification move is the energetic load. For most learners it lands as relief: *oh, that's the Box, that's not me.* For some it lands briefly as ungroundedness: *if that's the Box, then who am I?* Both are normal.
 
-- **Brief disorientation after the inventory or the disidentification sentence.** When identification with the Box loosens, some learners report a few minutes of floating or "who am I?" sensations. This is the structure giving a millimetre of slack. **Use the 60-second grounding script** ([ground.html](../Interactive%20Tools/ground.html), or Script 1 in the [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md)). Do not "push through" disorientation; that is the Box trying to take the inventory back.
+- **Brief disorientation after the inventory or the disidentification sentence.** When identification with the Box loosens, some learners report a few minutes of floating or "who am I?" sensations. This is the structure giving a millimetre of slack. **Use the 60-second grounding script** ([ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html), or Script 1 in the [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md)). Do not "push through" disorientation; that is the Box trying to take the inventory back.
 - **The Gremlin gets loud.** In the 24 hours after looking at their Box for the first time, some learners feel a strong urge to declare the course is nonsense, pick a fight, quit, or numb out. That is the Gremlin protecting the Box. Notice it. Name it. Don't act on it. If you are actually about to act on it: call your partner or witness. A 90-second voice message usually defuses it. (Solo path: write the urge in the Beep! Book in flat lines, then take a ten-minute walk before deciding anything.)
 - **Mistaking the Box for the self.** A common failure mode is treating "I have a box" as new self-criticism: *I am bad because I have a box.* **The Box is not the enemy.** The Box kept you alive. The work is to disidentify, not to attack. If the inventory becomes a self-flagellation list, stop, ground, re-read *"I have a box. I am not my box,"* and resume only when the energy is neutral.
 
-If at any point you notice you are floating, dissociating, or shutting down: stop, ground, decide. This course is not therapy. If looking at your Box surfaces material clearly bigger than this module was built to hold, use the [Referral List](../Facilitator%20Resources/Referral%20List.md) and contact the CM. The Box will still be here next week.
+If at any point you notice you are floating, dissociating, or shutting down: stop, ground, decide. This course is not therapy. If looking at your Box surfaces material clearly bigger than this module was built to hold, use the [Referral List](../../courses/maps-and-processes-from-expand-the-box/Resources/Referral%20List.md) and contact the CM. The Box will still be here next week.
 
 ---
 
@@ -334,11 +334,11 @@ One line each, no more (solo or witness path: same lines, into the Beep! Book):
 
 ## Close the loop (5 minutes)
 
-On the three-word scale from the [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md) (*not yet / starting / landed in my body*), rate yourself on two statements: *"I can describe one surface-layer Box pattern of mine neutrally, without making it wrong"* and *"I can feel the difference between 'I am' and 'I have' in my body, not just explain it."* Rate in the direction of "not yet"; a *not yet* means one more pass at the inventory or Variation B before Module 3, and nothing more than that.
+On the three-word scale from the [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md) (*not yet / starting / landed in my body*), rate yourself on two statements: *"I can describe one surface-layer Box pattern of mine neutrally, without making it wrong"* and *"I can feel the difference between 'I am' and 'I have' in my body, not just explain it."* Rate in the direction of "not yet"; a *not yet* means one more pass at the inventory or Variation B before Module 3, and nothing more than that.
 
-Add today's one-distinction entry to [My Map Book](../Practice/My%20Map%20Book.md): one distinction in your own words, one lived example.
+Add today's one-distinction entry to [My Map Book](../../courses/maps-and-processes-from-expand-the-box/Practice/My%20Map%20Book.md): one distinction in your own words, one lived example.
 
-Stepped away and coming back later? Use [Coming Back](../Practice/Coming%20Back.md). The inventory page will still be in the folder.
+Stepped away and coming back later? Use [Coming Back](../../courses/maps-and-processes-from-expand-the-box/Practice/Coming%20Back.md). The inventory page will still be in the folder.
 
 ---
 

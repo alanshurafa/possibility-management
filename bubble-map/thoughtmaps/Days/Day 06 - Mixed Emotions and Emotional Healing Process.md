@@ -4,12 +4,12 @@
 |---|---|
 | **Intensity** | **HIGH.** Partner check-in required before starting; no override. **Partner debrief also required after.** See the consent check below, and the unlock checklist in the [Glossary](../../courses/maps-and-processes-from-expand-the-box/Resources/Glossary%20of%20PM%20Distinctions.md). |
 | **Sittings** | 3 (break points marked in the text) |
-| **Tools for this module** | Study the map: [M11 · Mixed Emotions](../Map%20Atlas/M11%20-%20Mixed%20Emotions.html) · [M12 · Emotional Healing Process](../Map%20Atlas/M12%20-%20Emotional%20Healing%20Process.html) · [M39 · Map of Optional Healing Process](../Map%20Atlas/M39%20-%20Map%20of%20Optional%20Healing%20Process.html) · [M40 · EHP Learnings](../Map%20Atlas/M40%20-%20EHP%20Learnings.html) · [M38 · EHP Spaceholding Twins](../Map%20Atlas/M38%20-%20EHP%20Spaceholding%20Twins.html) · Run the practice: [EHP Walker](../Interactive%20Tools/Day%2006/ehp-walker.html) (gated) |
-| **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../Facilitator%20Resources/Video%20Manifest.md). |
+| **Tools for this module** | Study the map: [M11 · Mixed Emotions](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M11%20-%20Mixed%20Emotions.html) · [M12 · Emotional Healing Process](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M12%20-%20Emotional%20Healing%20Process.html) · [M39 · Map of Optional Healing Process](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M39%20-%20Map%20of%20Optional%20Healing%20Process.html) · [M40 · EHP Learnings](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M40%20-%20EHP%20Learnings.html) · [M38 · EHP Spaceholding Twins](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M38%20-%20EHP%20Spaceholding%20Twins.html) · Run the practice: [EHP Walker](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2006/ehp-walker.html) (gated) |
+| **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../../courses/maps-and-processes-from-expand-the-box/Resources/Video%20Manifest.md). |
 
-**Daily spine:** Phase B — morning sit: Beep! Book + Feelings Form bar reading (8-10 min). See [Daily Practice Spine](../Practice/Daily%20Practice%20Spine.md).
+**Daily spine:** Phase B — morning sit: Beep! Book + Feelings Form bar reading (8-10 min). See [Daily Practice Spine](../../courses/maps-and-processes-from-expand-the-box/Practice/Daily%20Practice%20Spine.md).
 
-> **Grounding.** Script 1 (the 60-second universal script) is in [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). The gated practice tool for this module carries a **GROUND NOW** button, and the script stands alone at [ground.html](../Interactive%20Tools/ground.html). Know both routes before you start. You will use one of them inside this module, most likely more than once.
+> **Grounding.** Script 1 (the 60-second universal script) is in [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). The gated practice tool for this module carries a **GROUND NOW** button, and the script stands alone at [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html). Know both routes before you start. You will use one of them inside this module, most likely more than once.
 
 ---
 
@@ -23,14 +23,14 @@
 > - I am not in acute crisis, not under the influence, not within 60 days of a major loss.
 > - I am not planning to use this module as a substitute for trauma therapy. (If I have unprocessed trauma, I am doing this with my clinician alongside, or I am pausing this module.)
 > - I know the solo practice's **hard stop**: I stop before Position 3 if intensity passes 40%, if I lose present-time orientation, or if the original event becomes vivid in body memory.
-> - I know how to ground, and I know where the GROUND NOW button and [ground.html](../Interactive%20Tools/ground.html) are.
+> - I know how to ground, and I know where the GROUND NOW button and [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html) are.
 > - I know how to reach the CM if I need to.
 >
 > If any of the above is not true, pause and come back when it is. There is no skip and no override on this check. If all are true and you choose to continue, take a slow breath and begin.
 >
 > **Reading this without a cohort or partner?** The teaching in this module, the unmixing micro-practice, and the observation experiments are fine to run solo. **The solo EHP practice is strictly deferred until you have a live witness** recruited on the Module 0 seven-line agreement (the debrief is part of the practice, not decoration), and Demon work (Module 9) carries the same line. If anything surfaces that you cannot ground on your own, [findahelpline.com](https://findahelpline.com) lists crisis lines for every country.
 
-> **Readiness check (10 seconds).** Can you tell a feeling from an emotion, and locate one of the four feelings as a body sensation (Module 5)? The EHP applied to material you cannot yet feel is theatre. If the feeling/emotion distinction is still abstract, re-read [M10](../Map%20Notes/M10%20-%20New%20Map%20of%20Feelings.md) and [M11](../Map%20Notes/M11%20-%20Mixed%20Emotions.md) first. (Full self-check: [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md), Part 2.)
+> **Readiness check (10 seconds).** Can you tell a feeling from an emotion, and locate one of the four feelings as a body sensation (Module 5)? The EHP applied to material you cannot yet feel is theatre. If the feeling/emotion distinction is still abstract, re-read [M10](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M10%20-%20New%20Map%20of%20Feelings.md) and [M11](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M11%20-%20Mixed%20Emotions.md) first. (Full self-check: [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md), Part 2.)
 
 > **If your partner has gone quiet.** This module is partner-gated for a reason: you should not do it alone, and Module 6's EHP debrief is partnered by design. But a silent partner must never strand you. If your partner has not responded, **message your CM**. There is a real fallback (a witness partner, or a CM-held exchange) so you are accompanied through the "after." Do not run the EHP practice with no one to debrief with, and do not let a non-responsive pairing stall you indefinitely. The fallback is yours to ask for.
 
@@ -46,7 +46,7 @@ Free recall on Module 5. No notes, no peeking.
 
 ## Step 0 — center (5 minutes)
 
-Run Script 2 (5 min centering) from [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module.
+Run Script 2 (5 min centering) from [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module.
 
 **Sitting 1 of 3 starts here.**
 
@@ -58,7 +58,7 @@ To install the two distinctions that turn yesterday's map into today's tool: **m
 
 Module 5 named what feelings and emotions are. Module 6 is where you start working with them. Specifically: you learn the shape of a mixed emotion, you learn the **six positions of the EHP map (Position 0 through Position 5)**, and you do a **solo EHP-map practice on small stored emotion only**. Canonical EHP requires a live witness; this module is not that. What you do here is a rep: small material, the 40% hard stop before Position 3, and the partner debrief afterward. By the end of this module you will know, from your own experience, the difference between **expressing an emotion** (which leaks it onto people) and **processing an emotion** (which moves it through with structure).
 
-This module relies on Module 5's distinctions being live: feeling vs. emotion, the four feelings, the Numbness Bar. If those are still abstractions for you, pause and re-read M08, M09, M10 before continuing. Your morning bar reading continues through all of this, and from today it earns its Mixed column: when a morning number arrives as two feelings tangled together, tick **Mixed** in the [Feelings Form](../Practice/Feelings%20Form.md) row and name the pair if you can. That one tick is this module's teaching running as a daily instrument. And before Sitting 1, read your rows since Module 5 once, two minutes: which bars moved, which stayed flat. This is the first of the three row re-reads the course schedules (here, Module 7, Module 10).
+This module relies on Module 5's distinctions being live: feeling vs. emotion, the four feelings, the Numbness Bar. If those are still abstractions for you, pause and re-read M08, M09, M10 before continuing. Your morning bar reading continues through all of this, and from today it earns its Mixed column: when a morning number arrives as two feelings tangled together, tick **Mixed** in the [Feelings Form](../../courses/maps-and-processes-from-expand-the-box/Practice/Feelings%20Form.md) row and name the pair if you can. That one tick is this module's teaching running as a daily instrument. And before Sitting 1, read your rows since Module 5 once, two minutes: which bars moved, which stayed flat. This is the first of the three row re-reads the course schedules (here, Module 7, Module 10).
 
 ---
 
@@ -115,7 +115,7 @@ Spread the module across 3–4 days. Do not stack the solo EHP and the partner "
 
 ![Map of Mixed Emotions](../Maps/M11.png)
 
-*▶ [Study M11 in the Map Atlas →](../Map%20Atlas/M11%20-%20Mixed%20Emotions.html)*
+*▶ [Study M11 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M11%20-%20Mixed%20Emotions.html)*
 
 Study the map before reading on. It sits between the New Map of Feelings (M10) and the Emotional Healing Process (M12): M10 names what feelings are, this map names what they *become* when they cannot flow, and M12 is the practice that puts them back into motion. Notice it does not show four clean energies. It shows tangles: two or three feelings knotted together with the past event that froze them.
 
@@ -155,7 +155,7 @@ Note what is *not* on this list: "frustration," "irritation," "moodiness," "burn
 
 ![Map of Optional Healing Process](../Maps/M39.png)
 
-*▶ [Study M39 in the Map Atlas →](../Map%20Atlas/M39%20-%20Map%20of%20Optional%20Healing%20Process.html)*
+*▶ [Study M39 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M39%20-%20Map%20of%20Optional%20Healing%20Process.html)*
 
 Give the map a full minute before the words. Six stations down the page, drawn as a path: the golden cube of workspace at the top, two figures making contact, sounds before words, the liquid-state cloud, the old-decision/new-decision arrow, and a heart at the close. (The map numbers its stations 1 through 6; the module names the same stations Position 0 through Position 5. Same path, two numbering conventions; the course uses the 0–5 names throughout.)
 
@@ -176,7 +176,7 @@ The word to sit with is in the title: **optional**. Nobody heals you. Nothing ma
 
 ![Map of Emotional Healing Process](../Maps/M12.png)
 
-*▶ [Study M12 in the Map Atlas →](../Map%20Atlas/M12%20-%20Emotional%20Healing%20Process.html)*
+*▶ [Study M12 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M12%20-%20Emotional%20Healing%20Process.html)*
 
 Open this map side-by-side with the module and keep it there for the rest of this section. Take its shape in before reading: six positions in relationship, not a numbered staircase. You do not march through them in order. You find yourself in one, the witness helps you locate yourself, you move when the material moves you. The positions are the terrain; the path is yours.
 
@@ -232,7 +232,7 @@ The witness's energy of being present is the medicine. That sounds soft. It is n
 
 ![EHP Spaceholding Twins](../Maps/M38.png)
 
-*▶ [Study M38 in the Map Atlas →](../Map%20Atlas/M38%20-%20EHP%20Spaceholding%20Twins.html)*
+*▶ [Study M38 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M38%20-%20EHP%20Spaceholding%20Twins.html)*
 
 Stop here and take the map in. Shape first, labels second. Two columns under two familiar names, **Go!** and **Beep!**: the Module 4 rapid-learning grammar, applied to the witness's own craft. Spaceholding is a learnable skill with reps and design data like any other, and this map is its field log. The Go! column is what works: keep the client's attention on the emotion's expression rather than on its vocabulary; speak up, because a witness who mumbles hands the client doubt; be assertive enough that the container is unmistakably held, and hold it steadily even while the client's other feelings surge. The Beep! column is the classic spaceholder errors, each one a design specification: indecisive language ("um, maybe you could…") that drops the container; jumping between emotions instead of letting one complete; shouting an encouraging *"Go!"* in an angry tone while the client is in sadness, which collides with the feeling instead of holding it; and the Rescuer's classic, doing the client's process *for* them. You will hold space for exactly one thing this module: your partner's debrief. These columns apply at that scale too. When you catch yourself advising mid-debrief, that is a Beep!, and it goes in your Beep! Book with a Shift! line under it like any other.
 
@@ -245,7 +245,7 @@ Stop here and take the map in. Shape first, labels second. Two columns under two
 
 ![EHP Learnings](../Maps/M40.png)
 
-*▶ [Study M40 in the Map Atlas →](../Map%20Atlas/M40%20-%20EHP%20Learnings.html)*
+*▶ [Study M40 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M40%20-%20EHP%20Learnings.html)*
 
 The map first. The text below assumes you have seen it. A second Go!/Beep! card, harvested from many EHPs, and it describes the client's discipline as much as the spaceholder's. The Go! column: the feeling is found *in the body*; the body leads and the words follow; the client gets space to experience rather than narrate; the voice stays even and strong; both people are on one team; the emotion is sensed where it actually sits, right at the surface. The Beep! column is a catalog of the ways the process gets stolen: performing instead of feeling; distractions; telling the client what they feel; firing too many questions too fast; the verdict *"you are doing this"*; coaching when the moment asked for witnessing; thinking over feeling; and managing the client toward a goal (the subtle one, because a goal-shaped EHP is no longer a discovery). If you keep one line from this map for today's solo practice, keep **thinking over feeling**. Every learner hits the moment where the mind offers a tidy explanation in exchange for not feeling the next wave. The explanation is the Beep!.
 
@@ -289,7 +289,7 @@ The EHP is **not** trauma processing. Trauma, both single-incident (assault, acc
 
 ## Embodied practice (solo) — Small Solo EHP
 
-A single concrete practice. **30–45 minutes.** Done alone, in a room you will not be interrupted in. You have: a chair, water, your Beep! Book, the grounding script open in front of you, and your phone within reach in case you need to voice-message your partner. The [EHP Walker](../Interactive%20Tools/Day%2006/ehp-walker.html) walks the same positions on screen, behind the same consent gate, with the GROUND NOW button; paper and this script work exactly as well. **You are picking a *small* stored emotion you have been carrying for a while.** Not a major one. Not anything trauma-coded. The smallest one that still has some charge: a recurring irritation, a small old sadness, a low-grade fear about a specific situation. Quality of the rep, not size of the material.
+A single concrete practice. **30–45 minutes.** Done alone, in a room you will not be interrupted in. You have: a chair, water, your Beep! Book, the grounding script open in front of you, and your phone within reach in case you need to voice-message your partner. The [EHP Walker](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2006/ehp-walker.html) walks the same positions on screen, behind the same consent gate, with the GROUND NOW button; paper and this script work exactly as well. **You are picking a *small* stored emotion you have been carrying for a while.** Not a major one. Not anything trauma-coded. The smallest one that still has some charge: a recurring irritation, a small old sadness, a low-grade fear about a specific situation. Quality of the rep, not size of the material.
 
 **The hard stop, before you begin:** you stop before Position 3 if intensity passes **40%**, if you lose present-time orientation, or if the original event becomes vivid in body memory. You will meet this rule again at its point of use inside the script. It is not a suggestion. Read the script through once before you do it.
 
@@ -349,7 +349,7 @@ A single concrete practice. **30–45 minutes.** Done alone, in a room you will 
 
 This is a High day. Close it deliberately:
 
-- **Now:** run **Script 5, the dissolution script (8 min)**, from [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md).
+- **Now:** run **Script 5, the dissolution script (8 min)**, from [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md).
 - **This evening:** run **Script 9, pre-sleep grounding (4 min)**, before bed. EHP material likes to keep working at 3 a.m.; Script 9 hands it to sleep cleanly.
 
 > **Next morning — three questions (2 minutes, before the daily sit).**
@@ -386,7 +386,7 @@ The second of three scheduled teach-backs (the first ran at Module 3; the third 
 
 1. **Pick one map from each module:** Module 4 (Feedback and Coaching, M25, or Rapid Learning, M26) · Module 5 (Old Map of Feelings, M08, Numbness Bar, M09, or New Map of Feelings, M10) · Module 6 (Mixed Emotions, M11, or the EHP, M12).
 2. **Explain each to your partner in your own words**, two to three minutes per map, no notes, as if your partner had never met it. Live call or voice message both work. Your partner holds meaning-listening: no correcting, no quizzing, no filling in.
-3. **Then read the card.** For each map, open its Map Note (e.g., [M26](../Map%20Notes/M26%20-%20Rapid%20Learning.md), [M10](../Map%20Notes/M10%20-%20New%20Map%20of%20Feelings.md), [M11](../Map%20Notes/M11%20-%20Mixed%20Emotions.md)) and read its "How to explain it verbally" paragraph aloud. Both of you listen for what your version carried and what it dropped.
+3. **Then read the card.** For each map, open its Map Note (e.g., [M26](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M26%20-%20Rapid%20Learning.md), [M10](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M10%20-%20New%20Map%20of%20Feelings.md), [M11](../../courses/maps-and-processes-from-expand-the-box/Map%20Notes/M11%20-%20Mixed%20Emotions.md)) and read its "How to explain it verbally" paragraph aloud. Both of you listen for what your version carried and what it dropped.
 4. **Name one gap each, yourself.** *"I taught the EHP without the witness, the container. That is where my next rep goes."* Nobody grades this; the gap you name yourself is calibration, and it goes in the Beep! Book.
 5. **Swap roles** per map if you are working live; async, your partner records their three teach-backs in reply. Solo path: teach the three maps to your voice recorder, listen back the next day, one Beep! line per map: *where the words ran out.*
 
@@ -429,7 +429,7 @@ Journal at your own pace. Longhand if you can.
 
 Module 6 is **High intensity**: the most direct piece of inner work the course teaches. Specific things to expect:
 
-- **Sadness that doesn't seem to stop.** "Grief gates" can open: old losses arriving in a wave that exceeds the small EHP container. *Cue:* the crying does not arrive in 3–5 minute waves with arrival/peak/release; it feels like falling without floor. **Ground first. Stop the practice today. Voice-message your partner.** (Script 6 in the [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md) is built for exactly this.) If the gate stays open more than 12 hours and you are unable to function, contact the CM. A grief gate sometimes needs a grief-aware coach or therapist; PM does not pretend to be that container.
+- **Sadness that doesn't seem to stop.** "Grief gates" can open: old losses arriving in a wave that exceeds the small EHP container. *Cue:* the crying does not arrive in 3–5 minute waves with arrival/peak/release; it feels like falling without floor. **Ground first. Stop the practice today. Voice-message your partner.** (Script 6 in the [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md) is built for exactly this.) If the gate stays open more than 12 hours and you are unable to function, contact the CM. A grief gate sometimes needs a grief-aware coach or therapist; PM does not pretend to be that container.
 - **Anger surfacing toward parents (living or dead).** The classic Module 6 occurrence. The Old Map work made visible whose rules you have been carrying; the EHP today makes the anger underneath available. **It is anger for the EHP — not for the phone call.** Do not call your parents today. Do not write the letter today. Process the anger in the container; let the energy return; let a night of sleep pass. Any real-world action comes from your adult self in normal state, not from the EHP. Voice-message your partner.
 - **Fear of being permanently changed.** *"What if I can't go back?"* The Box reacting to a real shift. The shift is real, and the change is not damage. Ground. Slow down. Notice you can still walk, eat, breathe. The fear is information about the Box's investment in the prior configuration, not evidence anything has gone wrong.
 - **Re-traumatization risk for learners with unprocessed trauma.** If you have unprocessed trauma (developmental trauma, abuse history, single-incident trauma still producing flashbacks or dissociation), **the EHP is the wrong instrument**. Right next move: a qualified trauma clinician with a trauma-built protocol. Do not push through. The course will be here.
@@ -454,7 +454,7 @@ Module 6 is **High intensity**: the most direct piece of inner work the course t
 - Hospitalization-grade nervous system event (panic that does not resolve, severe somatic dysregulation, mania).
 - You are in concurrent care and the material exceeds what your weekly session can hold. Today.
 
-The universal grounding script applies at all times: Script 1, the GROUND NOW button in the day tool, or [ground.html](../Interactive%20Tools/ground.html). Default action when uncertain: ground and pause. The course losing 10 minutes to caution is fine. Pushing through what needed a pause is not. EHP is in scope; trauma processing is not. The distinction is structural, not a slogan. Close the practice day with Script 5, and the evening with Script 9, as wired above.
+The universal grounding script applies at all times: Script 1, the GROUND NOW button in the day tool, or [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html). Default action when uncertain: ground and pause. The course losing 10 minutes to caution is fine. Pushing through what needed a pause is not. EHP is in scope; trauma processing is not. The distinction is structural, not a slogan. Close the practice day with Script 5, and the evening with Script 9, as wired above.
 
 ---
 
@@ -492,9 +492,9 @@ Do not post the content of your EHP. The cohort feed is not the container for th
 
 ## Close the loop (5 minutes)
 
-1. **Self-check, three-word scale** (not yet · starting · landed in my body; the scale from the [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md)): *I can name the components of a mixed emotion I am carrying, and I know, with specific signals, what is in scope for an EHP and what needs a clinician.* Say your rating out loud. No score, no log, just the honest word.
-2. **My Map Book entry.** Add one page to [My Map Book](../Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week. Two sentences is enough.
-3. **Re-entry line.** A High module is exactly where a pause can turn into a silence. If that happens, come back through [Coming Back](../Practice/Coming%20Back.md): a gap handled cleanly is a rep, not a debt.
+1. **Self-check, three-word scale** (not yet · starting · landed in my body; the scale from the [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md)): *I can name the components of a mixed emotion I am carrying, and I know, with specific signals, what is in scope for an EHP and what needs a clinician.* Say your rating out loud. No score, no log, just the honest word.
+2. **My Map Book entry.** Add one page to [My Map Book](../../courses/maps-and-processes-from-expand-the-box/Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week. Two sentences is enough.
+3. **Re-entry line.** A High module is exactly where a pause can turn into a silence. If that happens, come back through [Coming Back](../../courses/maps-and-processes-from-expand-the-box/Practice/Coming%20Back.md): a gap handled cleanly is a rep, not a debt.
 
 The integration pause comes next, with its consolidation rep inside it. Then Module 7: the drama your cleared emotional body can finally see.
 

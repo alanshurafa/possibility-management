@@ -5,17 +5,17 @@
 | **Intensity** | Low |
 | **Sittings** | 3 (break points are marked in the module) |
 | **Partner check-in** | No. Your container from Module 0 must be in place: partner or witness confirmed, or the solo defer-list set. |
-| **Tools for this module** | Study the map: [M01 The Chain](../Map%20Atlas/M01%20-%20New%20Context%20%28the%20chain%29.html) · [M24 Levels of Responsibility](../Map%20Atlas/M24%20-%20Levels%20of%20Responsibility.html) · [M32 Responsibility and Culture](../Map%20Atlas/M32%20-%20Map%20of%20Responsibility%20and%20Culture.html) · [M28 Gameworld](../Map%20Atlas/M28%20-%20Gameworld.html) — Run the practice: [the chain](../Interactive%20Tools/Day%2001/the-chain.html) · [four levels](../Interactive%20Tools/Day%2001/four-levels.html) · [red-pill ceremony](../Interactive%20Tools/Day%2001/red-pill-ceremony.html) |
+| **Tools for this module** | Study the map: [M01 The Chain](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M01%20-%20New%20Context%20%28the%20chain%29.html) · [M24 Levels of Responsibility](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M24%20-%20Levels%20of%20Responsibility.html) · [M32 Responsibility and Culture](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M32%20-%20Map%20of%20Responsibility%20and%20Culture.html) · [M28 Gameworld](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M28%20-%20Gameworld.html) — Run the practice: [the chain](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2001/the-chain.html) · [four levels](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2001/four-levels.html) · [red-pill ceremony](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2001/red-pill-ceremony.html) |
 
-**Daily spine:** Phase A — Beep! Book morning capture (3-5 min). See [Daily Practice Spine](../Practice/Daily%20Practice%20Spine.md).
+**Daily spine:** Phase A — Beep! Book morning capture (3-5 min). See [Daily Practice Spine](../../courses/maps-and-processes-from-expand-the-box/Practice/Daily%20Practice%20Spine.md).
 
-**Videos:** The written module is complete on its own. Videos are optional enrichment; see the [Video Manifest](../Facilitator%20Resources/Video%20Manifest.md).
+**Videos:** The written module is complete on its own. Videos are optional enrichment; see the [Video Manifest](../../courses/maps-and-processes-from-expand-the-box/Resources/Video%20Manifest.md).
 
 ---
 
 ## Before you start — recall (5 minutes)
 
-Module 0 had no map to redraw, so the warm-up is verbal. Close the files. Out loud, from memory: name the three container paths, and the path you chose. Then name the steps of the Beep! Book morning capture, in order. Then say what the two pause beats in your schedule are and where they sit. Now open [Module 00](Day%2000%20-%20Start%20Here%20and%20Getting%20Your%20Container.md) and check yourself against it. Gaps are normal; finding them is the point of the warm-up. From Module 2 onward, this slot is always the same: redraw the prior module's map from memory, say its core distinction out loud, then check against the map.
+Module 0 had no map to redraw, so the warm-up is verbal. Close the files. Out loud, from memory: name the three container paths, and the path you chose. Then name the steps of the Beep! Book morning capture, in order. Then say what the two pause beats in your schedule are and where they sit. Now open [Module 00](../../courses/maps-and-processes-from-expand-the-box/Course/module-00.html) and check yourself against it. Gaps are normal; finding them is the point of the warm-up. From Module 2 onward, this slot is always the same: redraw the prior module's map from memory, say its core distinction out loud, then check against the map.
 
 ---
 
@@ -58,7 +58,7 @@ By the end of this module you will:
 
 | Step | Time | What you do |
 |---|---|---|
-| 0 | 5 min | Run Script 2 (5 min centering) from the [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module. |
+| 0 | 5 min | Run Script 2 (5 min centering) from the [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). Then open the module. |
 | 1 | 10 min | Recall warm-up (above), read this header, scan the module |
 | 2 | 45 min | Read **Concept teaching notes** part one: context and the chain, with the chain-walk micro-practice inline |
 | 3 | 35 min | Read part two: levels of responsibility, responsibility and culture, the gameworld |
@@ -92,7 +92,7 @@ The shift of context is the shift the course is asking you to make. Not for the 
 
 ![New Context Chain — Possibility Management map](../Maps/M01.png)
 
-*▶ [Study M01 in the Map Atlas →](../Map%20Atlas/M01%20-%20New%20Context%20%28the%20chain%29.html)*
+*▶ [Study M01 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M01%20-%20New%20Context%20%28the%20chain%29.html)*
 
 Study the map before reading on. Notice the arrow: it runs one direction only, left to right, and the leftmost link, *context*, is the one drawn first and the one you can least see. That single direction is the whole teaching.
 
@@ -114,7 +114,7 @@ One thing the arrow is telling you that is easy to miss: **the chain is not a se
 
 This course works upstream.
 
-> **Micro-practice — the chain-walk (10 minutes).** Do this now, before reading on, if you have floor space; otherwise mark it and run it during the embodied practice sitting. Find a stretch of floor about seven steps long and mark the spots if you can: a coin, a post-it, anything. Name the seven links out loud, walking one step per link, left to right: *context · thoughtware · thoughtmaps · options · choices · behavior · results.* Now pick one specific recurring result you do not like: a repeated argument, a stuck pattern at work, an avoidance you keep making. Stand on the **results** spot and name it out loud in one sentence. Then walk *backwards*, one step at a time, asking out loud on each spot: *what is the link behind this one?* Behavior behind the result. Choice behind the behavior. Option behind the choice. Map behind the option. Thoughtware behind the map. **Context behind the thoughtware.** When you reach the **context** spot, stop and stand still for sixty seconds. You do not have to name the context perfectly. You only have to notice you are standing on the leftmost link, the one you cannot normally see, and that this is where the result actually started. Walk forward once more, slowly, naming the links. Sit, and write two sentences in your Beep! Book about what you noticed on the leftmost spot. **What to expect:** the backwards walk usually stalls between *option* and *map*; standing still and breathing there is the rep, not a failure of the practice. (The browser version of this walk is [the chain tool](../Interactive%20Tools/Day%2001/the-chain.html), if floor space is impossible today.)
+> **Micro-practice — the chain-walk (10 minutes).** Do this now, before reading on, if you have floor space; otherwise mark it and run it during the embodied practice sitting. Find a stretch of floor about seven steps long and mark the spots if you can: a coin, a post-it, anything. Name the seven links out loud, walking one step per link, left to right: *context · thoughtware · thoughtmaps · options · choices · behavior · results.* Now pick one specific recurring result you do not like: a repeated argument, a stuck pattern at work, an avoidance you keep making. Stand on the **results** spot and name it out loud in one sentence. Then walk *backwards*, one step at a time, asking out loud on each spot: *what is the link behind this one?* Behavior behind the result. Choice behind the behavior. Option behind the choice. Map behind the option. Thoughtware behind the map. **Context behind the thoughtware.** When you reach the **context** spot, stop and stand still for sixty seconds. You do not have to name the context perfectly. You only have to notice you are standing on the leftmost link, the one you cannot normally see, and that this is where the result actually started. Walk forward once more, slowly, naming the links. Sit, and write two sentences in your Beep! Book about what you noticed on the leftmost spot. **What to expect:** the backwards walk usually stalls between *option* and *map*; standing still and breathing there is the rep, not a failure of the practice. (The browser version of this walk is [the chain tool](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2001/the-chain.html), if floor space is impossible today.)
 
 **Common misunderstandings about the chain.**
 
@@ -136,7 +136,7 @@ The next module goes deep on this. For now: thoughtware is not your opinions, be
 
 ![Levels of Responsibility — Possibility Management map](../Maps/M24.png)
 
-*▶ [Study M24 in the Map Atlas →](../Map%20Atlas/M24%20-%20Levels%20of%20Responsibility.html)*
+*▶ [Study M24 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M24%20-%20Levels%20of%20Responsibility.html)*
 
 Stop here and take the map in. Shape first, labels second. It shows three levels and what each one *produces*: **child** produces blame, guilt, suffering; **adult** is your ability to create results; **radical** is consciousness in action. Notice the map files blame, guilt and suffering at child level on purpose; that placement is the teaching. (The course names four levels; the map shows the three primary ones, with *adolescent* as the transitional position between child and adult.) The word does not soften or intensify as you move up. It changes meaning, because each level is a different context. This is the chain again: context determines what the word means. Said from child level, "responsibility" means burden; said from radical, the same five syllables mean authorship.
 
@@ -163,7 +163,7 @@ Radical responsibility is **not** taking on everyone else's stuff, and it is **n
 
 ![Map of Responsibility and Culture — Possibility Management map](../Maps/M32.png)
 
-*▶ [Study M32 in the Map Atlas →](../Map%20Atlas/M32%20-%20Map%20of%20Responsibility%20and%20Culture.html)*
+*▶ [Study M32 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M32%20-%20Map%20of%20Responsibility%20and%20Culture.html)*
 
 Give the map a full minute before the words. It plots a population curve over the same levels you just learned: number of people on the vertical axis, child through radical on the horizontal. The tall hump sits over child and teen. That hump is labeled **mainstream modern culture**. The long thin tail out toward high and radical responsibility is labeled **culture creatives**: the people sourcing next cultures.
 
@@ -181,7 +181,7 @@ Two consequences follow. First: when you said the word *responsibility* and your
 
 ![Gameworld — Possibility Management map](../Maps/M28.png)
 
-*▶ [Study M28 in the Map Atlas →](../Map%20Atlas/M28%20-%20Gameworld.html)*
+*▶ [Study M28 in the Map Atlas →](../../courses/maps-and-processes-from-expand-the-box/Map%20Atlas/M28%20-%20Gameworld.html)*
 
 The map first; the text below assumes you have seen it. A **gameworld is a field of human commitment**. That is the entire definition, and every word carries weight. *Field*: it has an inside and an outside; you are in it or you are not. *Human*: it does not exist in nature; people bring it into being and people sustain it. *Commitment*: it is held together not by walls but by what the people inside have agreed to keep doing. The map names the three parts that make any field of commitment legible, and the red-pill choice you are about to make is the act of entering one.
 
@@ -210,7 +210,7 @@ Here is why the map matters. Most of patriarchal life runs as **unconscious game
 
 ## Embodied practice (solo) — The red-pill ceremony
 
-This practice is the analogue of the live ceremony where, in an in-person ETB, the trainer asks "blue pill or red pill?" and gives everyone 90 seconds to walk out and get their money back if they choose. Online and async, you do it for yourself. There is no map image for this one; the choice is taught in text and made in your body, which is where it was always going to be made anyway. (A guided browser version exists: [the red-pill ceremony tool](../Interactive%20Tools/Day%2001/red-pill-ceremony.html). The script below is the practice; the tool is a convenience.)
+This practice is the analogue of the live ceremony where, in an in-person ETB, the trainer asks "blue pill or red pill?" and gives everyone 90 seconds to walk out and get their money back if they choose. Online and async, you do it for yourself. There is no map image for this one; the choice is taught in text and made in your body, which is where it was always going to be made anyway. (A guided browser version exists: [the red-pill ceremony tool](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/Day%2001/red-pill-ceremony.html). The script below is the practice; the tool is a convenience.)
 
 It takes 15 to 20 minutes. Find a place where you will not be interrupted. Read the script all the way through once, then do it.
 
@@ -290,7 +290,7 @@ The format is fixed for the whole course: **what I will do / by when / what I wi
 
 **Callback rep (Module 00's instrument):** in tomorrow's morning capture, step 4 is "name today's live experiment." Name this one, out loud, in its three-part form. That single sentence each morning is what keeps an experiment an experiment instead of a vague intention.
 
-*A quiet line for a few readers:* if holding a new stance in a particular relationship could put your safety, housing, or income at risk, do not run experiment 1 in that relationship. Every experiment has a lower-stakes variant; see the variant column in the [Experiment Bank](../Facilitator%20Resources/Experiment%20Bank.md).
+*A quiet line for a few readers:* if holding a new stance in a particular relationship could put your safety, housing, or income at risk, do not run experiment 1 in that relationship. Every experiment has a lower-stakes variant; see the variant column in the [Experiment Bank](../../courses/maps-and-processes-from-expand-the-box/Resources/Experiment%20Bank.md).
 
 ---
 
@@ -313,9 +313,9 @@ Module 1 is a Low-intensity module. Most learners report it as energizing or sob
 - **The red-pill ceremony can surface old commitments you have been quietly walking away from in other parts of your life.** That is not a problem to fix, just a thing to notice. If a partner, job, or commitment outside this course is silently saying "no" in your body during this practice, name that in your journal. You don't have to act on it. Action without integration is rarely the right next move.
 - **The first partner exchange is often awkward.** Awkwardness is not danger. Push through ordinary self-consciousness; do not push through actual fear about the person you are paired with. If something about your pairing isn't right (it doesn't feel safe, the person isn't actually engaging, the cadence isn't working), contact the community manager by Module 4; silent unworkable pairings get re-matched. On the recruited-witness path, the same applies: a witness who advises, broadcasts, or goes silent gets a direct conversation or a replacement, and Module 0's tree is reusable any time.
 
-The 60-second universal grounding script stands ready at [ground.html](../Interactive%20Tools/ground.html) and as Script 1 of the [Solo Centering and Grounding Scripts](../Facilitator%20Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). If at any point you notice you are floating, dissociating, or shutting down: stop, ground, decide.
+The 60-second universal grounding script stands ready at [ground.html](../../courses/maps-and-processes-from-expand-the-box/Interactive%20Tools/ground.html) and as Script 1 of the [Solo Centering and Grounding Scripts](../../courses/maps-and-processes-from-expand-the-box/Resources/Solo%20Centering%20and%20Grounding%20Scripts.md). If at any point you notice you are floating, dissociating, or shutting down: stop, ground, decide.
 
-This course is not therapy and is not a substitute for therapy. If today's material brings up something larger than the course was built to hold, use the [Referral List](../Facilitator%20Resources/Referral%20List.md).
+This course is not therapy and is not a substitute for therapy. If today's material brings up something larger than the course was built to hold, use the [Referral List](../../courses/maps-and-processes-from-expand-the-box/Resources/Referral%20List.md).
 
 ---
 
@@ -349,11 +349,11 @@ One line each, no more (solo or witness path: same lines, into the Beep! Book):
 
 ## Close the loop (5 minutes)
 
-On the three-word scale from the [Learning Self-Assessment](../Facilitator%20Resources/Learning%20Self-Assessment.md) (*not yet / starting / landed in my body*), rate yourself on two statements, honestly in the direction of "not yet": *"I can state the difference between context and content with one example from my own life"* and *"I can catch which level of responsibility I am speaking from in a live moment."* No score, no pass. The rating tells you whether to re-run a practice before Module 2.
+On the three-word scale from the [Learning Self-Assessment](../../courses/maps-and-processes-from-expand-the-box/Resources/Learning%20Self-Assessment.md) (*not yet / starting / landed in my body*), rate yourself on two statements, honestly in the direction of "not yet": *"I can state the difference between context and content with one example from my own life"* and *"I can catch which level of responsibility I am speaking from in a live moment."* No score, no pass. The rating tells you whether to re-run a practice before Module 2.
 
-Add today's one-distinction entry to [My Map Book](../Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week.
+Add today's one-distinction entry to [My Map Book](../../courses/maps-and-processes-from-expand-the-box/Practice/My%20Map%20Book.md): one distinction from this module in your own words, plus one lived example from this week.
 
-If you drift away from the course after this module, return through [Coming Back](../Practice/Coming%20Back.md). Returning is a rep.
+If you drift away from the course after this module, return through [Coming Back](../../courses/maps-and-processes-from-expand-the-box/Practice/Coming%20Back.md). Returning is a rep.
 
 ---
 

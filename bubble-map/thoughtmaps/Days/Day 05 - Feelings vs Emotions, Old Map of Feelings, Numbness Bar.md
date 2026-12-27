@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Intensity** | **HIGH.** Partner check-in required before starting; no override. See the unlock checklist in `04 - Container and Gatekeeping Protocol.md` Section D. |
+| **Intensity** | **HIGH.** Partner check-in required before starting; no override. See the consent check below, and the unlock checklist in the [Glossary](../../courses/maps-and-processes-from-expand-the-box/Resources/Glossary%20of%20PM%20Distinctions.md). |
 | **Sittings** | 3 (break points marked in the text) |
 | **Tools for this module** | Study the map: [M33 · Feelings vs Emotions](../Map%20Atlas/M33%20-%20Feelings%20vs%20Emotions.html) · [M08 · Old Map of Feelings](../Map%20Atlas/M08%20-%20Old%20Map%20of%20Feelings.html) · [M09 · Numbness Bar](../Map%20Atlas/M09%20-%20Numbness%20Bar.html) · [M10 · New Map of Feelings](../Map%20Atlas/M10%20-%20New%20Map%20of%20Feelings.html) · [M35 · Map of Feelings Sensations](../Map%20Atlas/M35%20-%20Map%20of%20Feelings%20Sensations.html) · [M37 · Fear Capacity Feelings Form](../Map%20Atlas/M37%20-%20Fear%20Capacity%20Feelings%20Form.html) · Run the practice: [Feeling Locator](../Interactive%20Tools/Day%2005/feeling-locator.html) |
 | **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../Facilitator%20Resources/Video%20Manifest.md). |
@@ -25,7 +25,7 @@ Phase B starts with this module. The bar reading named in that line does not exi
 > - I am not in acute crisis or under the influence right now.
 > - I know how to ground, and I know where the GROUND NOW button and [ground.html](../Interactive%20Tools/ground.html) are.
 > - I know how to reach the CM if I need to.
-> - **The mid-course re-screen:** nothing has changed since my intake that would change my screening answers (no new loss, rupture, substance pattern, or safety risk). If something has changed, I have messaged the CM instead of ticking this line. (Doc 04 Section D, the Module 5 unlock.)
+> - **The mid-course re-screen:** nothing has changed since my intake that would change my screening answers (no new loss, rupture, substance pattern, or safety risk). If something has changed, I have messaged the CM instead of ticking this line.
 >
 > If any of the above is not true, pause and come back when it is. There is no skip and no override on this check. If all are true and you choose to continue, take a slow breath and begin.
 >

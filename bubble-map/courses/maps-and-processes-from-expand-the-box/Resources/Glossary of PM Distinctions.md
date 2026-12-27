@@ -634,7 +634,7 @@ The CM's classification of every cohort-feed post and learner DM. **Green** — 
 
 ### Unlock checklist
 
-The structural gate for [[Intensity tags|High-intensity modules]] (Days 5, 6, 7, 9). Partner agreement signed; partner has been responsive; learner confirms partner reachable today and tomorrow; 90 uninterrupted minutes ahead; not in acute crisis; consent prompt read; if Screen 1 or 5 applied at enrollment, clinician confirmation on file. **Skip-after-24-hours override is removed.** If the gate is not met, the learner waits. *See Gatekeeping Protocol §D.*
+The structural gate for [[Intensity tags|High-intensity modules]] (Days 5, 6, 7, 9). Partner agreement signed; partner has been responsive; learner confirms partner reachable today and tomorrow; 90 uninterrupted minutes ahead; not in acute crisis; consent prompt read; if Screen 1 or 5 applied at enrollment, clinician confirmation on file. **Skip-after-24-hours override is removed.** If the gate is not met, the learner waits.
 
 ### Unmixing
 

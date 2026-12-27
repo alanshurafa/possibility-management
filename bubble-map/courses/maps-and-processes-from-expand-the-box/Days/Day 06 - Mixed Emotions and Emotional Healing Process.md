@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Intensity** | **HIGH.** Partner check-in required before starting; no override. **Partner debrief also required after.** See the unlock checklist in `04 - Container and Gatekeeping Protocol.md` Section D. |
+| **Intensity** | **HIGH.** Partner check-in required before starting; no override. **Partner debrief also required after.** See the consent check below, and the unlock checklist in the [Glossary](../Resources/Glossary%20of%20PM%20Distinctions.md). |
 | **Sittings** | 3 (break points marked in the text) |
 | **Tools for this module** | Study the map: [M11 · Mixed Emotions](../Map%20Atlas/M11%20-%20Mixed%20Emotions.html) · [M12 · Emotional Healing Process](../Map%20Atlas/M12%20-%20Emotional%20Healing%20Process.html) · [M39 · Map of Optional Healing Process](../Map%20Atlas/M39%20-%20Map%20of%20Optional%20Healing%20Process.html) · [M40 · EHP Learnings](../Map%20Atlas/M40%20-%20EHP%20Learnings.html) · [M38 · EHP Spaceholding Twins](../Map%20Atlas/M38%20-%20EHP%20Spaceholding%20Twins.html) · Run the practice: [EHP Walker](../Interactive%20Tools/Day%2006/ehp-walker.html) (gated) |
 | **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../Resources/Video%20Manifest.md). |

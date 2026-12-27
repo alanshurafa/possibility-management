@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Intensity** | **HIGH.** Partner check-in required before starting; no override. See the unlock checklist in `04 - Container and Gatekeeping Protocol.md` Section D. |
+| **Intensity** | **HIGH.** Partner check-in required before starting; no override. See the consent check below, and the unlock checklist in the [Glossary](../Resources/Glossary%20of%20PM%20Distinctions.md). |
 | **Sittings** | 3 (break points marked in the text) |
 | **Tools for this module** | Study the map: [M13 · Low Drama Triangle](../Map%20Atlas/M13%20-%20Low%20Drama%20Triangle.html) · [M27 · Your Gremlin](../Map%20Atlas/M27%20-%20Your%20Gremlin.html) · [M47 · Map of 3 Games](../Map%20Atlas/M47%20-%20Map%20of%203%20Games.html) · [M29 · Map of Reactivities](../Map%20Atlas/M29%20-%20Map%20of%20Reactivities.html) · Run the practice: [Drama Detector](../Interactive%20Tools/Day%2007/drama-detector.html) |
 | **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../Resources/Video%20Manifest.md). |

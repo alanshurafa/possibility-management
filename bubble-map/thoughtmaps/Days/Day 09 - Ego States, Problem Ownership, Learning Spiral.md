@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Intensity** | **HIGH.** Partner check-in required before starting; no override. See the unlock checklist in `04 - Container and Gatekeeping Protocol.md` Section D. |
+| **Intensity** | **HIGH.** Partner check-in required before starting; no override. See the consent check below, and the unlock checklist in the [Glossary](../../courses/maps-and-processes-from-expand-the-box/Resources/Glossary%20of%20PM%20Distinctions.md). |
 | **Sittings** | 3 (break points marked in the text) |
 | **Tools for this module** | Study the map: [M17 · Ego States](../Map%20Atlas/M17%20-%20Ego%20States.html) · [M18 · Problem Ownership](../Map%20Atlas/M18%20-%20Problem%20Ownership.html) · [M19 · Learning Spiral](../Map%20Atlas/M19%20-%20Learning%20Spiral.html) · Run the practice: [Ego-State Locator](../Interactive%20Tools/Day%2009/ego-state-locator.html) |
 | **Videos** | The written module is complete on its own. Videos are optional enrichment: see [Video Manifest](../Facilitator%20Resources/Video%20Manifest.md). |
@@ -27,7 +27,7 @@ This module starts **after the rest day** you scheduled at the close of Module 8
 > - I am not in acute crisis or under the influence right now.
 > - I know how to ground, and I know where the GROUND NOW button and [ground.html](../Interactive%20Tools/ground.html) are.
 > - I know how to reach the CM if I need to.
-> - If the intake mania/psychosis screen (Doc 04 Section A.5) applied to me, my clinician has confirmed in writing that I may do this module.
+> - If the intake mania/psychosis screen (it asks about things such as mania, psychosis, hallucinations and psychiatric hospitalization) applied to me, my clinician has confirmed in writing that I may do this module.
 >
 > If any of the above is not true, pause and come back when it is. There is no skip and no override on this check. If all are true and you choose to continue, take a slow breath and begin.
 >
@@ -377,7 +377,7 @@ Module 9 is **High intensity**. Specifically:
 - **Gremlin work can produce sharp self-criticism that masquerades as insight.** Many learners hit a moment where they think *"I've been a gremlin my whole life,"* or *"my whole personality is a performance."* That voice **is the Gremlin.** Total self-condemnation dressed as breakthrough. The Adult notices the sentence and does not believe it. Ground. Voice-message your partner.
 - **Parent voices may surface as old family voices.** The Parent state work makes visible whose rules you have been carrying. Anger, sadness or grief that arrives is often decades old. **It is an emotion, not a present-time feeling about your living parents.** Do not call your mother in the middle of this module. Do not write the letter today. Note it as an emotional healing process candidate (Module 6) and voice-message your partner. Action, if any, comes after the processing.
 - **If you are currently in active conflict with a living parent**, Module 9 can compound. The Parent state work and a real fight in your real life can amplify each other. Pace gently; consider stretching this module to 5–7 days. If the real-life conflict is acute, contact the CM and consider deferring.
-- **The mania/psychosis intake screen (Doc 04 Section A.5) should have caught learners for whom archetypal and ego-state language is contraindicated.** If you reached this module without that screen having been applied (if you self-enrolled around an intake step, or your circumstances have changed since enrollment in any way that touches Screen 5): **stop, contact the CM, and do not do this module today.** Ego state work amplifies the perceptual shifts the screen exists to protect against. Structural requirement, not a recommendation.
+- **The mania/psychosis intake screen should have caught learners for whom archetypal and ego-state language is contraindicated.** If you reached this module without that screen having been applied (if you self-enrolled around an intake step, or your circumstances have changed since enrollment in any way that touches Screen 5): **stop, contact the CM, and do not do this module today.** Ego state work amplifies the perceptual shifts the screen exists to protect against. Structural requirement, not a recommendation.
 - **Inflation risk: the claim that you have "integrated your shadow."** Some learners walk out convinced they have *met* their Demon, *claimed* it, *transformed* it. The claim is, almost without exception, the Gremlin in costume. The PM stance is direct: **you do not integrate the Demon. You know it.** A learner who finishes saying *"I have so much more to learn about my Demon"* is in clean territory. A learner who finishes saying *"I have integrated my shadow"* is being run by the part they think they have transcended. If you catch this in yourself: ground, voice-message your partner, name it. The catching is the work.
 - **Wanting to numb after the module.** Common, especially after the Demon locator. Notice the urge. Voice-message your partner about it before acting. If you act anyway, name it as a numbing action in the Beep! Book: information, not failure.
 

@@ -61,7 +61,7 @@
 <div class="wrap">
   <header class="top">
     <a class="home" href="index.html">The Online Pod</a>
-    <nav aria-label="Pages"><a href="gather.html">Gather your pod</a> <a href="calls.html">The ten calls</a> <a href="run.html">Run a call</a> <a href="hold.html">Holding it</a> <a href="solo.html" aria-current="page">Alone, with AI</a></nav>
+    <nav aria-label="Pages"><a href="gather.html">Gather your pod</a> <a href="calls.html">The ten calls</a> <a href="run.html">Run a call</a> <a href="hold.html">Holding it</a> <a href="solo.html" aria-current="page">Alone, with AI</a> <a href="change.html">What changed</a></nav>
   </header>
   <main id="main">
     <section class="hero">
@@ -152,6 +152,7 @@
       <div class="prose" style="margin-bottom:26px">
         <p>One a week, about an hour, following the same <a href="calls.html">ten calls</a> a pod would do. Read the module beforehand. Do the part on your feet first and the AI after it. The sentence to a person comes last, and it is the part that counts.</p>
       </div>
+      <p class="small" style="margin-bottom:18px;max-width:720px">Before the first one, fill in <a href="change.html">your "before" page</a>, on paper or on your own device. Do it again after the tenth, and ninety days later. Keep it out of the chat.</p>
       <ol class="sessions" id="ten"></ol>
       <div class="callout" style="margin-top:20px">
         <p>If two of you turn up along the way, stop doing this and start the calls as a pair, at Call 1. You will be better at it for having practiced.</p>
@@ -236,7 +237,7 @@
   function control(p, f) {
     var id = p.id + '-' + f.id, c;
     if (f.type === 'select') c = el('select', { id: id }, f.options.map(function (o) { return el('option', { value: o, text: o }); }));
-    else if (f.type === 'session') c = el('select', { id: id }, P.CALLS.slice(1).map(function (x) { return el('option', { value: x.n, text: x.n + '. ' + x.title }); }));
+    else if (f.type === 'session') c = el('select', { id: id }, P.TEN.map(function (x) { return el('option', { value: x.n, text: x.n + '. ' + x.title }); }));
     else if (f.type === 'area') c = el('textarea', { id: id, rows: 3, placeholder: f.placeholder });
     else c = el('input', { id: id, autocomplete: 'off', placeholder: f.placeholder });
     if (p.id === 'sparring-partner' && f.id === 'level') c.selectedIndex = 1;

@@ -44,13 +44,13 @@
 <div class="wrap">
   <header class="top">
     <a class="home" href="index.html">The Online Pod</a>
-    <nav aria-label="Pages"><a href="gather.html">Gather your pod</a> <a href="calls.html" aria-current="page">The ten calls</a> <a href="run.html">Run a call</a> <a href="hold.html">Holding it</a> <a href="solo.html">Alone, with AI</a></nav>
+    <nav aria-label="Pages"><a href="gather.html">Gather your pod</a> <a href="calls.html" aria-current="page">The ten calls</a> <a href="run.html">Run a call</a> <a href="hold.html">Holding it</a> <a href="solo.html">Alone, with AI</a> <a href="change.html">What changed</a></nav>
   </header>
   <main id="main">
     <div id="top">
       <section class="hero">
         <div>
-          <p class="eyebrow">A trial call, then ten</p>
+          <p class="eyebrow">A trial call, then ten, and one ninety days later</p>
           <h1>The ten <em>calls.</em></h1>
         </div>
         <div class="aside">
@@ -68,7 +68,7 @@
     <div id="list">
       <ul class="calls" id="calls"></ul>
       <p class="key"><span><i style="background:var(--sky)"></i>everyone together</span><span><i style="background:var(--mustard)"></i>one after another</span><span><i style="background:var(--vermillion)"></i>twos and threes</span><span><i style="border:1px dashed var(--rule)"></i>break</span></p>
-      <p class="noprint" style="margin-top:26px"><a href="#all">Show all eleven run sheets on one page</a>, for printing.</p>
+      <p class="noprint" style="margin-top:26px"><a href="#all">Show all twelve run sheets on one page</a>, for printing.</p>
       <noscript><p class="callout">The run sheets are put together in your browser from one data file, <a href="calls.js">calls.js</a>. With scripts switched off you can still read them there.</p></noscript>
     </div>
     <div id="sheets" hidden></div>
@@ -97,14 +97,14 @@
     d.setHours(+p[0], +p[1], 0, 0);
     return d.getTime();
   }
-  function name(c) { return c.n ? 'Call ' + c.n : 'Trial call'; }
+  var name = P.name;
 
   function drawList() {
     var ul = document.getElementById('calls');
     ul.textContent = '';
     P.CALLS.forEach(function (c) {
       ul.appendChild(el('li', {}, el('a', { href: '#call-' + c.n }, [
-        el('span', { cls: 'n', text: c.n || '\u2013', 'aria-label': name(c) }),
+        el('span', { cls: 'n', text: c.name ? '+' : c.n || '\u2013', 'aria-label': name(c) }),
         el('span', {}, [el('span', { cls: 'name', text: c.title }), el('span', { cls: 'lead', text: c.lead })]),
         U.strip(c, n()),
         el('span', { cls: 'level ' + c.level, text: c.level })
@@ -116,11 +116,11 @@
     var t = t0(), total = P.total(c, n()), node = el('article', { cls: 'sheet', id: 'sheet-' + c.n });
     node.appendChild(el('div', { cls: 'sheet-head' }, [
       el('div', {}, [
-        el('p', { cls: 'eyebrow', text: (c.n ? 'Call ' + c.n + ' of ten' : 'Before the ten') + ', ' + c.level.toLowerCase() + ' intensity' }),
+        el('p', { cls: 'eyebrow', text: (c.name ? 'Thirteen weeks after Call 10' : c.n ? 'Call ' + c.n + ' of ten' : 'Before the ten') + ', ' + c.level.toLowerCase() + ' intensity' }),
         el('h1', { text: c.title }), el('p', { cls: 'lead', text: c.lead })
       ]),
       el('dl', { cls: 'prep' }, [
-        el('dt', { text: 'Before' }), el('dd', {}, [c.before + ' ', c.n ? el('a', { href: U.moduleUrl(c.module), text: 'Open Module ' + c.module }) : null]),
+        el('dt', { text: 'Before' }), el('dd', {}, [c.before + ' ', c.module ? el('a', { href: U.moduleUrl(c.module), text: 'Open Module ' + c.module }) : null, c.module && c.page ? ' · ' : null, c.page ? el('a', { href: c.page[0], text: c.page[1] }) : null]),
         el('dt', { text: 'Bring' }), el('dd', { text: c.bring }),
         el('dt', { text: 'How long' }), el('dd', { text: 'About ' + Math.round(total) + ' minutes with ' + n() + ' people. Book ' + (c.book ? c.book + ' minutes.' : 'two hours.') }),
         c.alone ? el('dt', { text: 'To practice alone' }) : null,
@@ -145,7 +145,7 @@
     node.appendChild(el('p', { cls: 'callout plain late' }, [el('strong', { text: 'If you are running late. ' }), c.late]));
     if (alone) node.appendChild(el('div', { cls: 'pager noprint' }, [
       c.n ? el('a', { href: '#call-' + (c.n - 1), text: '\u2190 ' + name(P.CALLS[c.n - 1]) + ', ' + P.CALLS[c.n - 1].title }) : el('span'),
-      c.n < 10 ? el('a', { href: '#call-' + (c.n + 1), text: 'Call ' + (c.n + 1) + ', ' + P.CALLS[c.n + 1].title + ' \u2192' }) : el('a', { href: 'gather.html#after', text: 'What comes after' })
+      P.CALLS[c.n + 1] ? el('a', { href: '#call-' + (c.n + 1), text: name(P.CALLS[c.n + 1]) + ', ' + P.CALLS[c.n + 1].title + ' \u2192' }) : el('a', { href: 'gather.html#after', text: 'What comes after' })
     ]));
     return node;
   }
@@ -158,7 +158,7 @@
     if (c) sheets.appendChild(sheet(c, true));
     else if (h === '#all') {
       sheets.appendChild(el('div', { cls: 'row noprint', style: 'margin:34px 0 0' }, [
-        el('button', { type: 'button', cls: 'primary', text: 'Print all eleven', on: { click: function () { window.print(); } } }), el('a', { cls: 'btn quiet', href: '#', text: 'All calls' })]));
+        el('button', { type: 'button', cls: 'primary', text: 'Print all twelve', on: { click: function () { window.print(); } } }), el('a', { cls: 'btn quiet', href: '#', text: 'All calls' })]));
       P.CALLS.forEach(function (x) { sheets.appendChild(sheet(x, false)); });
     } else drawList();
     document.title = (c ? name(c) + ': ' + c.title : 'The ten calls') + ' \u00b7 The Online Pod';

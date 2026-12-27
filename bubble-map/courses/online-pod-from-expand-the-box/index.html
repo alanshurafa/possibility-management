@@ -35,7 +35,7 @@
 <div class="wrap">
   <header class="top">
     <a class="home" href="index.html">The Online Pod</a>
-    <nav aria-label="Pages"><a href="gather.html">Gather your pod</a> <a href="calls.html">The ten calls</a> <a href="run.html">Run a call</a> <a href="hold.html">Holding it</a> <a href="solo.html">Alone, with AI</a></nav>
+    <nav aria-label="Pages"><a href="gather.html">Gather your pod</a> <a href="calls.html">The ten calls</a> <a href="run.html">Run a call</a> <a href="hold.html">Holding it</a> <a href="solo.html">Alone, with AI</a> <a href="change.html">What changed</a></nav>
   </header>
   <main id="main">
     <section class="hero">
@@ -65,6 +65,7 @@
       <ul class="calls" id="list"></ul>
       <p class="key"><span><i style="background:var(--sky)"></i>everyone together</span><span><i style="background:var(--mustard)"></i>one after the other</span><span><i style="background:var(--vermillion)"></i>twos and threes</span><span><i style="border:1px dashed var(--rule)"></i>break</span></p>
       <p class="small" style="margin-top:14px;max-width:720px">Low, Medium and High say how much a call can stir up. The four that are High start by asking whether you're a yes for tonight. "Not tonight" is a good answer, and nobody asks why.</p>
+      <p class="small" style="margin-top:10px;max-width:720px">Thirteen weeks after Call 10 there is <a href="calls.html#call-11">one more</a>, for whoever wants it. You fill in <a href="change.html">the same page</a> before Call 1, before Call 10 and before that evening, and find out what is left.</p>
     </section>
 
     <section class="block" id="evening">
@@ -72,8 +73,8 @@
         <div class="prose">
           <h2>What an evening is like</h2>
           <p>You check in, one sentence each. Somebody reads a map aloud, about a page. Then you try it out with one or two others, on your own small, real things, and come back and say what you noticed.</p>
-          <p>Before you hang up, everyone picks one experiment for the week, small enough to do on a bad day. The next call starts with what happened.</p>
-          <p>Four jobs go round, so that nobody becomes the teacher: Host, Timekeeper, Map reader and Ground-keeper. The run sheet has every word they need.</p>
+          <p>Before you hang up, everyone picks one experiment for the week. After the easier evenings there are three sizes: quiet, spoken, and one where you could hear a no. The next call starts with what happened.</p>
+          <p>Five jobs go round, so that nobody becomes the teacher: Host, Timekeeper, Map reader, Ground-keeper, and on some of the easier evenings a <a href="hold.html#mirror">Mirror</a>, who stops you once, if you asked for it, and says what they see. The run sheet has every word they need.</p>
           <p>It comes to about four hours a week: the call, reading <a href="../maps-and-processes-from-expand-the-box/index.html">one module</a>, a few minutes a day, and the experiment. It costs no money.</p>
           <p class="row" style="margin-top:24px"><a class="btn primary" href="calls.html#call-1">Read Call 1</a> <a class="btn" href="calls.html#call-0">The trial call</a></p>
         </div>
@@ -115,7 +116,7 @@
 (function () {
   'use strict';
   var P = window.POD, U = window.PodUI, el = U.el, N = 6, ul = document.getElementById('list');
-  P.CALLS.slice(1).forEach(function (c) {
+  P.TEN.forEach(function (c) {
     ul.appendChild(el('li', {}, el('a', { href: 'calls.html#call-' + c.n }, [
       el('span', { cls: 'n', text: c.n }),
       el('span', {}, [el('span', { cls: 'name', text: c.title }), el('span', { cls: 'lead', text: c.lead })]),

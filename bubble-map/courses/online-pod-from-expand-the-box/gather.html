@@ -61,7 +61,7 @@
 <div class="wrap">
   <header class="top">
     <a class="home" href="index.html">The Online Pod</a>
-    <nav aria-label="Pages"><a href="gather.html" aria-current="page">Gather your pod</a> <a href="calls.html">The ten calls</a> <a href="run.html">Run a call</a> <a href="hold.html">Holding it</a> <a href="solo.html">Alone, with AI</a></nav>
+    <nav aria-label="Pages"><a href="gather.html" aria-current="page">Gather your pod</a> <a href="calls.html">The ten calls</a> <a href="run.html">Run a call</a> <a href="hold.html">Holding it</a> <a href="solo.html">Alone, with AI</a> <a href="change.html">What changed</a></nav>
   </header>
   <main id="main">
     <section class="hero">
@@ -249,7 +249,7 @@ Would you join us for one evening and lead that part, by your own rules? Our six
         <details><summary>People arrive late</summary><div><p>Start on the minute with whoever is there, every time, from the first call. <a href="../../studygroup/index.html"><span class="from pm">PM practice</span></a> Whoever comes in later gets a nod and no summary.</p></div></details>
         <details><summary>Everyone is nice and nothing happens</summary><div><p>Usually around Call 3. Talk less and get to the exercise sooner. If it's still flat, the Ground-keeper asks the whole room: "What are we not saying?" Then wait longer than is comfortable.</p></div></details>
         <details><summary>The advice creeps back in</summary><div><p>Choose one word, "advice" will do, and anyone may say it, with a smile, the moment they hear some. The person stops, laughs if they can, and starts again with "I heard".</p></div></details>
-        <details><summary>One person is doing everything</summary><div><p>Rotate the four jobs every call, even when someone is better at them than the rest. On Call 4 there's a moment to ask what the group needs to do better. Use it for this.</p></div></details>
+        <details><summary>One person is doing everything</summary><div><p>Rotate the jobs every call, even when someone is better at them than the rest. On Call 4 there's a moment to ask what the group needs to do better. Use it for this.</p></div></details>
         <details><summary>Two people clash</summary><div><p>Take it out of the chat. The moment there is tension in the typing, stop typing and ring. <a href="../../studygroup/index.html"><span class="from pm">PM practice</span></a> Then use the <a href="calls.html#call-8">completion loop</a>, with a third person listening. If it hasn't moved after two tries, ring someone trained.</p></div></details>
         <details><summary>Two people leave</summary><div><p>Let them say goodbye on a call if they will. Then ask the rest: do we go on? With four or three you do. With two you can finish as a pair, or find another small pod and join it at Call 1.</p></div></details>
         <details><summary>It has turned into a club</summary><div><p>You meet, you like each other, and nobody has done an experiment in three weeks. Meeting less often makes this worse. <a href="../../yourteams/index.html"><span class="from pm">PM practice</span></a> Go back to one experiment each, written down, reported in two lines at the start of the next call.</p></div></details>
@@ -259,13 +259,13 @@ Would you join us for one evening and lead that part, by your own rules? Our six
     <section class="block" id="after">
       <h2>After Call 10</h2>
       <div class="prose">
-        <p>Decide on the call itself, while everyone is there. A group that says "let's stay in touch" has ended without noticing. These are the ways on that we know of.</p>
+        <p>One evening is already planned: <a href="calls.html#call-11">the 90-day call</a>, for whoever wants it, to find out <a href="change.html">what changed and what didn't</a>. For everything else, decide on Call 10 itself, while everyone is there. A group that says "let's stay in touch" has ended without noticing. These are the ways on that we know of.</p>
         <ul>
           <li>Become a <a href="../../possibilityteam/index.html">Possibility Team</a>: the same evening every week, a couple of hours, experiments in threes, for as long as it feeds you. <span class="from pm">PM practice</span></li>
           <li>Make a <a href="../../3cells/index.html">3Cell</a>: three people who ask each other about three experiments. Small enough to survive a busy year. <span class="from pm">PM practice</span></li>
           <li>Each of you rings two people. Six people who have done this can start six pods.</li>
           <li>Go to an <a href="../../expandthebox/index.html">Expand the Box</a> Training, live, with a trainer. You'll know some of the maps, and you will not have done it yet. What a trainer can hold in a room is of a different order from anything on these pages.</li>
-          <li>Stop. Say what you're taking with you, thank each other, delete the phone numbers.</li>
+          <li>Stop. Say what you're taking with you, thank each other, delete the phone numbers. You can stop and still come to the 90-day call.</li>
         </ul>
       </div>
     </section>
@@ -320,6 +320,7 @@ Would you join us for one evening and lead that part, by your own rules? Our six
     }
     return out;
   }
+  function reunion(list) { var d = plus(list[9].d, 91); return { n: 11, d: d, t: at(d) }; }      /* thirteen weeks, so it is the same weekday */
   function trialDay() { return s.trial ? day(s.trial) : plus(day(s.first), -7); }
 
   /* ---------- how it reads ---------- */
@@ -345,6 +346,8 @@ Would you join us for one evening and lead that part, by your own rules? Our six
     list.forEach(function (x) {
       a.push(x.n + '. ' + longDate(x.t) + (same ? '' : ', ' + [time(x.t) + ' ' + zoneName(x.t)].concat(others(x.t)).join(', ')) + ': ' + P.CALLS[x.n].title);
     });
+    var re = reunion(list);
+    a.push('', 'And one more evening, for whoever wants it, to see what is left: ' + longDate(re.t) + ' at ' + time(re.t) + ' ' + zoneName(re.t) + (others(re.t).length ? ' (' + others(re.t).join(', ') + ')' : '') + '.');
     a.push('', 'It costs no money. It costs about ' + (weekly ? 'four hours a week for ten weeks' : 'eight hours a week for five or six weeks') + ': the ' + (weekly ? 'call' : 'calls') + ', half an hour or more of reading for each one, a few minutes a day, and one small experiment in your own life.', '');
     a.push('Two things to read before the trial call.', 'What we would promise each other: ' + U.absolute('hold.html#agreement'), 'Five private questions, to see whether this is a good time for you. Nobody will ask what you answered: ' + U.absolute('hold.html#gate'), '');
     if (s.link) a.push('The link for all of them: ' + s.link, '');
@@ -365,13 +368,13 @@ Would you join us for one evening and lead that part, by your own rules? Our six
     function ev(n, t, m) {
       var c = P.CALLS[n];
       L.push('BEGIN:VEVENT', 'UID:' + z(t) + '-call' + n + '@online-pod', 'DTSTAMP:' + stamp, 'DTSTART:' + z(t), 'DTEND:' + z(new Date(t.getTime() + m * 60000)),
-        'SUMMARY:' + esc('Pod, ' + (n ? 'Call ' + n + ': ' : '') + c.title), 'DESCRIPTION:' + esc((n ? c.before + '\nBring: ' + c.bring : 'Read the agreement and the five private questions first: ' + U.absolute('hold.html')) + '\n' + U.absolute('calls.html#call-' + n) + (s.link ? '\nVideo call: ' + s.link : '')));
+        'SUMMARY:' + esc('Pod, ' + (c.name ? 'the 90-day call' : (n ? 'Call ' + n + ': ' : '') + c.title)), 'DESCRIPTION:' + esc((n ? c.before + '\nBring: ' + c.bring : 'Read the agreement and the five private questions first: ' + U.absolute('hold.html')) + '\n' + U.absolute('calls.html#call-' + n) + (s.link ? '\nVideo call: ' + s.link : '')));
       if (/^https?:\/\/\S+$/.test(s.link)) L.push('URL:' + s.link);
       if (n) L.push('BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc('Pod tomorrow. ' + c.before), 'TRIGGER:-P1D', 'END:VALARM');
       L.push('END:VEVENT');
     }
     ev(0, at(trialDay()), P.CALLS[0].book);
-    list.forEach(function (x) { ev(x.n, x.t, 120); });
+    list.concat(reunion(list)).forEach(function (x) { ev(x.n, x.t, P.CALLS[x.n].book || 120); });
     L.push('END:VCALENDAR');
     return L.map(fold).join('\r\n') + '\r\n';
   }
@@ -389,6 +392,8 @@ Would you join us for one evening and lead that part, by your own rules? Our six
         el('span', {}, [longDate(x.t) + ', ' + time(x.t), el('small', { text: [c.title].concat(c.level === 'High' ? ['heavier'] : [], others(x.t)).join(' \u00b7 ') })]),
         el('button', { type: 'button', cls: 'quiet', text: 'A week later', 'aria-label': 'Move Call ' + x.n + ' and everything after it a week later', on: { click: function () { s.moved[x.n] = (s.moved[x.n] || 0) + 1; save(); } } })]));
     });
+    var re = reunion(list);
+    ul.appendChild(el('li', {}, [el('span', { cls: 'n', text: '+' }), el('span', {}, [longDate(re.t) + ', ' + time(re.t), el('small', { text: ['The 90-day call, for whoever wants it'].concat(others(re.t)).join(' \u00b7 ') })])]));
     if (Object.keys(s.moved).length) ul.appendChild(el('li', {}, [el('span'), el('button', { type: 'button', cls: 'quiet', style: 'justify-self:start', text: 'Undo the moves', on: { click: function () { s.moved = {}; save(); } } })]));
 
     if (between(new Date(), tr) < 0) warn.push('The trial call is in the past. Move it, or move the first call.');
@@ -404,6 +409,7 @@ Would you join us for one evening and lead that part, by your own rules? Our six
     });
     var last = list[9].t, dec = list.filter(function (x) { return (x.d.getMonth() === 11 && x.d.getDate() > 21) || (x.d.getMonth() === 0 && x.d.getDate() < 3); });
     if (dec.length) warn.push(dec.map(function (x) { return 'Call ' + x.n; }).join(' and ') + ' would land in the holidays. Use "A week later" to jump over them.');
+    if ((re.d.getMonth() === 11 && re.d.getDate() > 21) || (re.d.getMonth() === 0 && re.d.getDate() < 3)) warn.push('The 90-day call would land in the holidays. Agree on another evening on Call 10.');
     w.textContent = '';
     warn.forEach(function (t) { w.appendChild(el('p', { cls: 'warn', text: t })); });
 

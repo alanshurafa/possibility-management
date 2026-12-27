@@ -74,13 +74,41 @@
     };
   }
 
-  function experiment(menu, extra) {
+  /* after a heavy call everything on offer is quiet */
+  function experiment(menu) {
     return {
       k: 'round', t: 'Choose one experiment', each: 0.5, plus: 3, who: 'Host',
-      say: ['One experiment each before the next call. Write three lines: what I will do, by when, what I will notice. Small enough that you will really do it.',
-            'Put it in the chat, then read it to us.'].concat(extra ? [].concat(extra) : []),
+      say: ['One experiment each before the next call. After an evening like this one we keep it quiet: something you do by yourself, that nobody else has to know about.',
+            'Write three lines: what I will do, by when, what I will notice. Put it in the chat, then read it to us.'],
       steps: menu.map(function (x) { return [0, x[0] + '. ' + x[1]]; }),
       stepsTitle: 'If you want a suggestion'
+    };
+  }
+
+  /* after the easier calls there are three sizes, and two of them need another person */
+  function sizes(quiet, spoken, bolder) {
+    return {
+      k: 'round', t: 'Choose one experiment', each: 0.5, plus: 4, who: 'Host',
+      say: ['One experiment each before the next call, in one of three sizes. Quiet is only you, noticing. Spoken is one sentence out loud to somebody. Bolder means you could hear a no, or feel foolish.',
+            'Bolder never means dangerous. Not with anyone you are afraid of, or who could cost you your home, your children, your papers or your income. Nothing with money, drink, or stopping a medicine, and nobody gets left or cut off for an experiment.',
+            'Write three lines: what I will do, by when, what I will notice. Put it in the chat, then read it to us.'],
+      steps: [[0, 'Quiet. ' + quiet], [0, 'Spoken. ' + spoken], [0, 'Bolder. ' + bolder]],
+      stepsTitle: 'If you want a suggestion',
+      note: 'All three count the same, and nobody has to say why they picked theirs. If you have picked quiet every time so far, ask yourself in private: is that the right size for me, or am I hiding?'
+    };
+  }
+
+  /* somebody whose job is to catch us, once each, in the main room */
+  function mirror(first) {
+    return {
+      k: 'main', t: 'The Mirror', m: first ? 4 : 2, who: 'Mirror', link: ['hold.html#mirror', 'How the Mirror works'],
+      say: (first ? ['There is a fifth job from tonight. We can go a whole evening sounding good and never be here. So one of us watches for that, and says it.'] : [])
+        .concat(['I\'m the Mirror tonight. If you want to be caught, put a hand up. I\'ll stop you once at most, here in the main room, and tell you one thing I see or hear. No reasons and no advice. I may do that in the rounds where nobody else comments, too.',
+          'You say thank you. Then go on, or say it again another way. If your hand stays down, I leave you alone, and that is fine.']),
+      steps: first ? [[2, 'Try it. One volunteer says how their week was. The Mirror stops them once and says what they really saw. It can sound like this: "Can I stop you? You smiled when you said it was awful."'],
+                      [1, 'The volunteer says thank you, and says the sentence again.'],
+                      [1, 'Hands up, whoever wants it tonight.']] : undefined,
+      note: 'Only what a camera would have caught: a smile, a held breath, a voice that went flat, "I" that turned into "you". The Host does the same for the Mirror. On Calls 5, 6, 7 and 9 there is no Mirror.'
     };
   }
 
@@ -90,7 +118,7 @@
       say: ['Last round. One thing you are taking with you, one sentence each.',
             'Then a Go! and a Beep! for me as host: one thing that worked, one thing to try differently.']
         .concat(more ? [].concat(more) : []),
-      steps: [[0, 'Name the four roles for next time: Host, Timekeeper, Map reader, Ground-keeper.'],
+      steps: [[0, 'Name who does what next time: Host, Timekeeper, Map reader, Ground-keeper, and a Mirror if the next call has one.'],
               [0, 'Say the date and time of the next call out loud.'],
               [0, 'End on time. Leave the room open ten minutes for whoever wants to talk.']]
     };
@@ -152,7 +180,7 @@
       { k: 'main', t: 'What this is', m: 6, who: 'Host',
         say: ['We would meet ten times, two hours each, to practice with the maps and exercises used in Expand the Box, the foundation training of Possibility Management.',
               'None of us is the trainer. This isn\'t the Training, and nobody finishes these calls having "done an Expand the Box". It isn\'t therapy either. We practice, and we tell each other the truth about what we notice.',
-              'Once a week it costs about four hours a week: the call, half an hour or more of reading, a few minutes a day, and one small experiment in your own life.',
+              'Once a week it costs about four hours a week: the call, half an hour or more of reading, a few minutes a day, and one small experiment in your own life. Ninety days after the last call there is one more, for whoever wants it, to see what is left.',
               'What do you want to know?'] },
       { k: 'main', t: 'How to listen here', m: 6, who: 'Host',
         say: ['The skill underneath everything is called witnessing. You listen all the way to the end. Then you say three things and stop: what I heard, what moved in me, and one open question.',
@@ -175,7 +203,7 @@
         say: ['Are you in for all ten? Answer yes, or no, or "I\'ll tell you by six tomorrow". Whatever the answer is, the rest of us say thank you.'],
         note: 'Don\'t fill the silence after a no, and don\'t ask for reasons. The people who say yes are watching how you treat the ones who don\'t.' },
       { k: 'main', t: 'Close', m: 3, who: 'Host',
-        say: ['For those who are in: the first call is on the date in your invitation. Read Module 1 before it, about half an hour. Who will host, who keeps time, who reads the map, who keeps the ground?',
+        say: ['For those who are in: the first call is on the date in your invitation. Before it, read Module 1, about half an hour, and fill in the page called Before, about ten minutes. It is for you alone, and in three months it will tell you whether any of this did anything. Who will host, who keeps time, who reads the map, who keeps the ground?',
               'If you said no, thank you for spending this evening with us. You owe us nothing.'] }
     ]
   },
@@ -184,7 +212,8 @@
   {
     n: 1, title: 'Who is choosing?', level: 'Low', module: 1,
     lead: 'Say one real sentence from four different places in yourself, and hear how much of your life is in the difference.',
-    before: 'Read Module 1. About 30 minutes.',
+    before: 'Read Module 1, about 30 minutes. Fill in your "before" page, about 10 minutes, and keep it where you will find it in three months.',
+    page: ['change.html', 'The "before" page'],
     bring: 'Pen and paper, and one sentence you really said this week that had some heat in it. Write it down now, before you forget how you said it.',
     late: 'Drop the last step of each turn in "Walk it back". Keep "Red or blue".',
     alone: [TOOLS + 'Day%2001/the-chain.html', 'The chain, on screen'],
@@ -194,7 +223,7 @@
       { k: 'main', t: 'The agreement, and buddies', m: 5, who: 'Host', link: ['hold.html#agreement', 'The agreement'],
         say: ['You have all read the agreement. Say "I\'m in" one at a time, or say what needs changing first.',
               'Now find a buddy: the person who checks on you after the heavier calls. Send each other three things in a private message: your phone number, the address you are sitting at tonight, and one person to ring if you are ever not OK on a call.'],
-        note: 'With an odd number, make one three. Nobody else needs to see these details, and everyone deletes them after Call 10. If you call from somewhere else one evening, tell your buddy.' },
+        note: 'With an odd number, make one three. Nobody else needs to see these details. After Call 10 everyone deletes the address and the contact person, and the number too, unless its owner wants the 90-day call. If you call from somewhere else one evening, tell your buddy.' },
       map('M24', 'levels of responsibility', 'M24%20-%20Levels%20of%20Responsibility.html',
         ['The word responsibility changes its meaning depending on where you say it from.',
          'From the child, it is a burden: somebody did this to me, and it isn\'t fair. From the adolescent, it is a rebellion: watch me do the opposite. That feels like freedom, and it is still organized around whoever I think is in charge.',
@@ -227,10 +256,10 @@
               'Blue: "I\'m a tourist here." Red: "I\'m in, and I\'m the author of what these evenings become for me."',
               'If it is blue, we thank you. You can go now, or stay and watch tonight.'],
         note: 'This closes the group. After tonight nobody new joins.' },
-      experiment([
-        ['One word', 'In one conversation that usually goes a certain way, silently hold the word "author" the whole time. Notice when the old way grabs the wheel.'],
-        ['The chain', 'Catch one result you don\'t like and walk it back to the context. Fix nothing.'],
-        ['The polite yes', 'Notice one time you say yes while your body says no. Where in your body is the no?']]),
+      sizes(
+        'Hold the word "author" silently through one conversation that usually goes a certain way. Notice when the old way grabs the wheel.',
+        'Once, give your real answer to a small question. "I\'d rather not." "I don\'t know yet." "Yes, I want that."',
+        'Say the author\'s version of tonight\'s sentence to the person it was about. If it isn\'t a good moment, ask them when would be.'),
       close()
     ]
   },
@@ -246,6 +275,7 @@
     segs: [
       arrive(true),
       checkin(),
+      mirror(true),
       reports(false),
       map('M04', 'anatomy of the Box', 'M04%20-%20Anatomy%20of%20the%20Box.html',
         ['The Box is the survival kit you built as a small child to get through the family, the body and the times you were born into: what got rewarded, what got punished, what kept the adults from coming apart. It worked. Here you are.',
@@ -282,10 +312,10 @@
                 [1.5, 'The others: what changed in the voice, the face, the breath? Only what a camera would have caught.'],
                 [1, 'Did a new "I am" sneak in while you were talking? Say so. Swap.']] },
       back('Which sentence was hardest to change?'),
-      experiment([
-        ['Catch and name', 'Once in the next two days, catch your Box in the act and say silently: this is my Box, I am not my Box. Change nothing.'],
-        ['The rerun', 'Find a scene that has happened many times in the same shape. Write it in three sentences: who is in it, what happens, how it ends. Which rule is running?'],
-        ['The sentences', 'For one day, notice sentences that come out of you that you didn\'t choose. Write down three.']]),
+      sizes(
+        'Once in the next two days, catch your Box in the act and say silently: this is my Box, I am not my Box. Change nothing.',
+        'Tell somebody you trust one small thing from tonight, in the new grammar: "I have a habit of saying I\'m fine." Then stop talking.',
+        'Ask someone who knows you well: "What do I always do that I don\'t notice?" Say thank you, and nothing else.'),
       close()
     ]
   },
@@ -301,6 +331,7 @@
     segs: [
       arrive(true),
       checkin(),
+      mirror(),
       reports(false),
       map('M07', 'center, cord, bubble', 'M07%20-%20Center%2C%20Grounding%20Cord%2C%20Bubble%2C%20Golden%20Cube.html',
         ['This is equipment. Center is a place in your lower belly where your choices come from. When you lose it, your authority ends up in somebody else\'s face, or in your phone.',
@@ -339,10 +370,10 @@
                 [1.5, 'If that body had one sentence tonight, what would it say?'],
                 [1.5, 'The others: one thing you saw change. Swap.']] },
       back('Which body has been doing all the work this week?'),
-      experiment([
-        ['The centered conversation', 'Before one ordinary conversation, set center, cord and bubble. Tell nobody. Notice the moment you leave.'],
-        ['Three scans', 'Three times in two days, stop for thirty seconds and number the five bodies.'],
-        ['The bubble check', 'Next time you feel a strong charge in a public place, check how big your bubble is. Pull it back to arm\'s length and see what happens to the charge.']]),
+      sizes(
+        'Three times in two days, stop for thirty seconds and number the five bodies.',
+        'Set center, cord and bubble before one ordinary conversation, and say one thing in it that you would normally swallow.',
+        'Ask somebody for one small thing you really want and could be refused. Stay in your center until they have answered. If it is a no, say "thank you for telling me".'),
       close()
     ]
   },
@@ -358,6 +389,7 @@
     segs: [
       arrive(),
       checkin(),
+      mirror(),
       reports(false),
       map('M26', 'rapid learning', 'M26%20-%20Rapid%20Learning.html',
         ['Rapid learning is a wheel. Go! You try the thing. Beep! Something didn\'t work the way you planned. Shift! You change one thing and go again.',
@@ -382,7 +414,7 @@
          'So ask first. Stay in the past. Talk about one moment. And check whether you are saying it out of care or from above.'],
         '', 5),
       { k: 'rooms', t: 'What I have seen of you', size: 3, each: 6,
-        say: ['We have had four evenings together, so there is something to report. No praise and no advice. Where was this person: in their body, in their head, present, hiding, performing?'],
+        say: ['We have had four evenings together, so there is something to report. This is the Mirror\'s job, and tonight everybody does it. No praise and no advice. Where was this person: in their body, in their head, present, hiding, performing?'],
         steps: [[0.5, 'Ask: "Are you open to feedback right now?" Not today is a complete answer.'],
                 [1.5, 'First person: one moment that worked. "When you talked about the bus, I felt you in your body."'],
                 [1.5, 'Second person: one moment that was off. "In the first call I heard the voice that sounds good, and I didn\'t feel you."'],
@@ -398,10 +430,10 @@
                 [2, 'Buddies: check that you still have each other\'s number, address and contact person.']] },
       { k: 'round', t: 'The second yes', each: 0.5, plus: 1, who: 'Host',
         say: ['"I\'m in for the next three", or "I need a week", or "this is where I stop". All three are good answers.'] },
-      experiment([
-        ['One true sentence', 'Pick a conversation that usually goes a certain way. Plan one sentence that is short and true. Say it. Notice what happens in the room.'],
-        ['Beep! collecting', 'For three days, write down every Beep! within ten minutes, with one Shift! under it. Don\'t act on any of them yet.'],
-        ['Ask for it', 'Ask one person who knows this work for feedback on one thing about how you are. Listen without answering back.']]),
+      sizes(
+        'For three days, write down every Beep! within ten minutes, with one Shift! under it. Don\'t act on any of them yet.',
+        'Pick a conversation that usually goes a certain way. Plan one sentence that is short and true. Say it, and notice what happens in the room.',
+        'Ask somebody outside this group: "What is one thing I do that gets in the way between us?" Listen to the end. Say thank you, and don\'t explain.'),
       close()
     ]
   },
@@ -563,11 +595,12 @@
     lead: 'Find out how you listen when you think you are listening, and rehearse finishing one conversation you left hanging.',
     before: 'Read Module 8. About 35 minutes.',
     bring: 'One small thing you said you\'d get back to somebody about, and didn\'t.',
-    late: 'Drop the second try in "Close one loop".',
+    late: 'Drop the second try in "Close one loop". Keep "What I have seen of you, again".',
     alone: [TOOLS + 'Day%2008/completion-loop-builder.html', 'The completion-loop builder'],
     segs: [
       arrive(),
       checkin(),
+      mirror(),
       reports(true),
       map('M14', 'four listenings', 'M14%20-%204%20Listenings.html',
         ['There are at least four ways to listen, and you are doing one of them now.',
@@ -581,7 +614,6 @@
                 [3, 'Listener: "What I heard you say was ___." "What I noticed in myself was ___." "The question I\'m leaving with you is ___."'],
                 [1, 'The speaker doesn\'t answer the question tonight. A quiet moment, then swap.']],
         bigNote: 'Three minutes of speaking, forty-five seconds for each listening. Keep the other steps to four minutes together. The third person calls the changes and watches the listener\'s face.' },
-      back('Where do you listen from when nobody has told you to change?', 0.75),
       pause(),
       map('M16', 'the completion loop', 'M16%20-%20Map%20of%20Communication.html',
         ['A conversation is a circuit. I mean something, I say it, you hear it, you make something of it, you answer. It can break at every joint.',
@@ -597,9 +629,17 @@
                 [1, 'Go again from the break. Swap.']],
         smallNote: 'Your partner plays the other person and also says where it broke.' },
       back('Who are you going to call, and when?'),
-      experiment([
-        ['One real loop', 'In the next two days, close the loop you rehearsed. Keep it small. Write three sentences about it within ten minutes.'],
-        ['A safer room', 'If raising things at home isn\'t safe or simple right now, close a loop with a colleague, a neighbor or a shop.']]),
+      { k: 'rooms', t: 'What I have seen of you, again', size: 2, each: 4, big: 2.5,
+        say: ['We did this on Call 4. Since then you have seen each other on three heavy evenings. Stay with what a camera would have caught. Don\'t bring back anything somebody told us then.'],
+        steps: [[0.5, 'Ask: "Are you open to feedback right now?" Not today is a complete answer.'],
+                [2, 'Partner: one moment when I felt you were really here. One thing you still do when it gets close: a joke, a story, looking away.'],
+                [0.5, 'Receiver: "What I heard is ___." You don\'t have to agree.'],
+                [1, 'What will I try differently on the last two calls? Swap.']],
+        bigNote: 'Half a minute to ask, one minute for feedback from one partner, one for the answer.' },
+      sizes(
+        'In one conversation, listen for two minutes to the words they really use, in the order they come. Tell nobody.',
+        'Close one very small loop with a colleague, a neighbor or a shop, and ask "are we complete on this?"',
+        'Close the loop you rehearsed tonight, with the person it belongs to. Keep it small. Write three sentences about it within ten minutes.'),
       close('Leave at least one full day before Call 9.')
     ]
   },
@@ -657,7 +697,7 @@
       experiment([
         ['Mid-sentence', 'Once in two days, in the middle of a sentence, ask silently: who is talking right now? Change nothing.'],
         ['Three columns', 'Take one problem and write it out: mine, theirs, agreed to share. Don\'t act on it yet.'],
-        ['One "I"', 'In one conversation, swap one "you" sentence for the "I" sentence under it.']]),
+        ['One "I"', 'Take one "you" sentence you said or thought this week, and write down the "I" sentence under it. Don\'t send it to anybody.']]),
       close(['Next time is the last call. Think about what you want to say to these people.', BUDDY])
     ]
   },
@@ -666,14 +706,21 @@
   {
     n: 10, title: 'Declare it', level: 'Low', module: 10,
     lead: 'Say one sentence about your life standing up, hear it said back to you, and decide together what happens now.',
-    before: 'Read Module 10, about 40 minutes, and look through Module 11.',
-    bring: 'Three things to mark the floor with, and something you haven\'t said to this group yet.',
-    late: 'Drop "Back together" and give everyone a full turn in "Say it to us".',
+    before: 'Read Module 10, about 40 minutes, and look through Module 11. Then fill in your page again, about 10 minutes. Write first, and only then look at what you wrote before Call 1.',
+    page: ['change.html', 'Your page, the second time'],
+    bring: 'Both of your pages, three things to mark the floor with, and something you haven\'t said to this group yet.',
+    late: 'Shorten "Three marks on the floor" to the third mark. Give everyone a full turn in "Say it to us".',
     alone: [TOOLS + 'Day%2010/declaration-composer.html', 'The declaration composer'],
     segs: [
       arrive(),
       checkin(),
       reports(true),
+      { k: 'rooms', t: 'Then and now', size: 2, each: 4, big: 2.5,
+        say: ['You have two pages, one from before Call 1 and one from this week. You don\'t have to show them to anybody.'],
+        steps: [[1.5, 'Say one thing that is different, small enough that somebody could have seen it. If nothing is, say "nothing I can point to". That is a result.'],
+                [1, 'Say one thing that hasn\'t moved, or has got harder.'],
+                [1.5, 'Partner: one thing I see you do now that you didn\'t do on Call 1. If you can\'t think of one, say so. Swap.']],
+        bigNote: 'Fifty seconds for each step. One partner answers, the other keeps the time.' },
       map('M23', 'three powers', 'M23%20-%20Three%20Powers%20(Choose%2C%20Ask%20Dangerous%20Questions%2C%20Declare).html',
         ['Three powers, in this order. The first is choosing. I say that I chose, even when I was on autopilot. Without that one the other two don\'t work.',
          'The second is asking dangerous questions, the kind where you can\'t go back to not knowing the answer.',
@@ -691,21 +738,63 @@
         smallNote: 'Stay longer in the silence on the second mark.' },
       pause(),
       { k: 'round', t: 'Say it to us', each: 2, plus: 2, who: 'Host',
-        say: ['Stand up if you can. One at a time, say your sentence to all of us. We say it back, word for word. Then one breath, and the next person.',
+        say: ['Stand up if you can. One at a time, say your sentence to all of us, and then where you will say it in your real life, and by when. We say the sentence back, word for word. One breath, and the next person.',
               'If a smaller sentence is truer tonight, say the smaller one.'] },
       { k: 'main', t: 'What now?', m: 12, who: 'Host', link: ['gather.html#after', 'Ways to go on'],
         say: ['These calls end tonight. If something goes on, we start it on purpose.'],
-        steps: [[2, 'Write down what you want to keep, if anything.'],
+        steps: [[2, 'Hands up: who wants the 90-day call? One evening, to say what is left of all this. If your hand is up, the others may keep your number until then. Say the date out loud.'],
                 [7, 'Go round. The choices: we say goodbye. We become a weekly Possibility Team. We split into threes that talk about experiments every week. Some of us go to a live Expand the Box together.'],
                 [3, 'Decide one thing and a first date, or say plainly that this ends here.']] },
       { k: 'round', t: 'Complete', each: 1.5, plus: 1, who: 'Host',
         say: ['To one person or to all of us: a thank you, an apology, something you never said. When you are done, say "I\'m complete".'] },
-      { k: 'round', t: 'One last experiment', each: 0.5, plus: 1, who: 'Host', cut: true,
-        say: ['Where will you say your sentence in your real life, and by when? One line in the chat.'] },
       { k: 'main', t: 'The end', m: 4, who: 'Host',
         say: ['Ten calls. None of us has done an Expand the Box, and there is no certificate. We have practiced, and we know each other better than most people do.',
-              'Tonight, delete the numbers and addresses you kept for your buddy, and anything you wrote down about somebody else. What was said here stays here.',
+              'Tonight, delete the address and the contact person you kept for your buddy, the number of everybody who didn\'t raise a hand for the 90-day call, and anything you wrote down about somebody else. Keep your own two pages. What was said here stays here.',
               'Feet on the floor. One long breath out. Goodbye, everyone.'] }
+    ]
+  },
+
+  /* ================= NINETY DAYS ================= */
+  {
+    n: 11, name: 'The 90-day call', title: 'What is left', level: 'Low', module: 0, book: 90,
+    lead: 'Meet once more, thirteen weeks after Call 10, and say honestly what changed, what didn\'t, and what got harder.',
+    before: 'Fill in your page a third time, about 10 minutes, before you look at the other two. Ask the person near you the second question, if you asked them the first.',
+    page: ['change.html', 'Your page, the third time'],
+    bring: 'All your pages, and the sentence you said on Call 10.',
+    late: 'Skip the break and "One next thing". Keep "What changed" whole.',
+    segs: [
+      { k: 'main', t: 'Welcome back', m: 5, who: 'Host',
+        say: ['Feet on the floor. One long breath out. Hello again.',
+              'Everything in the agreement holds tonight. We don\'t record, and what is said here stays here.',
+              'If you had a buddy, send them the address you are sitting at and one person to ring. If yours isn\'t here, find another one.',
+              'We are here to find out whether those ten evenings did anything. "No" is as useful as "yes". Nobody has to be a success story.'],
+        note: 'Did somebody leave the pod before the end? If they said you could ring them, ask them as well. A group that only hears from the people who stayed will think it did better than it did.' },
+      checkin(),
+      { k: 'round', t: 'What changed', each: 3, plus: 2, who: 'Host',
+        say: ['We stay together, one person at a time. Three things. One thing I do now that somebody could see. One thing that hasn\'t moved. One thing that got harder, or cost me something.',
+              'If you are not sure it was the pod, say that too. After each person we say thank you, and that is all we say.'],
+        note: 'Go first, and start with the thing that hasn\'t moved. If somebody says they are worse off, or not all right, stop the round and stay with them. The button for that is on the clock.' },
+      { k: 'round', t: 'Somebody near me', each: 1, plus: 1, who: 'Host',
+        say: ['If you asked somebody close to you: what did they say, in their words? No names. If you didn\'t ask, or you don\'t want to say, "pass" is fine.'] },
+      pause(),
+      { k: 'rooms', t: 'The sentence I said', size: 2, each: 7, big: 4.5,
+        say: ['On Call 10 you stood up and said a sentence. Say it again now, standing if you can.'],
+        steps: [[1, 'Say your sentence. If you have forgotten it, say that.'],
+                [3, 'What did you do with it? What happened? Where did you let it go?'],
+                [2, 'Partner: what I heard, what moved in me, one open question.'],
+                [1, 'Keep it, change it, or put it down, out loud. Swap.']],
+        bigNote: 'Half a minute, two minutes, one and a half, and half. One partner witnesses, the other keeps the time.' },
+      back('Your sentence, as it is tonight.'),
+      { k: 'main', t: 'What the pod did, and didn\'t', m: 8, who: 'Host',
+        steps: [[2, 'How many of us can name a change that somebody else could see? Raise a hand. How many can say that something got worse? Count, and write down only the two numbers, and how many started.'],
+                [3, 'Which evening do you still think about, and which one could go?'],
+                [3, 'If somebody asked you whether to do this, what would you tell them?']],
+        say: ['Now the pod itself. We are not grading each other.'] },
+      { k: 'round', t: 'One next thing', each: 0.5, plus: 1, who: 'Host', cut: true,
+        say: ['One sentence: what I do next, if anything, and who will hear from me about it.'] },
+      { k: 'main', t: 'The end', m: 3, who: 'Host',
+        say: ['Now delete the numbers, unless somebody has asked you to keep theirs. Delete the address from tonight as well.',
+              'Feet on the floor. One long breath out. Thank you for coming back. Goodbye, everyone.'] }
     ]
   }
 
@@ -762,8 +851,10 @@
     return out.join(' and ');
   }
 
+  function name(c) { return c.name || (c.n ? 'Call ' + c.n : 'Trial call'); }
+
   window.POD = {
-    COURSE: COURSE, STOP: STOP, STOP_ROOMS: STOP_ROOMS, CALLS: CALLS,
+    COURSE: COURSE, TEN: CALLS.slice(1, 11), name: name, STOP: STOP, STOP_ROOMS: STOP_ROOMS, CALLS: CALLS,
     split: split, work: work, turn: turn, minutes: minutes, total: total, words: words
   };
 })();

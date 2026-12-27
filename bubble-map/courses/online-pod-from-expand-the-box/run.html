@@ -91,7 +91,7 @@
 <div class="wrap">
   <header class="top">
     <a class="home" href="index.html">The Online Pod</a>
-    <nav aria-label="Pages"><a href="gather.html">Gather your pod</a> <a href="calls.html">The ten calls</a> <a href="run.html" aria-current="page">Run a call</a> <a href="hold.html">Holding it</a> <a href="solo.html">Alone, with AI</a></nav>
+    <nav aria-label="Pages"><a href="gather.html">Gather your pod</a> <a href="calls.html">The ten calls</a> <a href="run.html" aria-current="page">Run a call</a> <a href="hold.html">Holding it</a> <a href="solo.html">Alone, with AI</a> <a href="change.html">What changed</a></nav>
   </header>
   <main id="main">
     <section id="setup" class="setup">
@@ -172,7 +172,7 @@
   var pageTitle = document.title;
   var STAYS = ['Ground', 'Yes for tonight?', 'The second yes', 'The question', 'Red or blue'];
 
-  function name(c) { return c.n ? 'Call ' + c.n : 'Trial call'; }
+  var name = P.name;
   function call() { return P.CALLS[state.call]; }
   function seg() { return call().segs[state.i]; }
   function isOut(i) { return !!state.out[i]; }
@@ -345,22 +345,26 @@
     U.store.del(KEY); letGo(); state = null;
     document.title = pageTitle;
     box.textContent = '';
-    box.appendChild(el('h1', { text: 'That was ' + (c.n ? 'Call ' + c.n : 'the trial call') + '.' }));
+    box.appendChild(el('h1', { text: 'That was ' + (c.n ? name(c).replace(/^T/, 't') : 'the trial call') + '.' }));
     box.appendChild(el('p', { style: 'margin:20px 0 34px;font-size:21px', text: took + (took === 1 ? ' minute' : ' minutes') + ', ended at ' + U.clock(Date.now()) + '. The room can stay open for ten more.' }));
     if (nx) {
       var msg = ['Thank you for tonight.'];
       if (c.level === 'High') msg.push('Buddies: one line to each other before you sleep. If you hear nothing by noon tomorrow, ring.');
-      msg.push('Next: Call ' + nx.n + ', ' + nx.title + '. [day and time]', nx.before + ' ' + U.absolute(U.moduleUrl(nx.module)), 'Bring: ' + nx.bring);
-      if (c.n) msg.push('And your experiment. Two lines about it at the start of the next call.');
+      msg.push(nx.name ? 'Whoever raised a hand: the 90-day call is on [day and time].' : 'Next: Call ' + nx.n + ', ' + nx.title + '. [day and time]',
+        nx.before + (nx.module ? ' ' + U.absolute(U.moduleUrl(nx.module)) : ''));
+      if (nx.page) msg.push(nx.page[1] + ': ' + U.absolute(nx.page[0]));
+      msg.push('Bring: ' + nx.bring);
+      if (nx.name) msg.push('Everybody: tonight, delete your buddy\'s address and contact person, the numbers of the people who didn\'t raise a hand, and any notes about somebody else. Keep your own two pages.');
+      else if (c.n) msg.push('And your experiment. Two lines about it at the start of the next call.');
       box.appendChild(el('h2', { text: 'For the group chat' }));
       box.appendChild(el('div', { cls: 'script' }, [
         el('div', { cls: 'bar' }, [el('span', { text: 'Fill in the day and send it' }), el('button', { type: 'button', cls: 'copy', 'data-copy': 'after', text: 'Copy' })]),
         el('div', { cls: 'text', id: 'after', text: msg.join('\n\n') })]));
     } else {
-      box.appendChild(el('p', { cls: 'callout calm', text: 'Ten calls. Delete your buddy\'s number and address tonight, and any notes you kept about other people. If you are going on together, send the first date now, while everyone still remembers why.' }));
+      box.appendChild(el('p', { cls: 'callout calm', text: 'Delete the numbers and tonight\'s addresses, unless somebody asked you to keep theirs. If somebody said they are worse off than before, ring them tomorrow, before you delete anything.' }));
     }
     box.appendChild(el('div', { cls: 'row', style: 'margin-top:26px' }, [
-      el('a', { cls: 'btn', href: 'calls.html' + (nx ? '#call-' + nx.n : ''), text: nx ? 'Look at Call ' + nx.n : 'All the calls' }),
+      el('a', { cls: 'btn', href: 'calls.html' + (nx ? '#call-' + nx.n : ''), text: nx ? 'Look at ' + name(nx).replace(/^T/, 't') : 'All the calls' }),
       el('button', { type: 'button', cls: 'quiet', text: 'Run another call', on: { click: function () { show('setup'); drawSetup(); } } })]));
     show('done');
     window.scrollTo(0, 0);

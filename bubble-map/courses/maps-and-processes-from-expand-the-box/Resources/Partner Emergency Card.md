@@ -13,7 +13,7 @@ Ask one question, plainly:
 - **If yes:** contact local emergency services or your country's crisis line AND the CM **immediately**. Do not wait for course protocol. Do not wait for the CM's 24-hour SLA. Stay with your partner in the message thread until they have connected with crisis services.
 - **If no:** voice-message the CM the same day. The CM will reach out to your partner directly.
 
-This is the immediate-danger protocol in the partner agreement you signed. Crisis-line numbers are on the **first page of your referral packet**; the international catch-all is **findahelpline.com**.
+This is the immediate-danger protocol in the partner agreement you signed. Emergency numbers: **911** in the US and Canada, **112** in most of Europe, **999** in the UK, **000** in Australia. Crisis lines: call or text **988** in the US and Canada; **findahelpline.com** lists lines for other countries.
 
 ---
 

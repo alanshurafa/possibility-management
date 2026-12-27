@@ -15,7 +15,7 @@ None of these are meditations. They are PM practices. They install distinctions 
 - Record the ones you use most as voice memos on your phone. Your own voice reading these to you is more useful than reading silently mid-state.
 - Run them as written before you customize. Run as written for 30 days. Then adapt if you must.
 - Share scripts 2 and 7–10 with your pairing partner — those are the ones a partner may need to talk you through over voice message if you are flooded.
-- These scripts do not replace the safety pathway in Doc 03. If you are in crisis, ground first, then reach the buddy and the CM. The scripts are the *first move*, not the only move.
+- These scripts do not replace help from another person. If you might hurt yourself or somebody else, skip them and call your emergency number now: **911** in the US and Canada, **112** in most of Europe, **999** in the UK, **000** in Australia. To talk to someone, call or text [988](tel:988) in the US or Canada; [findahelpline.com](https://findahelpline.com) lists lines for other countries. If you are in crisis but not in danger, ground first, then reach your partner, and the CM if you have one. The scripts are the *first move*, not the only move.
 
 The 60-second universal grounding script is reproduced from Doc 03 Section D for use anywhere — including for sharing on the cohort feed when you want to ask the cohort to ground with you. The other ten scripts are new and live only here.
 
